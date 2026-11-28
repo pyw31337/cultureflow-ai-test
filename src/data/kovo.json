@@ -1,37 +1,5 @@
 [
   {
-    "id": "kovo_20261128_읏맨_vs_VIXTORM",
-    "title": "[배구] 읏맨 vs VIXTORM",
-    "image": "/images/volleyball_poster.png",
-    "date": "2026-11-28 14:00",
-    "venue": "부산강서체육관",
-    "link": "https://kovo.co.kr/games/v-leagues/schedules?season=022&gender=all&league=201&round=all",
-    "region": "busan",
-    "genre": "volleyball",
-    "homeTeam": "읏맨",
-    "awayTeam": "VIXTORM",
-    "homeTeamLogo": "https://cdn.kovo.co.kr/emblems/okman.svg",
-    "awayTeamLogo": "https://cdn.kovo.co.kr/emblems/vixtorm.svg",
-    "versusLink": "https://kovo.co.kr/games/v-leagues/versus?season=023&gender=1&league=201&round=2&homeTeam=1008&awayTeam=1006",
-    "highlightsLink": "https://kovo.co.kr/games/v-leagues/result/highlights?gameNo=49&season=023&league=201&gender=1"
-  },
-  {
-    "id": "kovo_20261128_레드스파크스_vs_알토스",
-    "title": "[배구] 레드스파크스 vs 알토스",
-    "image": "/images/volleyball_poster.png",
-    "date": "2026-11-28 16:00",
-    "venue": "대전충무체육관",
-    "link": "https://kovo.co.kr/games/v-leagues/schedules?season=022&gender=all&league=201&round=all",
-    "region": "daejeon",
-    "genre": "volleyball",
-    "homeTeam": "레드스파크스",
-    "awayTeam": "알토스",
-    "homeTeamLogo": "https://cdn.kovo.co.kr/emblems/redsparks.svg",
-    "awayTeamLogo": "https://cdn.kovo.co.kr/emblems/altos.svg",
-    "versusLink": "https://kovo.co.kr/games/v-leagues/versus?season=023&gender=2&league=201&round=2&homeTeam=2003&awayTeam=2006",
-    "highlightsLink": "https://kovo.co.kr/games/v-leagues/result/highlights?gameNo=50&season=023&league=201&gender=2"
-  },
-  {
     "id": "kovo_20261129_블루팡스_vs_스카이워커스",
     "title": "[배구] 블루팡스 vs 스카이워커스",
     "image": "/images/volleyball_poster.png",
