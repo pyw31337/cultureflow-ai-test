@@ -1,13 +1,13 @@
 {
-  "checkedAt": "2026-12-02T15:24:13.378Z",
+  "checkedAt": "2026-12-03T19:50:08.634Z",
   "status": "warn",
-  "venueCount": 2994,
-  "matchedCount": 536,
-  "highConfidenceMatchCount": 396,
+  "venueCount": 3180,
+  "matchedCount": 524,
+  "highConfidenceMatchCount": 387,
   "needsReviewCount": 20,
-  "notFoundCount": 209,
-  "pendingLookupCount": 1730,
-  "insufficientIdentityCount": 164,
+  "notFoundCount": 202,
+  "pendingLookupCount": 1714,
+  "insufficientIdentityCount": 385,
   "lookupReady": false,
   "providersConfigured": [],
   "queue": [
@@ -16,8 +16,8 @@
       "officialName": "스카이라인 루지",
       "address": "스카이라인 루지",
       "query": "스카이라인 루지 스카이라인 루지",
-      "priority": 932,
-      "performanceCount": 4,
+      "priority": 940,
+      "performanceCount": 5,
       "reviewFlags": [
         "invalid_coordinate",
         "missing_detailed_address",
@@ -42,8 +42,8 @@
         "needs_official_place_lookup"
       ],
       "sampleTitles": [
-        "APEC기념공원 루미나이트 이용권(구. 경주엑스포대공원)",
         "APEC기념공원 입장권(구. 경주엑스포대공원)",
+        "APEC기념공원 루미나이트 이용권(구. 경주엑스포대공원)",
         "APEC 기념공원+코스믹리조트 입장권 패키지"
       ]
     },
@@ -78,8 +78,8 @@
         "needs_official_place_lookup"
       ],
       "sampleTitles": [
-        "서울 노원 점프 테마파크_키즈카페 체험권",
         "서울 노원 점프 테마파크_액티비티 체험권",
+        "서울 노원 점프 테마파크_키즈카페 체험권",
         "노원 점프 배틀 드리프트 카트 이용권"
       ]
     },
@@ -132,8 +132,8 @@
         "needs_official_place_lookup"
       ],
       "sampleTitles": [
-        "꽃지카트장 ATV·카트·서바이벌 단품",
-        "꽃지카트장 ATV·카트·서바이벌 2종 PKG"
+        "꽃지카트장 ATV·카트·서바이벌 2종 PKG",
+        "꽃지카트장 ATV·카트·서바이벌 단품"
       ]
     },
     {
@@ -151,24 +151,6 @@
       "sampleTitles": [
         "부산 아이랑 가볼만한곳 라라쥬 실내동물원 (12/1~)",
         "부산 아이랑 가볼만한곳 라라쥬 실내동물원"
-      ]
-    },
-    {
-      "venueId": "venue_엘에스컴퍼니맘맘_14aslcj",
-      "officialName": "엘에스컴퍼니 맘맘",
-      "address": "엘에스컴퍼니 맘맘",
-      "query": "엘에스컴퍼니 맘맘 엘에스컴퍼니 맘맘",
-      "priority": 916,
-      "performanceCount": 2,
-      "reviewFlags": [
-        "alias_merge_candidate",
-        "invalid_coordinate",
-        "missing_detailed_address",
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "63 스카이피크닉 입장권",
-        "스카이라인 루지 연간회원권"
       ]
     },
     {
@@ -267,6 +249,23 @@
       ],
       "sampleTitles": [
         "레포츠파크"
+      ]
+    },
+    {
+      "venueId": "venue_곤지암리조트아이원렌탈샵_121bd28",
+      "officialName": "곤지암리조트 아이원렌탈샵",
+      "address": "곤지암리조트 아이원렌탈샵",
+      "query": "곤지암리조트 아이원렌탈샵 곤지암리조트 아이원렌탈샵",
+      "priority": 908,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "alias_merge_candidate",
+        "invalid_coordinate",
+        "missing_detailed_address",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "곤지암리조트 아이원렌탈샵 프리미엄 ONE 패키지"
       ]
     },
     {
@@ -673,23 +672,6 @@
       ],
       "sampleTitles": [
         "신비동물원+아쿠아가든 통합권(아이랑 가볼만한곳~!)"
-      ]
-    },
-    {
-      "venueId": "venue_실크테라카페_15hhyq1",
-      "officialName": "실크테라카페",
-      "address": "etc 실크테라카페",
-      "query": "실크테라카페 etc 실크테라카페",
-      "priority": 908,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "alias_merge_candidate",
-        "invalid_coordinate",
-        "missing_detailed_address",
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "제9회 진주 국제 재즈페스티벌 (12.02)"
       ]
     },
     {
@@ -1140,9 +1122,9 @@
         "needs_official_place_lookup"
       ],
       "sampleTitles": [
-        "부산 찹쌀 모나카 원데이 클래스",
-        "비건이 왔어요 얼려먹는 비건맘모스쌀빵 3종 베이킹",
-        "부산 바삭바삭 누룽지빵 클래스 -완전jmt 추천"
+        "부산 전포 롤떡케이크 베이킹 원데이 클래스",
+        "부산전포)한입치즈케이크 완전강추 jmt",
+        "부산) 쌀휘낭시에 원데이 베이킹 클래스 촉촉"
       ]
     },
     {
@@ -1158,9 +1140,9 @@
         "needs_official_place_lookup"
       ],
       "sampleTitles": [
-        "구움찰떡 6종 만들기 원데이 클래스",
-        "쌀 다쿠아즈 4종 만들기 베이킹 원데이 클래스",
-        "앙금플라워쿠키+쁘띠너트 타르트 2종 만들기 원데이 클래스"
+        "쌀마들렌 3종 만들기 원데이 클래스",
+        "현무암빵, 먹물크림치즈 식빵 만들기 원데이 클래스",
+        "로투스브라우니 치즈케이크 만들기 베이킹 원데이 클래스"
       ]
     },
     {
@@ -1176,9 +1158,9 @@
         "needs_official_place_lookup"
       ],
       "sampleTitles": [
-        "중독성 강한 옥수수빵 만들기 원데이 클래스",
+        "설날 선물 쌀전병 원데이 클래스",
         "쌀바통 빼빼로 만들기 원데이 클래스",
-        "우유크림 카스테라 만들기 원데이 클래스"
+        "스모어 쿠키 2종 만들기 원데이 클래스"
       ]
     },
     {
@@ -1200,6 +1182,23 @@
       ]
     },
     {
+      "venueId": "venue_소노벨델피노오션플레이_1iuaoz2",
+      "officialName": "소노벨 델피노 오션플레이",
+      "address": "강원도 고성군 토성면 미시령옛길 1153",
+      "query": "소노벨 델피노 오션플레이 강원 고성군",
+      "priority": 604,
+      "performanceCount": 3,
+      "reviewFlags": [
+        "invalid_coordinate",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "소노벨 델피노 오션플레이 윈터시즌 종일권 (12/5~3/1)",
+        "소노벨 델피노 오션플레이 로우시즌 패밀리권 (10/12~12/04)",
+        "소노벨 델피노 오션플레이 로우시즌 종일권 (10/12~12/04)"
+      ]
+    },
+    {
       "venueId": "venue_부산사상구백양대로494번길30최상희피아노스튜디오_176il3j",
       "officialName": "부산 사상구 백양대로494번길 30 최상희피아노스튜디오",
       "address": "부산 사상구 백양대로494번길 30 (주례동, 주례청구아파트 상가) 최상희피아노스튜디오",
@@ -1211,24 +1210,8 @@
         "needs_official_place_lookup"
       ],
       "sampleTitles": [
-        "부산성인피아노/부산피아노/사상피아노/주례피아노/사상음악학원/주례음악학원 [1개월]",
-        "부산성인피아노1:1레슨/주례피아노/사상피아노"
-      ]
-    },
-    {
-      "venueId": "venue_소노벨델피노오션플레이_1iuaoz2",
-      "officialName": "소노벨 델피노 오션플레이",
-      "address": "강원도 고성군 토성면 미시령옛길 1153",
-      "query": "소노벨 델피노 오션플레이 강원 고성군",
-      "priority": 596,
-      "performanceCount": 2,
-      "reviewFlags": [
-        "invalid_coordinate",
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "소노벨 델피노 오션플레이 로우시즌 종일권 (10/12~12/04)",
-        "소노벨 델피노 오션플레이 로우시즌 패밀리권 (10/12~12/04)"
+        "부산성인피아노1:1레슨/주례피아노/사상피아노",
+        "부산성인피아노/부산피아노/사상피아노/주례피아노/사상음악학원/주례음악학원 [1개월]"
       ]
     },
     {
@@ -1653,6 +1636,22 @@
       ]
     },
     {
+      "venueId": "venue_놀숲_1mhip1y",
+      "officialName": "놀숲",
+      "address": "부산 수영구 광안해변로 54번길 222 광안리해양레포츠센터",
+      "query": "놀숲 부산 수영구",
+      "priority": 588,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "alias_merge_candidate",
+        "invalid_coordinate",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "놀숲 수원역점 ★ 프리미엄 만화카페"
+      ]
+    },
+    {
       "venueId": "venue_대구달성군구지면국가산단대로70길17103동102호_n6ol19",
       "officialName": "대구 달성군 구지면 국가산단대로70길 17 103동 102호",
       "address": "대구 달성군 구지면 국가산단대로70길 17 (창리, 대구국가산단 디에트르 더 센트럴) 103동 102호",
@@ -1955,8 +1954,8 @@
       ],
       "sampleTitles": [
         "Bright Dreamer 서울 근교 문화 현장체험 · 기행문 수업(코스4)",
-        "화성박물관&화성행궁 어린이 역사투어",
-        "어드밴처 물리탐험대 10-13세 추천! 과학관으로 과학 원리 탐구하러 가요!"
+        "덕수궁 투어 어린이 초등 역사체험",
+        "숲파티포레의 프라이빗 박물관 숲체험"
       ]
     },
     {
@@ -1974,8 +1973,8 @@
       ],
       "sampleTitles": [
         "딱딱한쿠키는가라! 촉촉한브라우니쿠키 원데이클래스 오픈!",
-        "나전칠기, 자개공예 악세사리소품 만들기",
-        "행궁동 버니브릭 페인팅🐰 기업/단체/출강 문의 환영🙆🏻‍♂🙆"
+        "반짝반짝 썬캐쳐 만들기",
+        "생화와 천연자개를 이용한 레진악세사리 원데이 클래스"
       ]
     },
     {
@@ -1992,8 +1991,8 @@
         "insufficient_place_identity"
       ],
       "sampleTitles": [
+        "사업자창업포장클래스",
         "K-아트,민화 정규반/지도자자격증반",
-        "나의 매력을 발견하는 퍼스널컬러 클래스",
         "보자기아트직장인반저녁클래스"
       ]
     },
@@ -2011,9 +2010,9 @@
         "insufficient_place_identity"
       ],
       "sampleTitles": [
-        "초보도 완전 쉽게! 미리캔버스 디자인",
-        "감각적인 니치향수 제작, 뤼미에르 퍼퓸 B Class",
-        "감각적인 시그니처 향수 제작, 뤼미에르 퍼퓸 A Class"
+        "향기 따라 흐르는 물줄기, 브루잉(핸드드립) 클래스",
+        "크리스마스이미지 와인잔에 프린팅하기(실크스크린기법)",
+        "감각적인 니치향수 제작, 뤼미에르 퍼퓸 B Class"
       ]
     },
     {
@@ -2030,9 +2029,26 @@
         "insufficient_place_identity"
       ],
       "sampleTitles": [
-        "무드등만들기",
-        "키링만들기",
-        "케이크 모형 만들기"
+        "틴 케이스 거울 만들기",
+        "나만의 작은우주 테라리움 원데이클래스",
+        "키링만들기"
+      ]
+    },
+    {
+      "venueId": "venue_대전서구_1k1zisv",
+      "officialName": "대전 서구",
+      "address": "대전 서구 둔산대로 201 (만년동, 평송청소년문화센터)",
+      "query": "대전 서구 대전 서구",
+      "priority": 48,
+      "performanceCount": 6,
+      "reviewFlags": [
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "<뮤지컬> 타키포오 몬스터 전쟁의 서막 ; 더 좀비 - 대전 (26/12/05 ~ 26/12/06)",
+        "<뮤지컬> 산타클로스와 브레멘음악대 - 대전 (26/12/06)",
+        "<뮤지컬> 루돌프와 산타클로스 - 대전 (26/12/13)"
       ]
     },
     {
@@ -2047,9 +2063,26 @@
         "insufficient_place_identity"
       ],
       "sampleTitles": [
-        "순은 99.9% 은점토로 나만의 반지/목걸이 만들기",
-        "우리만의 팔찌 만들기 (원데이 커플/우정 클래스)",
+        "원데이 키즈 클래스/키즈 팔찌 만들기",
+        "원데이 이색 악세사리 클래스",
         "원데이 반려동물 목걸이 펫 클래스"
+      ]
+    },
+    {
+      "venueId": "venue_경기성남시_i0baxl",
+      "officialName": "경기 성남시",
+      "address": "경기도 성남시 분당구 성남대로 808(야탑동) , 성남아트센터",
+      "query": "경기 성남시 경기 성남시",
+      "priority": 40,
+      "performanceCount": 5,
+      "reviewFlags": [
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "<뮤지컬> 성냥팔이소녀 - 성남 (26/12/05 ~ 26/12/06)",
+        "<뮤지컬> 어린왕자 - 성남 (26/12/19 ~ 26/12/20)",
+        "<뮤지컬> 다이노 - 성남 (26/12/25)"
       ]
     },
     {
@@ -2066,9 +2099,28 @@
         "insufficient_place_identity"
       ],
       "sampleTitles": [
+        "강아지 노오븐 수제간식 취미반",
         "펫푸드자격증 / 반려동물 베이커리지도사",
-        "피크닉 준비 강아지 파스타 (바질파스타, 로제파스타)",
-        "강아지 노오븐 수제간식 취미반"
+        "피크닉 준비 강아지 파스타 (바질파스타, 로제파스타)"
+      ]
+    },
+    {
+      "venueId": "venue_스카이라인루지_8iyev1",
+      "officialName": "스카이라인 루지",
+      "address": "스카이라인 루지",
+      "query": "스카이라인 루지 스카이라인 루지",
+      "priority": 40,
+      "performanceCount": 5,
+      "reviewFlags": [
+        "invalid_coordinate",
+        "missing_detailed_address",
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "통영루지(+리프트) 3회권+케이블카 빅2 이용권",
+        "[통영] 스카이라인 루지 이용권",
+        "루지3회(리프트)+더카트 1회(5바퀴)"
       ]
     },
     {
@@ -2087,7 +2139,7 @@
       "sampleTitles": [
         "라탄 원데이클래스",
         "나만의 특별한 향 만들기, 스튜디오 유랑 향수 원데이 클래스",
-        "<여행의 기억, 선물이 되는 시간> 작은선물만들기 원데이클래스 _재봉틀"
+        "미니테라리움클래스"
       ]
     },
     {
@@ -2103,28 +2155,9 @@
         "insufficient_place_identity"
       ],
       "sampleTitles": [
-        "악마의에그타르트 원데이클래스(겉빠속촉)",
         "촉촉한 건강식 수제오란다 원데이클래스",
-        "앙금플라워케이크정규반모집 [1개월]"
-      ]
-    },
-    {
-      "venueId": "venue_스카이라인루지_8iyev1",
-      "officialName": "스카이라인 루지",
-      "address": "스카이라인 루지",
-      "query": "스카이라인 루지 스카이라인 루지",
-      "priority": 32,
-      "performanceCount": 4,
-      "reviewFlags": [
-        "invalid_coordinate",
-        "missing_detailed_address",
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "통영루지(+리프트) 3회권+케이블카 빅2 이용권",
-        "[통영] 스카이라인 루지 이용권",
-        "루지3회(리프트)+더카트 1회(5바퀴)"
+        "앙금플라워케이크정규반모집 [1개월]",
+        "악마의에그타르트 원데이클래스(겉빠속촉)"
       ]
     },
     {
@@ -2141,8 +2174,8 @@
         "insufficient_place_identity"
       ],
       "sampleTitles": [
-        "향기테라피 커스텀 키링 만들기",
         "전주 힙팟클래스",
+        "시그니처 오가닉 천연향수 원데이클래스",
         "오가닉으로 건강한 샴푸바 올인원바 만들기"
       ]
     },
@@ -2160,8 +2193,8 @@
         "insufficient_place_identity"
       ],
       "sampleTitles": [
-        "APEC기념공원 루미나이트 이용권(구. 경주엑스포대공원)",
         "APEC기념공원 입장권(구. 경주엑스포대공원)",
+        "APEC기념공원 루미나이트 이용권(구. 경주엑스포대공원)",
         "APEC 기념공원+코스믹리조트 입장권 패키지"
       ]
     },
@@ -2185,6 +2218,92 @@
       ]
     },
     {
+      "venueId": "venue_경기고양시_cr6aie",
+      "officialName": "경기 고양시",
+      "address": "경기도 고양시 덕양구 어울림로 33(성사동) 별모래극장",
+      "query": "경기 고양시 경기 고양시",
+      "priority": 24,
+      "performanceCount": 3,
+      "reviewFlags": [
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "<연극> 긴긴밤 - 고양 (26/12/12 ~ 26/12/13)",
+        "<뮤지컬> 버블J의 스노우버블쇼 - 고양 (26/12/19 ~ 26/12/20)",
+        "<뮤지컬> 겨울이야기 - 고양 (26/12/25 ~ 26/12/26)"
+      ]
+    },
+    {
+      "venueId": "venue_경기수원시_181ycpy",
+      "officialName": "경기 수원시",
+      "address": "경기 수원시 장안구 송원로 101 (조원동, 장안구청, 장안보건소, 장안종합구민회관)",
+      "query": "경기 수원시 경기 수원시",
+      "priority": 24,
+      "performanceCount": 3,
+      "reviewFlags": [
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "<공연> 버블S의 스노우버블쇼 - 수원 (26/12/06)",
+        "<뮤지컬> 메리크리스마스 산타할아버지 - 수원 (26/12/12 ~ 26/12/13)",
+        "<뮤지컬> 성냥팔이소녀 - 수원 (26/12/27)"
+      ]
+    },
+    {
+      "venueId": "venue_경기용인시_1d4r1rq",
+      "officialName": "경기 용인시",
+      "address": "경기도 용인시 처인구 중부대로1392번길 15 (김량장동) 용인시문예회관",
+      "query": "경기 용인시 경기 용인시",
+      "priority": 24,
+      "performanceCount": 3,
+      "reviewFlags": [
+        "high_confidence_similarity_merge",
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "<뮤지컬> 바다탐험대 옥토넛 시즌4 : 숨겨진 보물을 찾아라! - 용인 (26/12/12 ~ 26/12/13)",
+        "<뮤지컬> 메리크리스마스 산타할아버지 - 용인 (26/12/05 ~ 26/12/06)",
+        "<공연> 우주매직쇼 - 용인 (26/12/19 ~ 26/12/20)"
+      ]
+    },
+    {
+      "venueId": "venue_경기평택시_1pnmk75",
+      "officialName": "경기 평택시",
+      "address": "경기도 평택시 안중읍 서동대로 1531 평택서부문화예술회관 대공연장",
+      "query": "경기 평택시 경기 평택시",
+      "priority": 24,
+      "performanceCount": 3,
+      "reviewFlags": [
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "<뮤지컬> 엄마까투리 - 유치원도,도시도 처음이야! - 평택 (26/12/19 ~ 26/12/20)",
+        "<뮤지컬> 마술학교 - 평택서부 (26/12/25)",
+        "<뮤지컬> 호두까기인형 - 평택서부 (26/12/26 ~ 26/12/27)"
+      ]
+    },
+    {
+      "venueId": "venue_경북포항시_1bocf2z",
+      "officialName": "경북 포항시",
+      "address": "경상북도 포항시 남구 대도동 303-1",
+      "query": "경북 포항시 경북 포항시",
+      "priority": 24,
+      "performanceCount": 3,
+      "reviewFlags": [
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "<뮤지컬> 피사총사: 우리 몸은 우리가 지킨다! - 포항 (26/12/05)",
+        "<뮤지컬> 대저택 끝 없는 문 - 포항 (26/12/19 ~ 26/12/20)",
+        "<뮤지컬> (2026년성탄가족 뮤지컬) 산타마을의 루돌프와산타클로스 - 포항 (26/12/25)"
+      ]
+    },
+    {
       "venueId": "venue_노원점프_105yhez",
       "officialName": "노원 점프",
       "address": "노원 점프",
@@ -2198,9 +2317,43 @@
         "insufficient_place_identity"
       ],
       "sampleTitles": [
-        "서울 노원 점프 테마파크_키즈카페 체험권",
         "서울 노원 점프 테마파크_액티비티 체험권",
+        "서울 노원 점프 테마파크_키즈카페 체험권",
         "노원 점프 배틀 드리프트 카트 이용권"
+      ]
+    },
+    {
+      "venueId": "venue_대구수성구_11hsvit",
+      "officialName": "대구 수성구",
+      "address": "대구광역시 수성구 동대구로 176(황금동) 대구어린이세상",
+      "query": "대구 수성구 대구 수성구",
+      "priority": 24,
+      "performanceCount": 3,
+      "reviewFlags": [
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "<뮤지컬> 로보카폴리 - 브룸스타운의 에너지를 지켜라! (26/12/05 ~ 26/12/06)",
+        "<뮤지컬> 시크릿쥬쥬 : 별의보석 - 잃어버린 빛을 찾아서 - 대구 (26/12/12 ~ 26/12/13)",
+        "<뮤지컬> 산타와루돌프 - 대구 (26/12/19 ~ 26/12/20)"
+      ]
+    },
+    {
+      "venueId": "venue_대전서구_10cpu7u",
+      "officialName": "대전 서구",
+      "address": "대전광역시 서구 만년동 396 (둔산대로 201)",
+      "query": "대전 서구 대전 서구",
+      "priority": 24,
+      "performanceCount": 3,
+      "reviewFlags": [
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "<뮤지컬> 타키포오 - 대전 (26/12/05 ~ 26/12/06)",
+        "<뮤지컬> 로보카폴리 - 브룸스타운의 에너지를 지켜라! (26/12/19 ~ 26/12/20)",
+        "<뮤지컬> 시크릿쥬쥬 : 별의보석 - 잃어버린 빛을 찾아서 - 대전 (26/12/25)"
       ]
     },
     {
@@ -2234,9 +2387,26 @@
         "insufficient_place_identity"
       ],
       "sampleTitles": [
+        "나만의 오브제 그릇 만들기 (물레) 이색 체험 데이트",
         "나만의 캐릭터 그릇 만들기 (핸드빌딩) 이색 체험",
-        "나만의 오브제 그릇 만들기 (핸드빌딩) 이색 체험",
-        "나만의 오브제 그릇 만들기 (물레) 이색 체험 데이트"
+        "나만의 오브제 그릇 만들기 (핸드빌딩) 이색 체험"
+      ]
+    },
+    {
+      "venueId": "venue_서울강북구_mghlyk",
+      "officialName": "서울 강북구",
+      "address": "서울특별시 강북구 월계로 173 (번동)",
+      "query": "서울 강북구 서울 강북구",
+      "priority": 24,
+      "performanceCount": 3,
+      "reviewFlags": [
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "<뮤지컬> 겨울특집 라이브 가족 뮤지컬 산타와루돌프의 크리스마스 기적 - 서울강북 (26/12/05 ~ 26/12/06)",
+        "<뮤지컬> 스크루지의 크리스마스 캐롤 - 서울강북 (26/12/12 ~ 26/12/13)",
+        "<뮤지컬> 루돌프와 싼타할아버지 - 서울강북 (26/12/25 ~ 26/12/26)"
       ]
     },
     {
@@ -2251,9 +2421,43 @@
         "insufficient_place_identity"
       ],
       "sampleTitles": [
+        "내 취향에 딱 맞는 향기로 만드는 천연 핸드크림 원데이클래스",
         "내 몸에도 건강하고, 환경에도 이로운 제로웨이스트 올인원 샴푸바 만들기",
-        "비누에 봄을 담아요, 플라워솝 압화비누 만들기",
-        "내 취향에 딱 맞는 향기로 만드는 천연 핸드크림 원데이클래스"
+        "비누에 봄을 담아요, 플라워솝 압화비누 만들기"
+      ]
+    },
+    {
+      "venueId": "venue_서울노원구_1n9htru",
+      "officialName": "서울 노원구",
+      "address": "서울특별시 노원구 노해로 502 지하1층",
+      "query": "서울 노원구 서울 노원구",
+      "priority": 24,
+      "performanceCount": 3,
+      "reviewFlags": [
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "<연극> 환상공간 (26/12/05)",
+        "<연극> 2026 방과후 공연놀이터(전회차패스권) (26/09/16 ~ 26/12/09)",
+        "<연극> 2026 방과후 공연놀이터(장르체험권) (26/09/16 ~ 26/12/09)"
+      ]
+    },
+    {
+      "venueId": "venue_서울용산구_1wtij3s",
+      "officialName": "서울 용산구",
+      "address": "서울 용산구 한강대로23길 55",
+      "query": "서울 용산구 서울 용산구",
+      "priority": 24,
+      "performanceCount": 3,
+      "reviewFlags": [
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "<팝업> 용산아이파크 (26/10/09 ~ 26/12/31)",
+        "<행사> 용산 아이파크몰 산리오캐릭터즈 크리스마스 'THE CHRISTMAS GIFT SHOP'(26/11/13 ~ 12/27)",
+        "<팝업> 모여봐요 동물의 숲 팝업 - 너굴 상점 (26/10/02 ~)"
       ]
     },
     {
@@ -2273,6 +2477,23 @@
         "도심 속 웰니스 순환, 루프 사우나",
         "아늑 시그니처 도심 속 웰니스 순환, 루프 사우나",
         "아늑 시그니처 호텔 서울 구로 시리즈 바이 메리어트"
+      ]
+    },
+    {
+      "venueId": "venue_울산북구_vy14yz",
+      "officialName": "울산 북구",
+      "address": "울산 북구 산업로 1010 (연암동, 북구청)",
+      "query": "울산 북구 울산 북구",
+      "priority": 24,
+      "performanceCount": 3,
+      "reviewFlags": [
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "<뮤지컬> 루돌프와 산타클로스 - 울산 (26/12/06)",
+        "<뮤지컬> 산타와 루돌프 - 울산 (26/12/13)",
+        "<뮤지컬> 메리크리스마스 산타할아버지 - 울산 (26/12/20)"
       ]
     },
     {
@@ -2308,8 +2529,297 @@
         "insufficient_place_identity"
       ],
       "sampleTitles": [
-        "소망컬러 소잉클래스",
-        "소망컬러 소잉클래스(단체클래스)"
+        "소망컬러 소잉클래스(단체클래스)",
+        "소망컬러 소잉클래스"
+      ]
+    },
+    {
+      "venueId": "venue_경기과천시_zbwpjo",
+      "officialName": "경기 과천시",
+      "address": "경기 과천시 중앙동 6-2",
+      "query": "경기 과천시 경기 과천시",
+      "priority": 16,
+      "performanceCount": 2,
+      "reviewFlags": [
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "<연극> 세상에서 가장 신기한 마술 - 과천 (26/12/12)",
+        "<뮤지컬> 매직컬 스크루지의 크리스마스 캐롤 - 과천 (26/12/19)"
+      ]
+    },
+    {
+      "venueId": "venue_경기김포시_1p5j9lp",
+      "officialName": "경기 김포시",
+      "address": "경기도 김포시 사우동 925",
+      "query": "경기 김포시 경기 김포시",
+      "priority": 16,
+      "performanceCount": 2,
+      "reviewFlags": [
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "<공연> 2026 키즈 마티네 콘서트 12월 - 김포 (26/12/19)",
+        "<뮤지컬> 애기봉 - 김포 (26/12/10 ~ 26/12/12)"
+      ]
+    },
+    {
+      "venueId": "venue_경기부천시_x1lntg",
+      "officialName": "경기 부천시",
+      "address": "경기도 부천시 원미구 장말로 107(상동)",
+      "query": "경기 부천시 경기 부천시",
+      "priority": 16,
+      "performanceCount": 2,
+      "reviewFlags": [
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "<뮤지컬> 매직크리스마스 (26/12/03 ~ 26/12/05)",
+        "<뮤지컬> 알라딘과 요술램프 - 부천 (26/12/25 ~ 26/12/26)"
+      ]
+    },
+    {
+      "venueId": "venue_경기수원시_jdljgq",
+      "officialName": "경기 수원시",
+      "address": "경기도 수원시 팔달구 인계로 123 (인계동)",
+      "query": "경기 수원시 경기 수원시",
+      "priority": 16,
+      "performanceCount": 2,
+      "reviewFlags": [
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "<뮤지컬> 크리스마스대소동(수원) (26/12/01 ~ 26/12/27)",
+        "<뮤지컬> 사과가쿵(수원) (27/01/02 ~ 27/02/14)"
+      ]
+    },
+    {
+      "venueId": "venue_경기안산시_55uirw",
+      "officialName": "경기 안산시",
+      "address": "경기도 안산시 단원구 적금로 202(고잔동) 올림픽기념관 공연장",
+      "query": "경기 안산시 경기 안산시",
+      "priority": 16,
+      "performanceCount": 2,
+      "reviewFlags": [
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "<뮤지컬> 겨울이야기 - 안산 (26/12/06)",
+        "<뮤지컬> (2026년성탄가족 뮤지컬) 빨간코 루돌프와산타클로스 - 안산 (26/12/24)"
+      ]
+    },
+    {
+      "venueId": "venue_경기양평군_1u0epg4",
+      "officialName": "경기 양평군",
+      "address": "경기도 양평군 곱다니길 55-2 봉상2리 일원",
+      "query": "경기 양평군 경기 양평군",
+      "priority": 16,
+      "performanceCount": 2,
+      "reviewFlags": [
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "<축제> 양평빙송어축제 (26/12/05 ~ 27/03/07)",
+        "양평빙송어축제"
+      ]
+    },
+    {
+      "venueId": "venue_경기용인시_1xhe6vy",
+      "officialName": "경기 용인시",
+      "address": "경기 용인시 처인구 동백죽전대로 61 (삼가동 28-6)",
+      "query": "경기 용인시 경기 용인시",
+      "priority": 16,
+      "performanceCount": 2,
+      "reviewFlags": [
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "<뮤지컬> 매직컬 스크루지 (26/11/25 ~ 26/12/27)",
+        "<전시> 색깔 없은 식물원은 심심해 (26/04/22 ~ 26/12/31)"
+      ]
+    },
+    {
+      "venueId": "venue_경기용인시_1cbhmro",
+      "officialName": "경기 용인시",
+      "address": "경기도 용인시 처인구 중부대로 1199 ( 처인구 삼가동 566번지 ) 문화예술원 3F",
+      "query": "경기 용인시 경기 용인시",
+      "priority": 16,
+      "performanceCount": 2,
+      "reviewFlags": [
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "<뮤지컬> 루돌프의 크리스마스 선물 - 용인 (26/12/25 ~ 26/12/27)",
+        "<공연> 클래식 어드벤처 - 용인 (26/04/11 ~ 26/12/12)"
+      ]
+    },
+    {
+      "venueId": "venue_경기의정부시_16nivdf",
+      "officialName": "경기 의정부시",
+      "address": "경기 의정부시 호암로 95 신한대학교 벧엘관",
+      "query": "경기 의정부시 경기 의정부시",
+      "priority": 16,
+      "performanceCount": 2,
+      "reviewFlags": [
+        "high_confidence_similarity_merge",
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "<뮤지컬> 타키포오 몬스터 전쟁의 서막 ; 더 좀비 - 의정부 (26/12/19 ~ 26/12/20)",
+        "<뮤지컬> 타키포오 - 의정부 (26/12/19 ~ 26/12/20)"
+      ]
+    },
+    {
+      "venueId": "venue_경기파주시_1c3g0iy",
+      "officialName": "경기 파주시",
+      "address": "경기 파주시 와석순환로 415 (와동동, 운정 행정복지센터)",
+      "query": "경기 파주시 경기 파주시",
+      "priority": 16,
+      "performanceCount": 2,
+      "reviewFlags": [
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "<뮤지컬> 루돌프의 크리스마스선물 - 파주 (26/12/06)",
+        "<뮤지컬> 산타클로스와 브레멘음악대 - 파주 (26/12/13)"
+      ]
+    },
+    {
+      "venueId": "venue_경기파주시_1svo9r8",
+      "officialName": "경기 파주시",
+      "address": "경기도 파주시 소리천로 67 (와동동) 운정호수공원 일대",
+      "query": "경기 파주시 경기 파주시",
+      "priority": 16,
+      "performanceCount": 2,
+      "reviewFlags": [
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "운정호수공원 불꽃축제",
+        "<축제> 운정호수공원 불꽃축제 (26/10/31 ~ 26/12/31)"
+      ]
+    },
+    {
+      "venueId": "venue_경기평택시_ddthcw",
+      "officialName": "경기 평택시",
+      "address": "경기도 평택시 경기대로 1366 (서정동 800)",
+      "query": "경기 평택시 경기 평택시",
+      "priority": 16,
+      "performanceCount": 2,
+      "reviewFlags": [
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "<뮤지컬> 아기돼지삼형제 - 늑대숲 또옹돼지 원정대 - 평택 (26/12/12 ~ 26/12/13)",
+        "<뮤지컬> 빨간모자와 늑대 - 평택북부 (26/12/26 ~ 26/12/27)"
+      ]
+    },
+    {
+      "venueId": "venue_경기포천시_cwcbua",
+      "officialName": "경기 포천시",
+      "address": "경기도 포천시 이동면 포화로 259 백운계곡관광단지",
+      "query": "경기 포천시 경기 포천시",
+      "priority": 16,
+      "performanceCount": 2,
+      "reviewFlags": [
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "<축제> 포천백운계곡 동장군축제 (26/12/24 ~ 27/02/09)",
+        "포천백운계곡 동장군축제"
+      ]
+    },
+    {
+      "venueId": "venue_경기화성시_100trmk",
+      "officialName": "경기 화성시",
+      "address": "경기도 화성시 태안로 145 (병점동 734번지)",
+      "query": "경기 화성시 경기 화성시",
+      "priority": 16,
+      "performanceCount": 2,
+      "reviewFlags": [
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "<뮤지컬> 에코와 멜로디의 애니멀 심포니 - 화성 (26/12/08)",
+        "<뮤지컬> 두근두근 새친구 - 화성 (26/12/12)"
+      ]
+    },
+    {
+      "venueId": "venue_경남진주시_hzzea3",
+      "officialName": "경남 진주시",
+      "address": "경상남도 진주시 강남로 215(칠암동) (52722) 경상남도 진주시 강남로 215 (칠암동)",
+      "query": "경남 진주시 경남 진주시",
+      "priority": 16,
+      "performanceCount": 2,
+      "reviewFlags": [
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "<뮤지컬> 크리스마스 in 아프리카 - 진주 (26/12/17 ~ 26/12/19)",
+        "<뮤지컬> 호두까기 인형 - 진주 (26/12/25)"
+      ]
+    },
+    {
+      "venueId": "venue_광주북구_z62sa2",
+      "officialName": "광주 북구",
+      "address": "광주광역시 북구 오룡동 1110-7 (첨단과기로176번길27)",
+      "query": "광주 북구 광주 북구",
+      "priority": 16,
+      "performanceCount": 2,
+      "reviewFlags": [
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "<뮤지컬> (2026년성탄가족 뮤지컬) 산타마을의 루돌프와산타클로스 - 광주 (26/12/06)",
+        "<뮤지컬> 2026년 어린이마술쇼 - 전남광주 (26/12/27)"
+      ]
+    },
+    {
+      "venueId": "venue_광주서구_qedb0s",
+      "officialName": "광주 서구",
+      "address": "광주 서구 내방로 152 (쌍촌동, 5.18 기념문화관)",
+      "query": "광주 서구 광주 서구",
+      "priority": 16,
+      "performanceCount": 2,
+      "reviewFlags": [
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "<공연> 버블J의 스노우버블쇼 - 광주 (26/12/06)",
+        "<뮤지컬> 루돌프와 산타클로스 - 광주 (26/12/19 ~ 26/12/20)"
+      ]
+    },
+    {
+      "venueId": "venue_광주서구_e869qk",
+      "officialName": "광주 서구",
+      "address": "광주광역시 서구 쌍촌동 1268 (내방동 152)",
+      "query": "광주 서구 광주 서구",
+      "priority": 16,
+      "performanceCount": 2,
+      "reviewFlags": [
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "<뮤지컬> 카봇크루가 되어줘! - 광주 (26/12/12 ~ 26/12/13)",
+        "<연극> 라이어 3탄 - 광주 (26/12/22 ~ 26/12/27)"
       ]
     },
     {
@@ -2326,8 +2836,56 @@
         "insufficient_place_identity"
       ],
       "sampleTitles": [
-        "꽃지카트장 ATV·카트·서바이벌 단품",
-        "꽃지카트장 ATV·카트·서바이벌 2종 PKG"
+        "꽃지카트장 ATV·카트·서바이벌 2종 PKG",
+        "꽃지카트장 ATV·카트·서바이벌 단품"
+      ]
+    },
+    {
+      "venueId": "venue_대구달서구_1qfh7nw",
+      "officialName": "대구 달서구",
+      "address": "대구광역시 달서구 두류공원로 200",
+      "query": "대구 달서구 대구 달서구",
+      "priority": 16,
+      "performanceCount": 2,
+      "reviewFlags": [
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "<축제> 이월드 '라이츠업: 윈터 원더랜드'(26/11/21 ~)",
+        "글로우사파리 대구(~ 26/12/31)"
+      ]
+    },
+    {
+      "venueId": "venue_대구수성구_sowuko",
+      "officialName": "대구 수성구",
+      "address": "대구 수성구 동대구로 176 (황금동)",
+      "query": "대구 수성구 대구 수성구",
+      "priority": 16,
+      "performanceCount": 2,
+      "reviewFlags": [
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "<뮤지컬> 시크릿쥬쥬 : 별의보석 - 대구 (26/12/12 ~ 26/12/13)",
+        "<뮤지컬> 산타와 루돌프 - 대구 (26/12/19 ~ 26/12/20)"
+      ]
+    },
+    {
+      "venueId": "venue_대구중구_d2ax56",
+      "officialName": "대구 중구",
+      "address": "대구광역시 중구 명덕로 333 (대봉동) 10층 프라임홀",
+      "query": "대구 중구 대구 중구",
+      "priority": 16,
+      "performanceCount": 2,
+      "reviewFlags": [
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "<뮤지컬> 산타클로스와브레멘음악대 - 대구 (26/12/19 ~ 26/12/25)",
+        "<뮤지컬> 버블S의 스노우버블쇼 - 대구 (26/12/26 ~ 26/12/27)"
       ]
     },
     {
@@ -2344,8 +2902,8 @@
         "insufficient_place_identity"
       ],
       "sampleTitles": [
-        "가죽공예 키링 만들기",
-        "나만의 카드지갑만들기"
+        "나만의 카드지갑만들기",
+        "가죽공예 키링 만들기"
       ]
     },
     {
@@ -2367,6 +2925,56 @@
       ]
     },
     {
+      "venueId": "venue_부산동구_of22b1",
+      "officialName": "부산 동구",
+      "address": "부산광역시 동구 범일2동 830-31 (자성로133번길16)",
+      "query": "부산 동구 부산 동구",
+      "priority": 16,
+      "performanceCount": 2,
+      "reviewFlags": [
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "<뮤지컬> 타키포오 - 부산 (26/12/30 ~ 26/12/31)",
+        "<뮤지컬> 대저택 끝 없는 문 - 부산 (27/01/03)"
+      ]
+    },
+    {
+      "venueId": "venue_부산해운대구_19wi5m6",
+      "officialName": "부산 해운대구",
+      "address": "부산광역시 해운대구 중동 1411-14 구남로, 해운대해수욕장 일원",
+      "query": "부산 해운대구 부산 해운대구",
+      "priority": 16,
+      "performanceCount": 2,
+      "reviewFlags": [
+        "alias_merge_candidate",
+        "high_confidence_similarity_merge",
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "<축제> 해운대 빛축제 (26/11/28 ~ 27/01/10)",
+        "해운대 빛축제"
+      ]
+    },
+    {
+      "venueId": "venue_서울강남구_xzwjmn",
+      "officialName": "서울 강남구",
+      "address": "서울 강남구 영동대로 513",
+      "query": "서울 강남구 서울 강남구",
+      "priority": 16,
+      "performanceCount": 2,
+      "reviewFlags": [
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "<행사> 별마당도서관 크리스마스 '도깨비 산타와 크리스마스'(26/11/13 ~ 27/01/31)",
+        "<축제> 2026 강남아이즈 미디어 윈터페스타(26/12/03 ~ 12/27)"
+      ]
+    },
+    {
       "venueId": "venue_서울강남구_vntjf9",
       "officialName": "서울 강남구",
       "address": "서울 강남구 선릉로100길 1",
@@ -2378,8 +2986,8 @@
         "insufficient_place_identity"
       ],
       "sampleTitles": [
-        "순은 99.9% 은점토로 나만의 목걸이 만들기",
-        "순은 99.9% 은점토로 세상에 단 하나뿐인 반지 만들기"
+        "순은 99.9% 은점토로 세상에 단 하나뿐인 반지 만들기",
+        "순은 99.9% 은점토로 나만의 목걸이 만들기"
       ]
     },
     {
@@ -2394,8 +3002,8 @@
         "insufficient_place_identity"
       ],
       "sampleTitles": [
-        "내추럴 핸드타이드 꽃다발 만들기 플라워 클래스",
-        "꽃다발 만들기 플라워 클래스"
+        "꽃다발 만들기 플라워 클래스",
+        "내추럴 핸드타이드 꽃다발 만들기 플라워 클래스"
       ]
     },
     {
@@ -2442,25 +3050,120 @@
         "insufficient_place_identity"
       ],
       "sampleTitles": [
-        "소마틱 필라테스 Somatics 1:1 체험수업",
-        "소마틱 필라테스 Somatics 1:1 월8회권"
+        "소마틱 필라테스 Somatics 1:1 월8회권",
+        "소마틱 필라테스 Somatics 1:1 체험수업"
       ]
     },
     {
-      "venueId": "venue_서울용산구_1e35197",
-      "officialName": "서울 용산구",
-      "address": "서울특별시 용산구 서빙고로 137 국립중앙박물관 외 전국 301개 박물관",
-      "query": "서울 용산구 서울 용산구",
+      "venueId": "venue_서울광진구_nh078k",
+      "officialName": "서울 광진구",
+      "address": "서울특별시 광진구 강변북로 2202",
+      "query": "서울 광진구 서울 광진구",
       "priority": 16,
       "performanceCount": 2,
       "reviewFlags": [
-        "high_confidence_similarity_merge",
         "needs_official_place_lookup",
         "insufficient_place_identity"
       ],
       "sampleTitles": [
-        "<행사> 2026 박물관·미술관 주간(~ 26/05/31)",
-        "<행사> 카카오프렌즈와 국중박 보물찾기(~ 26/05/31)"
+        "<행사> 한강플플 크리스마스 캔디케인(26/12/18 ~ 12/27)",
+        "<행사> 로맨틱 한강 크리스마스 마켓 2026(26/12/24 ~ 12/27)"
+      ]
+    },
+    {
+      "venueId": "venue_서울마포구_fycqsh",
+      "officialName": "서울 마포구",
+      "address": "서울 마포구 양화로 188",
+      "query": "서울 마포구 서울 마포구",
+      "priority": 16,
+      "performanceCount": 2,
+      "reviewFlags": [
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "<팝업> 퍼펫순순 팝업 홍대 (26/11/27 ~ 26/12/10)",
+        "<팝업> 연도문구 팝업 - 우주정거장점 (26/09/11 ~ 26/12/06)"
+      ]
+    },
+    {
+      "venueId": "venue_서울마포구_1w5ca0f",
+      "officialName": "서울 마포구",
+      "address": "서울특별시 마포구 양화로 45 메세나폴리스 2 층 (서교동 490)",
+      "query": "서울 마포구 서울 마포구",
+      "priority": 16,
+      "performanceCount": 2,
+      "reviewFlags": [
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "<뮤지컬> 달라도 친구야! (26/12/24 ~ 27/01/10)",
+        "<뮤지컬> 엄마가 유령이 되었어! (26/12/24 ~ 27/03/01)"
+      ]
+    },
+    {
+      "venueId": "venue_서울영등포구_1c29dkq",
+      "officialName": "서울 영등포구",
+      "address": "서울특별시 영등포구 국회대로 596(당산동3가) , 영등포아트홀",
+      "query": "서울 영등포구 서울 영등포구",
+      "priority": 16,
+      "performanceCount": 2,
+      "reviewFlags": [
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "<뮤지컬> 로보카폴리 - 브룸스타운의 에너지를 지켜라! (26/12/12 ~ 26/12/13)",
+        "<뮤지컬> 두근두근 새친구 - 서울 (26/12/24 ~ 26/12/27)"
+      ]
+    },
+    {
+      "venueId": "venue_서울영등포구_4k72no",
+      "officialName": "서울 영등포구",
+      "address": "서울 영등포구 여의대로 108",
+      "query": "서울 영등포구 서울 영등포구",
+      "priority": 16,
+      "performanceCount": 2,
+      "reviewFlags": [
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "<팝업> 치이카와 클리닉 팝업 (26/11/27 ~ 27/01/10)",
+        "<팝업> 2026 더현대 서울 크리스마스 빌리지(26/11/10 ~ 12/31)"
+      ]
+    },
+    {
+      "venueId": "venue_서울종로구_42sf3k",
+      "officialName": "서울 종로구",
+      "address": "서울특별시 종로구 동숭길 145 3층 스케치홀",
+      "query": "서울 종로구 서울 종로구",
+      "priority": 16,
+      "performanceCount": 2,
+      "reviewFlags": [
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "<연극> 급식왕 - 스마트폰이 사라졌다 (26/12/12 ~ 27/01/02)",
+        "<연극> 급식왕 - 급식이사라졌다 (24/12/14 ~ 26/12/12)"
+      ]
+    },
+    {
+      "venueId": "venue_서울종로구_vrczxe",
+      "officialName": "서울 종로구",
+      "address": "서울특별시 종로구 효자동 70-1",
+      "query": "서울 종로구 서울 종로구",
+      "priority": 16,
+      "performanceCount": 2,
+      "reviewFlags": [
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "<뮤지컬> 빨간모자와 크리스마스 (26/12/02 ~ 26/12/27)",
+        "<연극> 놀부전 (27/01/01 ~ 27/01/31)"
       ]
     },
     {
@@ -2480,22 +3183,99 @@
       ]
     },
     {
-      "venueId": "venue_엘에스컴퍼니맘맘_14aslcj",
-      "officialName": "엘에스컴퍼니 맘맘",
-      "address": "엘에스컴퍼니 맘맘",
-      "query": "엘에스컴퍼니 맘맘 엘에스컴퍼니 맘맘",
+      "venueId": "venue_서울중구_ritslf",
+      "officialName": "서울 중구",
+      "address": "서울 중구 을지로 281",
+      "query": "서울 중구 서울 중구",
       "priority": 16,
       "performanceCount": 2,
       "reviewFlags": [
-        "alias_merge_candidate",
-        "invalid_coordinate",
-        "missing_detailed_address",
         "needs_official_place_lookup",
         "insufficient_place_identity"
       ],
       "sampleTitles": [
-        "63 스카이피크닉 입장권",
-        "스카이라인 루지 연간회원권"
+        "<행사> SEOULCon 서울콘 2026(26/12/29 ~ 27/01/01)",
+        "<행사> 서울라이트 DDP 2026 겨울(26/12/11 ~ 27/01/31)"
+      ]
+    },
+    {
+      "venueId": "venue_인천계양구_4eii34",
+      "officialName": "인천 계양구",
+      "address": "인천광역시 계양구 방축동 108-1",
+      "query": "인천 계양구 인천 계양구",
+      "priority": 16,
+      "performanceCount": 2,
+      "reviewFlags": [
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "<뮤지컬> 산타우체국 - 인천 (26/12/12 ~ 26/12/27)",
+        "<뮤지컬> 스노우쇼 - 인천 (26/12/29 ~ 27/01/17)"
+      ]
+    },
+    {
+      "venueId": "venue_인천서구_1rtdr6m",
+      "officialName": "인천 서구",
+      "address": "인천광역시 서구 청라대로 20 (청라동) 청라블루노바홀",
+      "query": "인천 서구 인천 서구",
+      "priority": 16,
+      "performanceCount": 2,
+      "reviewFlags": [
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "<뮤지컬> 루돌프의 크리스마스 선물 - 인천 (26/12/12 ~ 26/12/13)",
+        "<뮤지컬> 호두까기 인형 - 인천 (26/12/19)"
+      ]
+    },
+    {
+      "venueId": "venue_인천서구_66chvm",
+      "officialName": "인천 서구",
+      "address": "인천광역시 서구 마전동 산147",
+      "query": "인천 서구 인천 서구",
+      "priority": 16,
+      "performanceCount": 2,
+      "reviewFlags": [
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "<뮤지컬> 호두까기인형 - 인천 (26/12/26 ~ 26/12/27)",
+        "<뮤지컬> 켓츠 - 인천 (26/12/26 ~ 26/12/27)"
+      ]
+    },
+    {
+      "venueId": "venue_전북전주시_10yeujj",
+      "officialName": "전북 전주시",
+      "address": "전라북도 전주시 덕진구 덕진동2가 190-1",
+      "query": "전북 전주시 전북 전주시",
+      "priority": 16,
+      "performanceCount": 2,
+      "reviewFlags": [
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "<뮤지컬> 오리지널 과학마술콘서트 시즌2 (전주) (26/12/12 ~ 26/12/13)",
+        "<뮤지컬> (2026년성탄가족 뮤지컬) 빨간코 루돌프와산타클로스 - 전주 (26/12/20)"
+      ]
+    },
+    {
+      "venueId": "venue_전북전주시_1tnp2g4",
+      "officialName": "전북 전주시",
+      "address": "전라북도 전주시 덕진구 안덕원로 71",
+      "query": "전북 전주시 전북 전주시",
+      "priority": 16,
+      "performanceCount": 2,
+      "reviewFlags": [
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "<뮤지컬> 엄마까투리 - 유치원도,도시도 처음이야! - 전주 (26/12/25 ~ 26/12/26)",
+        "<뮤지컬> 겨울이야기 - 전주 (26/12/27)"
       ]
     },
     {
@@ -2514,6 +3294,22 @@
       "sampleTitles": [
         "쥬니멀 실내동물원 할인이용권",
         "아이랑 가볼만한곳!! 쥬니멀동물원"
+      ]
+    },
+    {
+      "venueId": "venue_충남당진시_znpv6u",
+      "officialName": "충남 당진시",
+      "address": "충청남도 당진시 무수동2길 25-21(읍내동)",
+      "query": "충남 당진시 충청남도 당진시",
+      "priority": 16,
+      "performanceCount": 2,
+      "reviewFlags": [
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "<연극> 스카팽 - 당진 (26/12/18 ~ 26/12/20)",
+        "<뮤지컬> 호두까기인형 - 당진 (26/12/25)"
       ]
     },
     {
@@ -2632,6 +3428,141 @@
       ]
     },
     {
+      "venueId": "venue_강원강릉시_1jyrvvz",
+      "officialName": "강원 강릉시",
+      "address": "강원특별자치도 강릉시 경강로 2111",
+      "query": "강원 강릉시 강원 강릉시",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "<축제> 제6회 강릉크리스마스겨울축제(26/11/22 ~ 27/01/09)"
+      ]
+    },
+    {
+      "venueId": "venue_강원영월군_j05cq9",
+      "officialName": "강원 영월군",
+      "address": "강원특별자치도 영월군 영월읍 단종로 24 영월문화예술회관",
+      "query": "강원 영월군 강원 영월군",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "<뮤지컬> 슈퍼거북, 슈퍼 토끼 - 영월 (26/12/05)"
+      ]
+    },
+    {
+      "venueId": "venue_강원원주시_1bfewhj",
+      "officialName": "강원 원주시",
+      "address": "강원도 원주시 문막읍 비야동길 11 후용공연예술센터",
+      "query": "강원 원주시 강원 원주시",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "<연극> 망태 할아버지가 온다 - 원주 (26/12/12 ~ 26/12/13)"
+      ]
+    },
+    {
+      "venueId": "venue_강원춘천시_lj5wns",
+      "officialName": "강원 춘천시",
+      "address": "강원도 춘천시 공지로 121-1 (석사동 310-5 )",
+      "query": "강원 춘천시 강원 춘천시",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "<연극> 창작인형극으로 만나는 작가 김유정, 봄봄 - 춘천 (26/12/05 ~ 26/12/06)"
+      ]
+    },
+    {
+      "venueId": "venue_강원춘천시_1bvevea",
+      "officialName": "강원 춘천시",
+      "address": "강원특별자치도 춘천시 영서로 3017",
+      "query": "강원 춘천시 강원 춘천시",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "<축제> 제38회 춘천인형극제 (26/07/31 ~ 26/12/26)"
+      ]
+    },
+    {
+      "venueId": "venue_강원춘천시_1yjia18",
+      "officialName": "강원 춘천시",
+      "address": "강원도 춘천시 한림대학길 1(옥천동) 일송아트홀",
+      "query": "강원 춘천시 강원 춘천시",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "<뮤지컬> 호두까기 인형 - 춘천 (26/12/26)"
+      ]
+    },
+    {
+      "venueId": "venue_강원춘천시_z2rn50",
+      "officialName": "강원 춘천시",
+      "address": "강원도 춘천시 효자상길 5번길 13(효자동)",
+      "query": "강원 춘천시 강원 춘천시",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "<뮤지컬> 시크릿쥬쥬 : 별의보석 - 잃어버린 빛을 찾아서 - 춘천 (26/12/27)"
+      ]
+    },
+    {
+      "venueId": "venue_강원춘천시_lyizim",
+      "officialName": "강원 춘천시",
+      "address": "강원 춘천시 하중도길 128",
+      "query": "강원 춘천시 강원 춘천시",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "<축제> 2026 레고랜드 크리스마스 'CHRISTMAS AT LEGOLAND'(26/11/20 ~ 12/27)"
+      ]
+    },
+    {
+      "venueId": "venue_강원평창군_1dqjkfk",
+      "officialName": "강원 평창군",
+      "address": "강원특별자치도 평창군 진부면 경강로 3562",
+      "query": "강원 평창군 강원 평창군",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "<축제> 평창송어축제 (27/01/01 ~ 27/01/31)"
+      ]
+    },
+    {
       "venueId": "venue_강화레포츠파크_8r2bco",
       "officialName": "강화레포츠파크",
       "address": "강화레포츠파크",
@@ -2649,9 +3580,24 @@
       ]
     },
     {
-      "venueId": "venue_경기고양시_an8smx",
+      "venueId": "venue_경기가평군_18cb70w",
+      "officialName": "경기 가평군",
+      "address": "경기도 가평군 상면 수목원로 432",
+      "query": "경기 가평군 경기 가평군",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "<축제> 아침고요수목원 오색별빛정원전(26/12/04 ~ 27/03/14)"
+      ]
+    },
+    {
+      "venueId": "venue_경기고양시_csfbyv",
       "officialName": "경기 고양시",
-      "address": "경기도 고양시 일산서구 킨텍스로 217-60 킨텍스 제2전시장 6홀",
+      "address": "경기 고양시 덕양구 어울림로 33 (성사동, 고양어울림누리)",
       "query": "경기 고양시 경기 고양시",
       "priority": 8,
       "performanceCount": 1,
@@ -2660,13 +3606,28 @@
         "insufficient_place_identity"
       ],
       "sampleTitles": [
-        "<전시> 원피스 이모션(~ 26/05/27)"
+        "<공연> 버블J의 스노우버블쇼 - 고양 (26/12/19 ~ 26/12/20)"
       ]
     },
     {
-      "venueId": "venue_경기과천시_1aqedr9",
+      "venueId": "venue_경기고양시_17ivp82",
+      "officialName": "경기 고양시",
+      "address": "경기 고양시 덕양구 고양대로 1955",
+      "query": "경기 고양시 경기 고양시",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "<행사> 스타필드 고양 크리스마스 '별빛 소원숲'(26/11/13 ~ 12/27)"
+      ]
+    },
+    {
+      "venueId": "venue_경기과천시_afkybf",
       "officialName": "경기 과천시",
-      "address": "경기도 과천시 대공원광장로 80 종합안내소",
+      "address": "경기도 과천시 광명로 313 국립현대미술관 어린이미술관",
       "query": "경기 과천시 경기 과천시",
       "priority": 8,
       "performanceCount": 1,
@@ -2675,7 +3636,82 @@
         "insufficient_place_identity"
       ],
       "sampleTitles": [
-        "<행사> 핑크퐁 레인보우 미션(~ 26/07/05)"
+        "<전시> 오~감각미술관(~ 27/02/21)"
+      ]
+    },
+    {
+      "venueId": "venue_경기과천시_19ffgla",
+      "officialName": "경기 과천시",
+      "address": "경기 과천시 광명로 181",
+      "query": "경기 과천시 경기 과천시",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "<행사> 서울랜드 크리스마스 마켓(26/10/17 ~)"
+      ]
+    },
+    {
+      "venueId": "venue_경기광명시_63imrd",
+      "officialName": "경기 광명시",
+      "address": "경기 광명시 철망산로 2 (하안동, 평생학습원) 광명문화예술교육지원센터 (광명극장)",
+      "query": "경기 광명시 경기 광명시",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "<뮤지컬> 루돌프와 산타클로스 - 광명 (26/12/05)"
+      ]
+    },
+    {
+      "venueId": "venue_경기광명시_7ztqei",
+      "officialName": "경기 광명시",
+      "address": "경기 광명시 오리로 703",
+      "query": "경기 광명시 경기 광명시",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "<전시> 광명업사이클아트센터 「비닐 리;뷰」 (26/11/07 ~ 27/02/28)"
+      ]
+    },
+    {
+      "venueId": "venue_경기구리시_1r3q0wn",
+      "officialName": "경기 구리시",
+      "address": "경기도 구리시 건원대로34번길 32-10 구리시 청소년수련관",
+      "query": "경기 구리시 경기 구리시",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "<뮤지컬> 겨울이야기 - 구리 (26/12/19)"
+      ]
+    },
+    {
+      "venueId": "venue_경기군포시_75zdkm",
+      "officialName": "경기 군포시",
+      "address": "경기도 군포시 고산로 263 (당동 871-1) 군포문화센터 5층 상상극장",
+      "query": "경기 군포시 경기 군포시",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "<연극> 돈키호테의 모험 이야기 - 군포 (26/12/17 ~ 26/12/19)"
       ]
     },
     {
@@ -2724,9 +3760,99 @@
       ]
     },
     {
-      "venueId": "venue_경기수원시_18zs0cv",
+      "venueId": "venue_경기김포시_1n79ktm",
+      "officialName": "경기 김포시",
+      "address": "경기도 김포시 고촌읍 아라육로152번길 100 현대프리미엄아울렛 김포점",
+      "query": "경기 김포시 경기 김포시",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "<행사> 현대프리미엄아울렛 김포점 크리스마스 'Christmas in NYC'(26/11/12 ~ 12/31)"
+      ]
+    },
+    {
+      "venueId": "venue_경기김포시_w5phg8",
+      "officialName": "경기 김포시",
+      "address": "경기도 김포시 고촌읍 아라육로152번길 100 현대프리미엄아울렛 웨스트 이스트동 사이 브릿지 지하",
+      "query": "경기 김포시 경기 김포시",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "<팝업> 레고플레이그라운드(~ 26/12/31)"
+      ]
+    },
+    {
+      "venueId": "venue_경기부천시_1x7slmx",
+      "officialName": "경기 부천시",
+      "address": "경기도 부천시 원미구 부일로 365(중동)",
+      "query": "경기 부천시 경기 부천시",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "<뮤지컬> 엄마까투리 - 유치원도,도시도 처음이야 - 부천 (26/12/12 ~ 26/12/13)"
+      ]
+    },
+    {
+      "venueId": "venue_경기부천시_17qme5i",
+      "officialName": "경기 부천시",
+      "address": "경기도 부천시 길주로 1(상동)",
+      "query": "경기 부천시 경기 부천시",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "<뮤지컬> 크리스마스대소동(부천) (26/12/14 ~ 26/12/27)"
+      ]
+    },
+    {
+      "venueId": "venue_경기성남시_539lx0",
+      "officialName": "경기 성남시",
+      "address": "경기도 성남시 수정구 수정로171번길 10(태평동)",
+      "query": "경기 성남시 경기 성남시",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "<뮤지컬> Run it up, 팀 나빠 - 성남 (26/12/19 ~ 26/12/20)"
+      ]
+    },
+    {
+      "venueId": "venue_경기성남시_qagkr2",
+      "officialName": "경기 성남시",
+      "address": "경기도 성남시 중원구 양현로405번길 12(여수동) Tli아트센터",
+      "query": "경기 성남시 경기 성남시",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "<뮤지컬> 뚝딱하니 어흥 - 성남 (26/12/10 ~ 26/12/16)"
+      ]
+    },
+    {
+      "venueId": "venue_경기수원시_169bwf7",
       "officialName": "경기 수원시",
-      "address": "경기도 수원시 장안구 송정로 19 수원시미술전시관",
+      "address": "경기도 수원시 팔달구 효원로307번길 20 경기아트센터",
       "query": "경기 수원시 경기 수원시",
       "priority": 8,
       "performanceCount": 1,
@@ -2735,31 +3861,29 @@
         "insufficient_place_identity"
       ],
       "sampleTitles": [
-        "<전시> 그린그린 뮤지엄 : 별가루 신비정원 (~ 26/07/24)"
+        "<연극> 붓바람 - 수원 (26/12/23 ~ 26/12/24)"
       ]
     },
     {
-      "venueId": "venue_경기양주시_2yl2ej",
-      "officialName": "경기 양주시",
-      "address": "경기 양주시",
-      "query": "경기 양주시 경기 양주시",
+      "venueId": "venue_경기수원시_1ornuuf",
+      "officialName": "경기 수원시",
+      "address": "경기도 수원시 권선구 호매실로 237(호매실동) 2층",
+      "query": "경기 수원시 경기 수원시",
       "priority": 8,
       "performanceCount": 1,
       "reviewFlags": [
-        "invalid_coordinate",
-        "missing_detailed_address",
         "needs_official_place_lookup",
         "insufficient_place_identity"
       ],
       "sampleTitles": [
-        "［양주］ 어드벤처시티 이용권"
+        "<뮤지컬> 스크루지 아저씨의 크리스마스 캐롤 - 수원 (26/12/26 ~ 26/12/27)"
       ]
     },
     {
-      "venueId": "venue_경기양주시_54ati1",
-      "officialName": "경기 양주시",
-      "address": "경기도 양주시 부흥로1399번길 47 양주별산대놀이마당",
-      "query": "경기 양주시 경기 양주시",
+      "venueId": "venue_경기수원시_c29zcy",
+      "officialName": "경기 수원시",
+      "address": "경기도 수원시 팔달구 덕영대로 924(매산로1가) AK플라자 수원 6층 AK ARTHALL",
+      "query": "경기 수원시 경기 수원시",
       "priority": 8,
       "performanceCount": 1,
       "reviewFlags": [
@@ -2767,14 +3891,14 @@
         "insufficient_place_identity"
       ],
       "sampleTitles": [
-        "2026 무형유산 상설공연 '별소굿' (~ 26/06/30)"
+        "<연극> 과학에빠진 마술사 (수원AK홀) (26/12/25)"
       ]
     },
     {
-      "venueId": "venue_경기양평군_1u0epg4",
-      "officialName": "경기 양평군",
-      "address": "경기도 양평군 곱다니길 55-2 봉상2리 일원",
-      "query": "경기 양평군 경기 양평군",
+      "venueId": "venue_경기수원시_7mq4n4",
+      "officialName": "경기 수원시",
+      "address": "경기도 수원시 장안구 정자동 111-14 스타필드 수원",
+      "query": "경기 수원시 경기 수원시",
       "priority": 8,
       "performanceCount": 1,
       "reviewFlags": [
@@ -2782,1129 +3906,7 @@
         "insufficient_place_identity"
       ],
       "sampleTitles": [
-        "양평빙송어축제"
-      ]
-    },
-    {
-      "venueId": "venue_경기용인시_q65mtx",
-      "officialName": "경기 용인시",
-      "address": "경기도 용인시 기흥구 동백3로 79 용인시박물관 용인시박물관",
-      "query": "경기 용인시 경기 용인시",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "<전시> 함께 킥오프: 우리들의 축구 도시 용인 (~26/12/06)"
-      ]
-    },
-    {
-      "venueId": "venue_경기이천시_hpv8t8",
-      "officialName": "경기 이천시",
-      "address": "경기 이천시",
-      "query": "경기 이천시 경기 이천시",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "invalid_coordinate",
-        "missing_detailed_address",
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "［경기 이천］ 파밀리에 승마장 승마체험(입장권/승마체험/레슨/재활)"
-      ]
-    },
-    {
-      "venueId": "venue_경기파주시_1svo9r8",
-      "officialName": "경기 파주시",
-      "address": "경기도 파주시 소리천로 67 (와동동) 운정호수공원 일대",
-      "query": "경기 파주시 경기 파주시",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "운정호수공원 불꽃축제"
-      ]
-    },
-    {
-      "venueId": "venue_경기파주시_13sff7f",
-      "officialName": "경기 파주시",
-      "address": "경기도 파주시 탄현면 헤이리로 30",
-      "query": "경기 파주시 경기 파주시",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "<전시> 위시캣 매직카드가 왔다냥 (26/05/05 ~ 28/12/31)"
-      ]
-    },
-    {
-      "venueId": "venue_경기파주시_1q59h0w",
-      "officialName": "경기 파주시",
-      "address": "경기 파주시 탄현면 헤이리마을길 59-58",
-      "query": "경기 파주시 경기 파주시",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "invalid_coordinate",
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "헤이리 93뮤지엄 에로틱 성박물관"
-      ]
-    },
-    {
-      "venueId": "venue_경기포천시_cwcbua",
-      "officialName": "경기 포천시",
-      "address": "경기도 포천시 이동면 포화로 259 백운계곡관광단지",
-      "query": "경기 포천시 경기 포천시",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "포천백운계곡 동장군축제"
-      ]
-    },
-    {
-      "venueId": "venue_경기포천시_o9ljga",
-      "officialName": "경기 포천시",
-      "address": "경기도 포천시 관인면 창동로 832 포천 한탄강 생태경관단지",
-      "query": "경기 포천시 경기 포천시",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "2026 포천 한탄강 봄 가든페스타(~ 26/06/07)"
-      ]
-    },
-    {
-      "venueId": "venue_경기하남시_ggo4ut",
-      "officialName": "경기 하남시",
-      "address": "경기 하남시 미사강변대로226번길",
-      "query": "경기 하남시 경기 하남시",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "카네이션 미니바구니 세트"
-      ]
-    },
-    {
-      "venueId": "venue_경기화성시_1orxg53",
-      "officialName": "경기 화성시",
-      "address": "경기도 화성시 동탄구 동탄대로5길 21 라크몽B동 3층",
-      "query": "경기 화성시 경기 화성시",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "<전시> Earth? Us! - 복수의 존재(~ 26/06/27)"
-      ]
-    },
-    {
-      "venueId": "venue_경남진주시_8kplek",
-      "officialName": "경남 진주시",
-      "address": "경상남도 진주시 문산읍 월아산로 994 진주실크박물관",
-      "query": "경남 진주시 경남 진주시",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "<전시> 금기숙작품전 – 비움을 엮다(~ 26/09/27)"
-      ]
-    },
-    {
-      "venueId": "venue_광진구_1jffdyp",
-      "officialName": "광진구",
-      "address": "서울 광진구 능동로 216",
-      "query": "광진구 서울 광진구",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "감성 민화 - 원데이 판넬 드로잉 클래스"
-      ]
-    },
-    {
-      "venueId": "venue_군산오션팔레트_1bfcje5",
-      "officialName": "군산 오션팔레트",
-      "address": "군산 오션팔레트",
-      "query": "군산 오션팔레트 군산 오션팔레트",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "invalid_coordinate",
-        "missing_detailed_address",
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "군산 오션팔레트 입장권(해양체험/비누/연날리기/스쿠버/서핑)"
-      ]
-    },
-    {
-      "venueId": "venue_굼벵이브라더스_1dj45xm",
-      "officialName": "굼벵이브라더스",
-      "address": "굼벵이브라더스",
-      "query": "굼벵이브라더스 굼벵이브라더스",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "invalid_coordinate",
-        "missing_detailed_address",
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "아이랑 가볼만한곳! 굼벵이브라더스 이용권(음료/아이스크림 택1 포함)"
-      ]
-    },
-    {
-      "venueId": "venue_김포딸기체험_1vsggm7",
-      "officialName": "김포 딸기체험",
-      "address": "김포 딸기체험",
-      "query": "김포 딸기체험 김포 딸기체험",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "invalid_coordinate",
-        "missing_detailed_address",
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "영일 딸기체험"
-      ]
-    },
-    {
-      "venueId": "venue_담양오랑쥬마을_1jqieb7",
-      "officialName": "담양 오랑쥬마을",
-      "address": "담양 오랑쥬마을",
-      "query": "담양 오랑쥬마을 담양 오랑쥬마을",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "alias_merge_candidate",
-        "invalid_coordinate",
-        "missing_detailed_address",
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "담양오랑쥬마을 테마파크 눈썰매장"
-      ]
-    },
-    {
-      "venueId": "venue_대구달서구_1qfh7nw",
-      "officialName": "대구 달서구",
-      "address": "대구광역시 달서구 두류공원로 200",
-      "query": "대구 달서구 대구 달서구",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "글로우사파리 대구(~ 26/12/31)"
-      ]
-    },
-    {
-      "venueId": "venue_대구mh컨벤션_1lbr2f4",
-      "officialName": "대구MH컨벤션",
-      "address": "etc 대구MH컨벤션",
-      "query": "대구MH컨벤션 etc 대구mh컨벤션",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "alias_merge_candidate",
-        "invalid_coordinate",
-        "missing_detailed_address",
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "이은하 런치 앤 디너쇼"
-      ]
-    },
-    {
-      "venueId": "venue_대전서구_68f0zt",
-      "officialName": "대전 서구",
-      "address": "대전광역시 서구 둔산대로 155 대전시립미술관",
-      "query": "대전 서구 대전 서구",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "<전시> 앤디 워홀: 예술을 팔다(~ 26/06/21)"
-      ]
-    },
-    {
-      "venueId": "venue_대전대학교_1294ne2",
-      "officialName": "대전대학교",
-      "address": "etc 대전대학교",
-      "query": "대전대학교 etc 대전대학교",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "alias_merge_candidate",
-        "invalid_coordinate",
-        "missing_detailed_address",
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "더 보컬"
-      ]
-    },
-    {
-      "venueId": "venue_더베이54_ezgj5i",
-      "officialName": "더베이54",
-      "address": "더베이54",
-      "query": "더베이54 더베이54",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "invalid_coordinate",
-        "missing_detailed_address",
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "시흥 거북섬 더베이54 아쿠아리움 체험형 관상어 테마파크"
-      ]
-    },
-    {
-      "venueId": "venue_더위크앤리조트_1n6lkgz",
-      "officialName": "더위크앤리조트",
-      "address": "더위크앤리조트",
-      "query": "더위크앤리조트 더위크앤리조트",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "invalid_coordinate",
-        "missing_detailed_address",
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "더위크앤리조트 아쿠아벤처 비수기 이용권"
-      ]
-    },
-    {
-      "venueId": "venue_도이조이키즈파크_18h24vb",
-      "officialName": "도이조이 키즈파크",
-      "address": "도이조이 키즈파크",
-      "query": "도이조이 키즈파크 도이조이 키즈파크",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "invalid_coordinate",
-        "missing_detailed_address",
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "오감발달 도이조이 빛색깔놀이 체험전"
-      ]
-    },
-    {
-      "venueId": "venue_로라바운스_qyz3sz",
-      "officialName": "로라바운스",
-      "address": "로라바운스",
-      "query": "로라바운스 로라바운스",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "alias_merge_candidate",
-        "invalid_coordinate",
-        "missing_detailed_address",
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "로라바운스 천호점 &amp; 로바주"
-      ]
-    },
-    {
-      "venueId": "venue_루미잼아뜰리에_1g6vdfl",
-      "officialName": "루미잼 아뜰리에",
-      "address": "루미잼 아뜰리에",
-      "query": "루미잼 아뜰리에 루미잼 아뜰리에",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "invalid_coordinate",
-        "missing_detailed_address",
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "루미잼 아뜰리에 키즈 테마파크 이용권"
-      ]
-    },
-    {
-      "venueId": "venue_리버스펀랜드_n8wf9d",
-      "officialName": "리버스펀랜드",
-      "address": "jeju 리버스펀랜드",
-      "query": "리버스펀랜드 jeju 리버스펀랜드",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "invalid_coordinate",
-        "missing_detailed_address",
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "［제주］ 리버스펀랜드 / 사계절 썰매장 에어바운스"
-      ]
-    },
-    {
-      "venueId": "venue_맑은샘워터랜드찜질방_f65w2f",
-      "officialName": "맑은샘워터랜드 찜질방",
-      "address": "맑은샘워터랜드 찜질방",
-      "query": "맑은샘워터랜드 찜질방 맑은샘워터랜드 찜질방",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "invalid_coordinate",
-        "missing_detailed_address",
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "장유 찜질방 추천 맑은샘워터랜드 찜질방사우나 이용권"
-      ]
-    },
-    {
-      "venueId": "venue_바래봉눈썰매축제_1mrcjlh",
-      "officialName": "바래봉 눈썰매축제",
-      "address": "바래봉 눈썰매축제",
-      "query": "바래봉 눈썰매축제 바래봉 눈썰매축제",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "invalid_coordinate",
-        "missing_detailed_address",
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "지리산 남원 바래봉 눈썰매축제(눈썰매장 이용가능!!)"
-      ]
-    },
-    {
-      "venueId": "venue_방탈출미로_oa2w3l",
-      "officialName": "방탈출미로",
-      "address": "서울특별시 은평구 연서로29길 16, 3층 방탈출미로",
-      "query": "방탈출미로 서울 은평구",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "방탈출미로(은평)"
-      ]
-    },
-    {
-      "venueId": "venue_방탈출미로_5lz442",
-      "officialName": "방탈출미로",
-      "address": "서울 은평구 연서로29길 16",
-      "query": "방탈출미로 서울 은평구",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "［서울 은평구］ 방탈출 카페 : 방탈출 미로(평일한정특가)"
-      ]
-    },
-    {
-      "venueId": "venue_백자산온천_1c7dan4",
-      "officialName": "백자산온천",
-      "address": "백자산온천",
-      "query": "백자산온천 백자산온천",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "invalid_coordinate",
-        "missing_detailed_address",
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "백자산온천 사우나&amp;노천탕 이용권"
-      ]
-    },
-    {
-      "venueId": "venue_보이즈인더후드_1p9e1cz",
-      "officialName": "보이즈인더후드",
-      "address": "보이즈인더후드",
-      "query": "보이즈인더후드 보이즈인더후드",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "invalid_coordinate",
-        "missing_detailed_address",
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "보이즈인더후드 스케이트파크 원데이 레슨 힙하게 배우는 하루!"
-      ]
-    },
-    {
-      "venueId": "venue_부산기장군_pb47gx",
-      "officialName": "부산 기장군",
-      "address": "부산광역시 기장군 기장읍 기장해안로 267-7 빌라쥬 드 아난티 엘.피. 크리스탈 1F",
-      "query": "부산 기장군 부산 기장군",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "<전시> 푸룻푸룻프렌즈 : 빠씨를 찾아서 - 부산 (~ 26/05/05)"
-      ]
-    },
-    {
-      "venueId": "venue_부산수영구과정로79번길331층은하초코기사단_1ow3sr8",
-      "officialName": "부산 수영구 과정로79번길 33 1층 은하초코기사단",
-      "address": "부산 수영구 과정로79번길 33 (망미동) 1층 은하초코기사단",
-      "query": "1층 은하초코기사단 부산 수영구",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "invalid_coordinate",
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "수제초콜릿 만들기"
-      ]
-    },
-    {
-      "venueId": "venue_부산해운대구_1q08ffr",
-      "officialName": "부산 해운대구",
-      "address": "부산 해운대구 해운대해변로 84",
-      "query": "부산 해운대구 부산 해운대구",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "［부산 해운대］ 부산 요트투어 요트와 특가"
-      ]
-    },
-    {
-      "venueId": "venue_분황사_mcf6x2",
-      "officialName": "분황사",
-      "address": "분황사",
-      "query": "분황사 분황사",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "invalid_coordinate",
-        "missing_detailed_address",
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "공쌤과 국립경주박물관, 분황사 나들이 갈 사람 손!"
-      ]
-    },
-    {
-      "venueId": "venue_브레드이발소타운_vhc1d1",
-      "officialName": "브레드이발소타운",
-      "address": "브레드이발소타운",
-      "query": "브레드이발소타운 브레드이발소타운",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "invalid_coordinate",
-        "missing_detailed_address",
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "시흥 거북섬 브레드이발소타운 시화점 이용권 (12월)"
-      ]
-    },
-    {
-      "venueId": "venue_브릭홀_138z7cm",
-      "officialName": "브릭홀",
-      "address": "etc 브릭홀",
-      "query": "브릭홀 etc 브릭홀",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "alias_merge_candidate",
-        "invalid_coordinate",
-        "missing_detailed_address",
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "도비비 전국투어: 광광"
-      ]
-    },
-    {
-      "venueId": "venue_산후명인_awcmb0",
-      "officialName": "산후명인",
-      "address": "산후명인",
-      "query": "산후명인 산후명인",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "invalid_coordinate",
-        "missing_detailed_address",
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "산후명인 제주점 태교여행 필수 숙소로 찾아가는 산전마사지 라테랄케어 90분"
-      ]
-    },
-    {
-      "venueId": "venue_서울강남구_1mu7kr2",
-      "officialName": "서울 강남구",
-      "address": "서울 강남구 논현로63길 16",
-      "query": "서울 강남구 서울 강남구",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "향수만들기 원데이클래스 소모임 (10인이상) 시그널센트 출장서비스"
-      ]
-    },
-    {
-      "venueId": "venue_서울강남구_7p5dnq",
-      "officialName": "서울 강남구",
-      "address": "서울 강남구 선릉로 704",
-      "query": "서울 강남구 서울 강남구",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "컬러클레이 플레이트 만들기_도자기"
-      ]
-    },
-    {
-      "venueId": "venue_서울강남구강남대로298_12aq8gg",
-      "officialName": "서울 강남구 강남대로 298",
-      "address": "서울 강남구 강남대로 298",
-      "query": "강남대로 298 서울 강남구",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "우디쌤과 함께하는 유행댄스(릴스.틱톡)댄스배우기"
-      ]
-    },
-    {
-      "venueId": "venue_서울강남구개포동12322지하1층_bd0g4e",
-      "officialName": "서울 강남구 개포동 1232-2 지하 1층",
-      "address": "서울 강남구 개포동 1232-2",
-      "query": "서울 강남구 개포동 1232-2 지하 1층 서울 강남구",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "통기타&우쿨렐레 초보 대환영 재밋게 배워보아요"
-      ]
-    },
-    {
-      "venueId": "venue_서울강남구논현동1018102호_1onbub8",
-      "officialName": "서울 강남구 논현동 10-18 102호",
-      "address": "서울 강남구 논현동 10-18",
-      "query": "서울 강남구 논현동 10-18 102호 서울 강남구",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "아메리칸 애플파이 만들기"
-      ]
-    },
-    {
-      "venueId": "venue_서울강남구논현동8322논현2주민센터4층향기로운그대공동작업장_1d0nx9u",
-      "officialName": "서울 강남구 논현동 83-22 논현2주민센터, 4층 향기로운그대 공동작업장",
-      "address": "서울특별시 강남구 논현동 83-22 논현2주민센터, 4층 향기로운그대 공동작업장",
-      "query": "서울 강남구 논현동 83-22 논현2주민센터, 4층 향기로운그대 공동작업장 서울 강남구",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "alias_merge_candidate",
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "프리저브드 디퓨저 만들기"
-      ]
-    },
-    {
-      "venueId": "venue_서울강남구논현역강남인근클래스공간예약후안내드립니다_1r932fg",
-      "officialName": "서울 강남구 논현역 강남 인근 클래스공간, 예약 후 안내 드립니다 :)",
-      "address": "서울특별시 강남구 논현역 강남 인근 클래스공간, 예약 후 안내 드립니다 :)",
-      "query": "서울 강남구 논현역 강남 인근 클래스공간, 예약 후 안내 드립니다 :) 서울 강남구",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "alias_merge_candidate",
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "9:9 소개팅 [시그널센트] 향수만들기 원데이 모임 클래스"
-      ]
-    },
-    {
-      "venueId": "venue_서울강남구봉은사로2길37혜인빌딩5층반지공방8그램_1k31x59",
-      "officialName": "서울 강남구 봉은사로2길 37 혜인빌딩 5층 반지공방8그램",
-      "address": "서울 강남구 봉은사로2길 37",
-      "query": "혜인빌딩 5층 반지공방8그램 서울 강남구",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "은반지 만들기 원데이 클래스"
-      ]
-    },
-    {
-      "venueId": "venue_서울강남구선릉로89길75층남스타보컬스튜디오_zukz3x",
-      "officialName": "서울 강남구 선릉로89길 7 5층 남스타 보컬 스튜디오",
-      "address": "서울 강남구 선릉로89길 7",
-      "query": "5층 남스타 보컬 스튜디오 서울 강남구",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "최고의 장비로 분석을 통한 목소리의 문제점, 발성 해결!"
-      ]
-    },
-    {
-      "venueId": "venue_서울강남구언주로329b1밸류온피트니스_yrrxta",
-      "officialName": "서울 강남구 언주로 329 B1 밸류온피트니스",
-      "address": "서울 강남구 언주로 329",
-      "query": "B1 밸류온피트니스 서울 강남구",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "헬스장 1일 체험권"
-      ]
-    },
-    {
-      "venueId": "venue_서울강남구테헤란로1길2811강남역11번출구인근2층모임공간c_7oj9v0",
-      "officialName": "서울 강남구 테헤란로1길 28-11 강남역 11번 출구 인근 2층 모임공간 CMAX 스터디룸",
-      "address": "서울 강남구 테헤란로1길 28-11",
-      "query": "강남역 11번 출구 인근 2층 모임공간 CMAX 스터디룸 서울 강남구",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "워드프레스 기초부터 디자인까지 - 원데이클래스"
-      ]
-    },
-    {
-      "venueId": "venue_서울강남구테헤란로4길2814층_bqoh8c",
-      "officialName": "서울 강남구 테헤란로4길 28 14층",
-      "address": "서울 강남구 테헤란로4길 28",
-      "query": "서울 강남구 테헤란로4길 28 서울 강남구",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "가정식 요리 배우기"
-      ]
-    },
-    {
-      "venueId": "venue_서울강남구학동로1길155층하이피치보컬앤피아노_55nywd",
-      "officialName": "서울 강남구 학동로1길 15 5층 하이피치 보컬 앤 피아노",
-      "address": "서울 강남구 학동로1길 15",
-      "query": "5층 하이피치 보컬 앤 피아노 서울 강남구",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "나도 가수다 ! 논현동 보컬레슨 원데이 체험"
-      ]
-    },
-    {
-      "venueId": "venue_서울강동구_1d3por1",
-      "officialName": "서울 강동구",
-      "address": "서울 강동구 성내로 25",
-      "query": "서울 강동구 서울 강동구",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "여성트레이너 피티 pt PT 수업 체험 배우기"
-      ]
-    },
-    {
-      "venueId": "venue_서울강북구_dpavwi",
-      "officialName": "서울 강북구",
-      "address": "서울특별시 강북구 월계로 173",
-      "query": "서울 강북구 서울 강북구",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "키즈런 파크레이스"
-      ]
-    },
-    {
-      "venueId": "venue_서울강서구_1a8pwez",
-      "officialName": "서울 강서구",
-      "address": "서울특별시 강서구 공항대로 165 원그로브 C동 2층",
-      "query": "서울 강서구 서울 강서구",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "<전시> 상상력 옷장 : 이랜드 컬렉션 특별전(~ 26/08/23)"
-      ]
-    },
-    {
-      "venueId": "venue_서울광진구_9u3elz",
-      "officialName": "서울 광진구",
-      "address": "서울특별시 광진구 능동로 216 어린이대공원 서울상상나라 B1 서울상상나라극장",
-      "query": "서울 광진구 서울 광진구",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "<뮤지컬> 폴리팝(두들팝 ver.2) (~ 26/06/28)"
-      ]
-    },
-    {
-      "venueId": "venue_서울광진구_azt0b2",
-      "officialName": "서울 광진구",
-      "address": "서울특별시 광진구 능동로 216 어린이대공원 후문 무지개 분수",
-      "query": "서울 광진구 서울 광진구",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "<행사> 광진 원더랜드: 취향발견(~ 26/06/13)"
-      ]
-    },
-    {
-      "venueId": "venue_서울구로구_1x7n6p1",
-      "officialName": "서울 구로구",
-      "address": "서울 구로구",
-      "query": "서울 구로구 서울 구로구",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "invalid_coordinate",
-        "missing_detailed_address",
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "라탄 원형 트레이 원데이 클래스"
-      ]
-    },
-    {
-      "venueId": "venue_서울마포구_15d9t5g",
-      "officialName": "서울 마포구",
-      "address": "서울특별시 마포구 양화로 45 메세나폴리스 2층 NOL씨어터 합정 ABL생명홀",
-      "query": "서울 마포구 서울 마포구",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "<공연> 아주아주 배고픈 애벌레 쇼(~ 26/08/30)"
-      ]
-    },
-    {
-      "venueId": "venue_서울마포구_1n88sgg",
-      "officialName": "서울 마포구",
-      "address": "서울 마포구 신촌로 지하 90",
-      "query": "서울 마포구 서울 마포구",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "[신촌,홍대][몸치 탈출][스트릿댄스][4회권][1회권]"
-      ]
-    },
-    {
-      "venueId": "venue_서울마포구_1g7334g",
-      "officialName": "서울 마포구",
-      "address": "서울 마포구",
-      "query": "서울 마포구 서울 마포구",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "missing_detailed_address",
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "창의성을 길러주는 미술관에서 만나는 클래식 원데이 클래스"
-      ]
-    },
-    {
-      "venueId": "venue_서울성동구_15zchn",
-      "officialName": "서울 성동구",
-      "address": "서울특별시 성동구 뚝섬로 273 서울숲 관리사무소 은행나무길",
-      "query": "서울 성동구 서울 성동구",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "포켓몬 시크릿 포레스트(~ 26/6/21)"
-      ]
-    },
-    {
-      "venueId": "venue_서울성동구_16fyz40",
-      "officialName": "서울 성동구",
-      "address": "서울 성동구 무학봉15길 27",
-      "query": "서울 성동구 서울 성동구",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "［왕십리］ 그아저씨 도예공방 원데이 클래스(전화예약 필수)"
-      ]
-    },
-    {
-      "venueId": "venue_서울성북구_19snf32",
-      "officialName": "서울 성북구",
-      "address": "서울특별시 성북구 성북로 5-7 우성 지하1층 하땅세 극장",
-      "query": "서울 성북구 서울 성북구",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "<공연> 고래바위에서 기다려(24/10/05~오픈런)"
-      ]
-    },
-    {
-      "venueId": "venue_서울성북구_zgbkv4",
-      "officialName": "서울 성북구",
-      "address": "서울특별시 성북구 성북로 102-11 간송미술관",
-      "query": "서울 성북구 서울 성북구",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "문화보국 : 신념으로 지켜낸 우리의 얼(~ 26/06/14)"
-      ]
-    },
-    {
-      "venueId": "venue_서울성북구_nr7d19",
-      "officialName": "서울 성북구",
-      "address": "서울 성북구 성북로 31길 51",
-      "query": "서울 성북구 서울 성북구",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "［성북］ 빚다 도예공방 도자기만들기/물레체험/핸드빌딩/핸드페인팅(전화예약 필수)"
-      ]
-    },
-    {
-      "venueId": "venue_서울성북구_i631zn",
-      "officialName": "서울 성북구",
-      "address": "서울 성북구",
-      "query": "서울 성북구 서울 성북구",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "invalid_coordinate",
-        "missing_detailed_address",
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "국대와 함께 체스 마스터하기!"
-      ]
-    },
-    {
-      "venueId": "venue_서울송파구_lgeq5h",
-      "officialName": "서울 송파구",
-      "address": "서울특별시 송파구 올림픽로 300 롯데월드타워앤드롯데월드몰 롯데월드 아쿠아리움",
-      "query": "서울 송파구 서울 송파구",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "<팝업> 쿠키런 in 롯데월드 아쿠아리움: 바다모험전(~ 26/06/07)"
-      ]
-    },
-    {
-      "venueId": "venue_서울송파구_4oweib",
-      "officialName": "서울 송파구",
-      "address": "서울특별시 송파구 올림픽로 300 롯데월드타워앤드롯데월드몰 7층 롯데뮤지엄",
-      "query": "서울 송파구 서울 송파구",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "<전시> VERDY : I Believe in Me(~ 26/07/19)"
-      ]
-    },
-    {
-      "venueId": "venue_서울송파구_1v7gfox",
-      "officialName": "서울 송파구",
-      "address": "서울특별시 송파구 올림픽로 240, 키자니아",
-      "query": "서울 송파구 서울 송파구",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "invalid_coordinate",
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "키자니아(서울/부산)"
-      ]
-    },
-    {
-      "venueId": "venue_서울영등포구_hesipz",
-      "officialName": "서울 영등포구",
-      "address": "서울특별시 영등포구 여의대로 76 SEMA 벙커",
-      "query": "서울 영등포구 서울 영등포구",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "<전시> 캣츠앤독스(~ 26/06/14)"
-      ]
-    },
-    {
-      "venueId": "venue_서울영등포구_klbzpe",
-      "officialName": "서울 영등포구",
-      "address": "서울특별시 영등포구 여의동로 330 한강공원 여의도 안내센터 서울 30곳",
-      "query": "서울 영등포구 서울 영등포구",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "<팝업> 2026 여기저기 서울형 키즈카페 (~ 2026/11)"
+        "GOLDEN CHRISTMAS(26/11/13 - 27/01/31)"
       ]
     }
   ],
@@ -4251,15 +4253,15 @@
     }
   ],
   "summary": {
-    "checkedAt": "2026-12-02T15:24:13.378Z",
+    "checkedAt": "2026-12-03T19:50:08.634Z",
     "status": "warn",
-    "venueCount": 2994,
-    "matchedCount": 536,
-    "highConfidenceMatchCount": 396,
+    "venueCount": 3180,
+    "matchedCount": 524,
+    "highConfidenceMatchCount": 387,
     "needsReviewCount": 20,
-    "notFoundCount": 209,
-    "pendingLookupCount": 1730,
-    "insufficientIdentityCount": 164,
+    "notFoundCount": 202,
+    "pendingLookupCount": 1714,
+    "insufficientIdentityCount": 385,
     "lookupReady": false,
     "providersConfigured": [],
     "staleCacheCount": 0,
@@ -4269,8 +4271,8 @@
         "officialName": "스카이라인 루지",
         "address": "스카이라인 루지",
         "query": "스카이라인 루지 스카이라인 루지",
-        "priority": 932,
-        "performanceCount": 4,
+        "priority": 940,
+        "performanceCount": 5,
         "reviewFlags": [
           "invalid_coordinate",
           "missing_detailed_address",
@@ -4295,8 +4297,8 @@
           "needs_official_place_lookup"
         ],
         "sampleTitles": [
-          "APEC기념공원 루미나이트 이용권(구. 경주엑스포대공원)",
           "APEC기념공원 입장권(구. 경주엑스포대공원)",
+          "APEC기념공원 루미나이트 이용권(구. 경주엑스포대공원)",
           "APEC 기념공원+코스믹리조트 입장권 패키지"
         ]
       },
@@ -4331,8 +4333,8 @@
           "needs_official_place_lookup"
         ],
         "sampleTitles": [
-          "서울 노원 점프 테마파크_키즈카페 체험권",
           "서울 노원 점프 테마파크_액티비티 체험권",
+          "서울 노원 점프 테마파크_키즈카페 체험권",
           "노원 점프 배틀 드리프트 카트 이용권"
         ]
       },
@@ -4385,8 +4387,8 @@
           "needs_official_place_lookup"
         ],
         "sampleTitles": [
-          "꽃지카트장 ATV·카트·서바이벌 단품",
-          "꽃지카트장 ATV·카트·서바이벌 2종 PKG"
+          "꽃지카트장 ATV·카트·서바이벌 2종 PKG",
+          "꽃지카트장 ATV·카트·서바이벌 단품"
         ]
       },
       {
@@ -4407,24 +4409,6 @@
         ]
       },
       {
-        "venueId": "venue_엘에스컴퍼니맘맘_14aslcj",
-        "officialName": "엘에스컴퍼니 맘맘",
-        "address": "엘에스컴퍼니 맘맘",
-        "query": "엘에스컴퍼니 맘맘 엘에스컴퍼니 맘맘",
-        "priority": 916,
-        "performanceCount": 2,
-        "reviewFlags": [
-          "alias_merge_candidate",
-          "invalid_coordinate",
-          "missing_detailed_address",
-          "needs_official_place_lookup"
-        ],
-        "sampleTitles": [
-          "63 스카이피크닉 입장권",
-          "스카이라인 루지 연간회원권"
-        ]
-      },
-      {
         "venueId": "venue_쥬니멀동물원_1godrlm",
         "officialName": "쥬니멀동물원",
         "address": "쥬니멀동물원",
@@ -4439,6 +4423,23 @@
         "sampleTitles": [
           "쥬니멀 실내동물원 할인이용권",
           "아이랑 가볼만한곳!! 쥬니멀동물원"
+        ]
+      },
+      {
+        "venueId": "venue_키즈라라_1lyjcxt",
+        "officialName": "키즈라라",
+        "address": "키즈라라",
+        "query": "키즈라라 키즈라라",
+        "priority": 916,
+        "performanceCount": 2,
+        "reviewFlags": [
+          "invalid_coordinate",
+          "missing_detailed_address",
+          "needs_official_place_lookup"
+        ],
+        "sampleTitles": [
+          "화순 키즈라라 테마파크",
+          "키즈라라 테마파크"
         ]
       }
     ],
@@ -4458,8 +4459,8 @@
         ],
         "sampleTitles": [
           "Bright Dreamer 서울 근교 문화 현장체험 · 기행문 수업(코스4)",
-          "화성박물관&화성행궁 어린이 역사투어",
-          "어드밴처 물리탐험대 10-13세 추천! 과학관으로 과학 원리 탐구하러 가요!"
+          "덕수궁 투어 어린이 초등 역사체험",
+          "숲파티포레의 프라이빗 박물관 숲체험"
         ]
       },
       {
@@ -4477,8 +4478,8 @@
         ],
         "sampleTitles": [
           "딱딱한쿠키는가라! 촉촉한브라우니쿠키 원데이클래스 오픈!",
-          "나전칠기, 자개공예 악세사리소품 만들기",
-          "행궁동 버니브릭 페인팅🐰 기업/단체/출강 문의 환영🙆🏻‍♂🙆"
+          "반짝반짝 썬캐쳐 만들기",
+          "생화와 천연자개를 이용한 레진악세사리 원데이 클래스"
         ]
       },
       {
@@ -4495,8 +4496,8 @@
           "insufficient_place_identity"
         ],
         "sampleTitles": [
+          "사업자창업포장클래스",
           "K-아트,민화 정규반/지도자자격증반",
-          "나의 매력을 발견하는 퍼스널컬러 클래스",
           "보자기아트직장인반저녁클래스"
         ]
       },
@@ -4514,9 +4515,9 @@
           "insufficient_place_identity"
         ],
         "sampleTitles": [
-          "초보도 완전 쉽게! 미리캔버스 디자인",
-          "감각적인 니치향수 제작, 뤼미에르 퍼퓸 B Class",
-          "감각적인 시그니처 향수 제작, 뤼미에르 퍼퓸 A Class"
+          "향기 따라 흐르는 물줄기, 브루잉(핸드드립) 클래스",
+          "크리스마스이미지 와인잔에 프린팅하기(실크스크린기법)",
+          "감각적인 니치향수 제작, 뤼미에르 퍼퓸 B Class"
         ]
       },
       {
@@ -4533,9 +4534,26 @@
           "insufficient_place_identity"
         ],
         "sampleTitles": [
-          "무드등만들기",
-          "키링만들기",
-          "케이크 모형 만들기"
+          "틴 케이스 거울 만들기",
+          "나만의 작은우주 테라리움 원데이클래스",
+          "키링만들기"
+        ]
+      },
+      {
+        "venueId": "venue_대전서구_1k1zisv",
+        "officialName": "대전 서구",
+        "address": "대전 서구 둔산대로 201 (만년동, 평송청소년문화센터)",
+        "query": "대전 서구 대전 서구",
+        "priority": 48,
+        "performanceCount": 6,
+        "reviewFlags": [
+          "needs_official_place_lookup",
+          "insufficient_place_identity"
+        ],
+        "sampleTitles": [
+          "<뮤지컬> 타키포오 몬스터 전쟁의 서막 ; 더 좀비 - 대전 (26/12/05 ~ 26/12/06)",
+          "<뮤지컬> 산타클로스와 브레멘음악대 - 대전 (26/12/06)",
+          "<뮤지컬> 루돌프와 산타클로스 - 대전 (26/12/13)"
         ]
       },
       {
@@ -4550,9 +4568,26 @@
           "insufficient_place_identity"
         ],
         "sampleTitles": [
-          "순은 99.9% 은점토로 나만의 반지/목걸이 만들기",
-          "우리만의 팔찌 만들기 (원데이 커플/우정 클래스)",
+          "원데이 키즈 클래스/키즈 팔찌 만들기",
+          "원데이 이색 악세사리 클래스",
           "원데이 반려동물 목걸이 펫 클래스"
+        ]
+      },
+      {
+        "venueId": "venue_경기성남시_i0baxl",
+        "officialName": "경기 성남시",
+        "address": "경기도 성남시 분당구 성남대로 808(야탑동) , 성남아트센터",
+        "query": "경기 성남시 경기 성남시",
+        "priority": 40,
+        "performanceCount": 5,
+        "reviewFlags": [
+          "needs_official_place_lookup",
+          "insufficient_place_identity"
+        ],
+        "sampleTitles": [
+          "<뮤지컬> 성냥팔이소녀 - 성남 (26/12/05 ~ 26/12/06)",
+          "<뮤지컬> 어린왕자 - 성남 (26/12/19 ~ 26/12/20)",
+          "<뮤지컬> 다이노 - 성남 (26/12/25)"
         ]
       },
       {
@@ -4569,46 +4604,9 @@
           "insufficient_place_identity"
         ],
         "sampleTitles": [
+          "강아지 노오븐 수제간식 취미반",
           "펫푸드자격증 / 반려동물 베이커리지도사",
-          "피크닉 준비 강아지 파스타 (바질파스타, 로제파스타)",
-          "강아지 노오븐 수제간식 취미반"
-        ]
-      },
-      {
-        "venueId": "venue_제주_pb0fqw",
-        "officialName": "제주 ·",
-        "address": "제주 ·",
-        "query": "제주 · 제주 ·",
-        "priority": 40,
-        "performanceCount": 5,
-        "reviewFlags": [
-          "invalid_coordinate",
-          "missing_detailed_address",
-          "needs_official_place_lookup",
-          "insufficient_place_identity"
-        ],
-        "sampleTitles": [
-          "라탄 원데이클래스",
-          "나만의 특별한 향 만들기, 스튜디오 유랑 향수 원데이 클래스",
-          "<여행의 기억, 선물이 되는 시간> 작은선물만들기 원데이클래스 _재봉틀"
-        ]
-      },
-      {
-        "venueId": "venue_부산사하구_1dugcvn",
-        "officialName": "부산 사하구",
-        "address": "부산 사하구 서포로30번길 26 (구평동, e편한세상 사하1차) 1(상세주소는 수업신청완료후 안내)",
-        "query": "부산 사하구 부산 사하구",
-        "priority": 32,
-        "performanceCount": 4,
-        "reviewFlags": [
-          "invalid_coordinate",
-          "needs_official_place_lookup",
-          "insufficient_place_identity"
-        ],
-        "sampleTitles": [
-          "악마의에그타르트 원데이클래스(겉빠속촉)",
-          "촉촉한 건강식 수제오란다 원데이클래스",
-          "앙금플라워케이크정규반모집 [1개월]"
+          "피크닉 준비 강아지 파스타 (바질파스타, 로제파스타)"
         ]
       },
       {
@@ -4616,8 +4614,8 @@
         "officialName": "스카이라인 루지",
         "address": "스카이라인 루지",
         "query": "스카이라인 루지 스카이라인 루지",
-        "priority": 32,
-        "performanceCount": 4,
+        "priority": 40,
+        "performanceCount": 5,
         "reviewFlags": [
           "invalid_coordinate",
           "missing_detailed_address",

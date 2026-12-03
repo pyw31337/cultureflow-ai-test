@@ -916,17 +916,6 @@
     "lastEnriched": "2026-07-13T04:31:22.012Z"
   },
   {
-    "id": "perf_이재리_첼로_리사이틀_코리안_영_아티스트_시리즈",
-    "title": "이재리 첼로 리사이틀 - 코리안 영 아티스트 시리즈 Ⅵ",
-    "image": "https://ticketimage.interpark.com/Play/image/large/26/26010938_p.gif",
-    "date": "2026.11.30 ~ 2026.11.30",
-    "venue": "명동대성당 내 파밀리아 채플",
-    "link": "https://tickets.interpark.com/goods/26010938",
-    "region": "seoul",
-    "genre": "classic",
-    "lastApiEnriched": "2026-11-24T04:04:13.012Z"
-  },
-  {
     "id": "perf_2026_제작연극_한여름밤의_꿈_대전",
     "title": "2026 제작연극 ［한여름밤의 꿈］-대전",
     "image": "//ticketimage.interpark.com/Play/image/large/26/26013739_p.gif",
@@ -3265,6 +3254,17 @@
     "lastApiEnriched": "2026-11-25T02:12:06.465Z"
   },
   {
+    "id": "perf_뮤지컬_타키포오_몬스터_전쟁의_서막_더_좀비_부산",
+    "title": "뮤지컬 타키포오 ［몬스터 전쟁의 서막 ; 더 좀비］ - 부산",
+    "image": "//ticketimage.interpark.com/Play/image/large/26/26013294_p.gif",
+    "date": "2026.12.30 ~ 2026.12.31",
+    "venue": "부산시민회관 소극장",
+    "link": "https://tickets.interpark.com/goods/26013294",
+    "region": "부산",
+    "genre": "leisure",
+    "lastApiEnriched": "2026-11-25T02:12:04.557Z"
+  },
+  {
     "id": "perf_국립극장_마당놀이_춘풍처도_온다",
     "title": "국립극장 마당놀이 〈춘풍처도 온다〉",
     "image": "//ticketimage.interpark.com/Play/image/large/26/26009842_p.gif",
@@ -3351,17 +3351,6 @@
     "region": "대구",
     "genre": "play",
     "lastApiEnriched": "2026-11-23T01:54:15.187Z"
-  },
-  {
-    "id": "perf_마당극_뮤지컬_요셉전",
-    "title": "마당극 뮤지컬 〈요셉전〉",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26014168_p.gif",
-    "date": "2026.11.02 ~ 2026.12.02",
-    "venue": "대학로 아트하우스",
-    "link": "https://tickets.interpark.com/goods/26014168",
-    "region": "기타",
-    "genre": "musical",
-    "lastApiEnriched": "2026-11-23T01:54:16.174Z"
   },
   {
     "id": "perf_연극_러브레터",
@@ -4347,17 +4336,6 @@
     "lastApiEnriched": "2026-11-23T01:53:12.144Z"
   },
   {
-    "id": "perf_2026_성남아트센터_오후의_콘서트_시즌권",
-    "title": "2026 성남아트센터 오후의 콘서트 시즌권",
-    "image": "https://ticketimage.interpark.com/Play/image/large/26/26001587_p.gif",
-    "date": "2026.03.04 ~ 2026.12.02",
-    "venue": "성남아트센터 앙상블시어터",
-    "link": "https://tickets.interpark.com/goods/26001587",
-    "region": "gyeonggi",
-    "genre": "classic",
-    "lastApiEnriched": "2026-11-23T01:53:06.221Z"
-  },
-  {
     "id": "perf_안산시립국악단_기획연주회_2026_목요보노음악회",
     "title": "안산시립국악단 기획연주회 2026 목요보노음악회",
     "image": "https://ticketimage.interpark.com/Play/image/large/26/26006670_p.gif",
@@ -4733,17 +4711,6 @@
     "synopsisImages": [],
     "lastEnriched": "2026-07-27T19:57:03.729Z",
     "lastApiEnriched": "2026-11-23T01:53:49.580Z"
-  },
-  {
-    "id": "perf_뮤지컬_타키포오_몬스터_전쟁의_서막_더_좀비_부산",
-    "title": "뮤지컬 타키포오 ［몬스터 전쟁의 서막 ; 더 좀비］ - 부산",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26013294_p.gif",
-    "date": "2026.12.30 ~ 2026.12.31",
-    "venue": "부산시민회관 소극장",
-    "link": "https://tickets.interpark.com/goods/26013294",
-    "region": "부산",
-    "genre": "leisure",
-    "lastApiEnriched": "2026-11-25T02:12:04.557Z"
   },
   {
     "id": "perf_케이팝_뮤지컬_조선_마법사관_진준",
@@ -8729,6 +8696,39 @@
     "ageDetail": "전체 관람가",
     "backupPoster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF294000_260617_170101.gif",
     "lastApiEnriched": "2026-11-25T02:12:07.422Z"
+  },
+  {
+    "id": "perf_이재리_첼로_리사이틀_코리안_영_아티스트_시리즈",
+    "title": "이재리 첼로 리사이틀 - 코리안 영 아티스트 시리즈 Ⅵ",
+    "image": "https://ticketimage.interpark.com/Play/image/large/26/26010938_p.gif",
+    "date": "2026.11.30 ~ 2026.11.30",
+    "venue": "명동대성당 내 파밀리아 채플",
+    "link": "https://tickets.interpark.com/goods/26010938",
+    "region": "seoul",
+    "genre": "classic",
+    "lastApiEnriched": "2026-11-24T04:04:13.012Z"
+  },
+  {
+    "id": "perf_마당극_뮤지컬_요셉전",
+    "title": "마당극 뮤지컬 〈요셉전〉",
+    "image": "//ticketimage.interpark.com/Play/image/large/26/26014168_p.gif",
+    "date": "2026.11.02 ~ 2026.12.02",
+    "venue": "대학로 아트하우스",
+    "link": "https://tickets.interpark.com/goods/26014168",
+    "region": "기타",
+    "genre": "musical",
+    "lastApiEnriched": "2026-11-23T01:54:16.174Z"
+  },
+  {
+    "id": "perf_2026_성남아트센터_오후의_콘서트_시즌권",
+    "title": "2026 성남아트센터 오후의 콘서트 시즌권",
+    "image": "https://ticketimage.interpark.com/Play/image/large/26/26001587_p.gif",
+    "date": "2026.03.04 ~ 2026.12.02",
+    "venue": "성남아트센터 앙상블시어터",
+    "link": "https://tickets.interpark.com/goods/26001587",
+    "region": "gyeonggi",
+    "genre": "classic",
+    "lastApiEnriched": "2026-11-23T01:53:06.221Z"
   },
   {
     "id": "perf_김시라의_품바_Original_목포",
@@ -13140,47 +13140,6 @@
       }
     ],
     "lastApiEnriched": "2026-11-24T04:03:45.923Z"
-  },
-  {
-    "id": "perf_서울대학교_개교_80주년_기념_SNU_Symphony_Orchestra_정기연주회",
-    "title": "서울대학교 개교 80주년 기념 SNU Symphony Orchestra 정기연주회",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26013612_p.gif",
-    "date": "2026.11.02 ~ 2026.11.02",
-    "venue": "롯데콘서트홀",
-    "link": "https://tickets.interpark.com/goods/26013612",
-    "region": "서울",
-    "genre": "classic",
-    "price": "R석 70,000원\nS석 50,000원\nA석 30,000원",
-    "priceList": [
-      {
-        "label": "R석",
-        "price": "70,000원"
-      },
-      {
-        "label": "S석",
-        "price": "50,000원"
-      },
-      {
-        "label": "A석",
-        "price": "30,000원"
-      }
-    ],
-    "age": "만 7세 이상",
-    "ageDetail": "만 7세 이상",
-    "runtime": "2시간",
-    "backupPoster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF302733_261007_142711.png",
-    "synopsis": "[프로그램]\n\nGustav Mahler (1860-1911)\nSymphony No. 2 in C Minor “Resurrection”",
-    "description": "[프로그램]\n\nGustav Mahler (1860-1911)\nSymphony No. 2 in C Minor “Resurrection”",
-    "bookingLinks": [
-      {
-        "name": "놀유니버스",
-        "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26013612"
-      },
-      {
-        "name": "롯데콘서트홀",
-        "url": "https://www.lotteconcerthall.com/product/performance/261214"
-      }
-    ]
   },
   {
     "id": "perf_Tiffany_Co_와_함께하는_필라델피아_오케스트라_마린_알솝_with_임윤찬",
