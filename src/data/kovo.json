@@ -1,37 +1,5 @@
 [
   {
-    "id": "kovo_20261205_우리WON_vs_읏맨",
-    "title": "[배구] 우리WON vs 읏맨",
-    "image": "/images/volleyball_poster.png",
-    "date": "2026-12-05 14:00",
-    "venue": "서울장충체육관",
-    "link": "https://kovo.co.kr/games/v-leagues/schedules?season=022&gender=all&league=201&round=all",
-    "region": "seoul",
-    "genre": "volleyball",
-    "homeTeam": "우리WON",
-    "awayTeam": "읏맨",
-    "homeTeamLogo": "https://cdn.kovo.co.kr/emblems/wooriwon.svg",
-    "awayTeamLogo": "https://cdn.kovo.co.kr/emblems/okman.svg",
-    "versusLink": "https://kovo.co.kr/games/v-leagues/versus?season=023&gender=1&league=201&round=2&homeTeam=1009&awayTeam=1008",
-    "highlightsLink": "https://kovo.co.kr/games/v-leagues/result/highlights?gameNo=61&season=023&league=201&gender=1"
-  },
-  {
-    "id": "kovo_20261205_레드스파크스_vs_힐스테이트",
-    "title": "[배구] 레드스파크스 vs 힐스테이트",
-    "image": "/images/volleyball_poster.png",
-    "date": "2026-12-05 16:00",
-    "venue": "대전충무체육관",
-    "link": "https://kovo.co.kr/games/v-leagues/schedules?season=022&gender=all&league=201&round=all",
-    "region": "daejeon",
-    "genre": "volleyball",
-    "homeTeam": "레드스파크스",
-    "awayTeam": "힐스테이트",
-    "homeTeamLogo": "https://cdn.kovo.co.kr/emblems/redsparks.svg",
-    "awayTeamLogo": "https://cdn.kovo.co.kr/emblems/hillstate.svg",
-    "versusLink": "https://kovo.co.kr/games/v-leagues/versus?season=023&gender=2&league=201&round=2&homeTeam=2003&awayTeam=2001",
-    "highlightsLink": "https://kovo.co.kr/games/v-leagues/result/highlights?gameNo=62&season=023&league=201&gender=2"
-  },
-  {
     "id": "kovo_20261206_하이패스_vs_GS칼텍스",
     "title": "[배구] 하이패스 vs GS칼텍스",
     "image": "/images/volleyball_poster.png",

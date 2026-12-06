@@ -760,37 +760,6 @@
     "lastEnriched": "2026-07-13T04:31:29.957Z"
   },
   {
-    "id": "perf_국악_놀이_체험_교실_국악_놀이터_수원",
-    "title": "국악 놀이 체험 교실 〈국악 놀이터〉 - 수원",
-    "image": "https://ticketimage.interpark.com/Play/image/large/26/26007006_p.gif",
-    "date": "2026.06.18 ~ 2026.11.05",
-    "venue": "정조테마공연장",
-    "link": "https://tickets.interpark.com/goods/26007006",
-    "region": "gyeonggi",
-    "genre": "exhibition",
-    "runningTime": "40분",
-    "performanceTime": "- 참여연령 : 5세 이상~7세 이하 - 접수가능기간: 5/20(수)~11/4(수) - 프로그램 일정 [상반기] 6/18(목)~7/16(목) 10:30~11:10 (5회) [하반기] 10/8(목)~11/5(목) 10:30~11:10 (5회) ※ 매주 목요일 10회 운영(상반기 5회, 하반기 5회)",
-    "ageRating": "5세 이상 관람가",
-    "price": "체험권 - 일반 4,000원",
-    "originalPrice": "",
-    "discount": "",
-    "address": "경기 수원시 팔달구 정조로 817 (팔달로1가 119)",
-    "priceList": [
-      {
-        "label": "체험권 - 일반",
-        "price": "4,000원"
-      }
-    ],
-    "ageDetail": "※ 본 교육프로그램은 어린이집 및 유치원 단체에 한하여 예매 가능합니다. \n\n※ 예매자는 본 안내 페이지의 모든 내용을 숙지 및 동의한 것으로 간주합니다.",
-    "bookingNotice": "※ 본 교육프로그램은 어린이집 및 유치원 단체에 한하여 예매 가능합니다. \n\n※ 예매자는 본 안내 페이지의 모든 내용을 숙지 및 동의한 것으로 간주합니다.\n관람 연령/티켓 수령/교육 안내 미숙지로 인한 책임은 관람자 본인에게 있으며, 예매 티켓의 교육 당일 취소/변경/환불은 불가하오니 각별히 유의하시기 바랍니다.",
-    "synopsis": "- 참여연령 : 5세 이상~7세 이하\n- 접수가능기간: 5/20(수)~11/4(수)\n- 프로그램 일정\n[상반기] 6/18(목)~7/16(목) 10:30~11:10 (5회)\n[하반기] 10/8(목)~11/5(목) 10:30~11:10 (5회)\n※ 매주 목요일 10회 운영(상반기 5회, 하반기 5회)",
-    "description": "- 참여연령 : 5세 이상~7세 이하\n- 접수가능기간: 5/20(수)~11/4(수)\n- 프로그램 일정\n[상반기] 6/18(목)~7/16(목) 10:30~11:10 (5회)\n[하반기] 10/8(목)~11/5(목) 10:30~11:10 (5회)\n※ 매주 목요일 10회 운영(상반기 5회, 하반기 5회)",
-    "synopsisImages": [
-      "https://ticketimage.interpark.com/Play/image/etc/26/26007006-02.jpg"
-    ],
-    "lastEnriched": "2026-06-17T23:54:55.620Z"
-  },
-  {
     "id": "perf_안면도_오마이갤러리_10_할인_입장권",
     "title": "안면도 오마이갤러리 10% 할인 입장권",
     "image": "https://ticketimage.interpark.com/Play/image/large/20/20004961_p.gif",
@@ -10076,66 +10045,6 @@
     "backupPoster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303061_261012_174159.gif"
   },
   {
-    "id": "perf_필라델피아_오케스트라_마린_알솝_임윤찬",
-    "title": "필라델피아 오케스트라 마린 알솝 ＆ 임윤찬",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26012298_p.gif",
-    "date": "2026.11.05 ~ 2026.11.05",
-    "venue": "아트센터인천 콘서트홀",
-    "link": "https://tickets.interpark.com/goods/26012298",
-    "region": "인천",
-    "genre": "classic"
-  },
-  {
-    "id": "perf_송현정_오보에_리사이틀",
-    "title": "송현정 오보에 리사이틀",
-    "image": "https://ticketimage.interpark.com/Play/image/large/26/26003762_p.gif",
-    "date": "2026.11.05 ~ 2026.11.05",
-    "venue": "예술의전당 리사이틀홀",
-    "link": "https://tickets.interpark.com/goods/26003762",
-    "region": "seoul",
-    "genre": "classic"
-  },
-  {
-    "id": "perf_제5회_고3형민_풋풋쇼_Fresh_Show",
-    "title": "제5회 고3형민 풋풋쇼 Fresh Show",
-    "image": "https://ticketimage.interpark.com/Play/image/large/26/26009516_p.gif",
-    "date": "2026.11.05 ~ 2026.11.05",
-    "venue": "홍대 롤링홀",
-    "link": "https://tickets.interpark.com/goods/26009516",
-    "region": "seoul",
-    "genre": "classic"
-  },
-  {
-    "id": "perf_2026_정오의_음악회_11월",
-    "title": "2026 〈정오의 음악회〉 11월",
-    "image": "https://ticketimage.interpark.com/Play/image/large/26/26010201_p.gif",
-    "date": "2026.11.05 ~ 2026.11.05",
-    "venue": "국립극장 해오름극장",
-    "link": "https://tickets.interpark.com/goods/26010201",
-    "region": "seoul",
-    "genre": "classic"
-  },
-  {
-    "id": "perf_부천시립합창단_해설음악회_세상의_모든_합창음악_영국",
-    "title": "부천시립합창단 해설음악회 - 세상의 모든 합창음악 ＇영국＇",
-    "image": "https://ticketimage.interpark.com/Play/image/large/25/25017084_p.gif",
-    "date": "2026.11.05 ~ 2026.11.05",
-    "venue": "부천아트센터 콘서트홀",
-    "link": "https://tickets.interpark.com/goods/25017084",
-    "region": "gyeonggi",
-    "genre": "classic"
-  },
-  {
-    "id": "perf_지역_아티스트와_함께하는_K_클래식_콘서트7_메즈클라리넷_천안",
-    "title": "지역 아티스트와 함께하는 K-클래식 콘서트7 〈메즈클라리넷〉 - 천안",
-    "image": "https://ticketimage.interpark.com/Play/image/large/26/26008987_p.gif",
-    "date": "2026.11.05 ~ 2026.11.05",
-    "venue": "천안예술의전당 소공연장",
-    "link": "https://tickets.interpark.com/goods/26008987",
-    "region": "chungnam",
-    "genre": "classic"
-  },
-  {
     "id": "perf_대구동성로연극_굿프렌즈_대구",
     "title": "대구동성로연극 〈굿프렌즈〉 - 대구",
     "image": "//ticketimage.interpark.com/Play/image/large/26/26014164_p.gif",
@@ -11779,16 +11688,6 @@
     "link": "https://tickets.interpark.com/goods/26009742",
     "region": "jeonbuk",
     "genre": "play"
-  },
-  {
-    "id": "perf_2026_롯콘_마티네_대니_구의_플레이리스트",
-    "title": "2026 롯콘 마티네 〈대니 구의 플레이리스트〉",
-    "image": "https://ticketimage.interpark.com/Play/image/large/25/25017807_p.gif",
-    "date": "2026.03.05 ~ 2026.11.05",
-    "venue": "롯데콘서트홀",
-    "link": "https://tickets.interpark.com/goods/25017807",
-    "region": "seoul",
-    "genre": "classic"
   },
   {
     "id": "perf_PSC_모래로_그린_음악동화_어린왕자_오산",

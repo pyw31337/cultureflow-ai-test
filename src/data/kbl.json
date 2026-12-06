@@ -1,47 +1,5 @@
 [
   {
-    "id": "kbl_20261205_고양_소노_vs_안양_정관장",
-    "title": "고양 소노 vs 안양 정관장",
-    "image": "/images/kbl_poster.png",
-    "date": "2026-12-05 14:00",
-    "venue": "고양소노아레나",
-    "link": "https://www.kbl.or.kr/match/schedule",
-    "region": "gyeonggi",
-    "genre": "basketball",
-    "homeTeam": "고양 소노",
-    "awayTeam": "안양 정관장",
-    "homeTeamLogo": "/images/logos/kbl/sono_official.svg",
-    "awayTeamLogo": "/images/logos/kbl/kgc_official.svg"
-  },
-  {
-    "id": "kbl_20261205_창원_LG_vs_대구_한국가스공사",
-    "title": "창원 LG vs 대구 한국가스공사",
-    "image": "/images/kbl_poster.png",
-    "date": "2026-12-05 14:00",
-    "venue": "창원체육관",
-    "link": "https://www.kbl.or.kr/match/schedule",
-    "region": "etc",
-    "genre": "basketball",
-    "homeTeam": "창원 LG",
-    "awayTeam": "대구 한국가스공사",
-    "homeTeamLogo": "/images/logos/kbl/lg_official.svg",
-    "awayTeamLogo": "/images/logos/kbl/kogas_official.svg"
-  },
-  {
-    "id": "kbl_20261205_원주_DB_vs_서울_SK",
-    "title": "원주 DB vs 서울 SK",
-    "image": "/images/kbl_poster.png",
-    "date": "2026-12-05 16:30",
-    "venue": "원주DB프로미아레나",
-    "link": "https://www.kbl.or.kr/match/schedule",
-    "region": "etc",
-    "genre": "basketball",
-    "homeTeam": "원주 DB",
-    "awayTeam": "서울 SK",
-    "homeTeamLogo": "/images/logos/kbl/db_official.svg",
-    "awayTeamLogo": "/images/logos/kbl/sk_official.svg"
-  },
-  {
     "id": "kbl_20261206_수원_KT_vs_부산_KCC",
     "title": "수원 KT vs 부산 KCC",
     "image": "/images/kbl_poster.png",

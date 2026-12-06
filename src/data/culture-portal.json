@@ -588,25 +588,6 @@
     "region": "jeju"
   },
   {
-    "id": "culture_portal_롯콘마티네:대니구의플레이리스트_45_191",
-    "title": "롯콘 마티네: 대니 구의 플레이리스트",
-    "image": "http://www.culture.go.kr/upload/rdf/26/02/rdf_2026020321214126622.gif",
-    "date": "2026.03.05 ~ 2026.11.05",
-    "venue": "서울 | 롯데콘서트홀",
-    "link": "https://www.mcst.go.kr/kor/s_culture/culture/cultureView.jsp?pSeq=65193",
-    "genre": "exhibition",
-    "source": "culture-portal",
-    "isFestival": false,
-    "lat": 37.5130605,
-    "lng": 127.10349500000007,
-    "address": "서울특별시 송파구 올림픽로 300 (신천동) 롯데월드몰 8층 롯데문화재단",
-    "time": "목요일(11:30)",
-    "price": "R석 45,000원, S석 30,000원, 마티네석 10,000원, 시야방해R 31,500원, 시야방해S 21,000원",
-    "contact": "롯데문화재단 1544-7744",
-    "description": "자세한 정보는 '바로가기' 링크를 통해 확인하시기 바랍니다. 해당 공연·전시 프로그램은 주최자·공연자 등의 사정에 따라 변경될 수 있습니다. 1688-2220",
-    "region": "seoul"
-  },
-  {
     "id": "culture_portal_라움마티네콘서트_45_872",
     "title": "라움 마티네 콘서트",
     "image": "http://www.culture.go.kr/upload/rdf/26/02/rdf_2026020221204809073.gif",
