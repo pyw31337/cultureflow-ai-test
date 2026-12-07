@@ -858,171 +858,6 @@
     "lastEnriched": "2026-07-13T04:31:22.012Z"
   },
   {
-    "id": "perf_뮤지컬_미세스_다웃파이어",
-    "title": "뮤지컬 〈미세스 다웃파이어〉",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26014015_p.gif",
-    "date": "2026.12.03 ~ 2027.02.21",
-    "venue": "GS아트센터",
-    "link": "https://tickets.interpark.com/goods/26014015",
-    "region": "기타",
-    "genre": "musical",
-    "lastApiEnriched": "2026-11-24T04:04:17.682Z"
-  },
-  {
-    "id": "perf_국립오페라단_정기공연_오페라_돈_카를로스",
-    "title": "국립오페라단 정기공연 오페라 〈돈 카를로스〉",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26001653_p.gif",
-    "date": "2026.12.03 ~ 2026.12.06",
-    "venue": "예술의전당 오페라극장",
-    "link": "https://tickets.interpark.com/goods/26001653",
-    "region": "기타",
-    "genre": "classic",
-    "lastApiEnriched": "2026-11-24T04:04:18.617Z"
-  },
-  {
-    "id": "perf_국립심포니오케스트라_멘델스존_교향곡_3번_스코틀랜드",
-    "title": "국립심포니오케스트라 〈멘델스존, 교향곡 3번 ‘스코틀랜드’〉",
-    "image": "//ticketimage.interpark.com/Play/image/large/25/25017047_p.gif",
-    "date": "2026.12.03 ~ 2026.12.03",
-    "venue": "예술의전당 콘서트홀",
-    "link": "https://tickets.interpark.com/goods/25017047",
-    "region": "기타",
-    "genre": "classic",
-    "lastApiEnriched": "2026-11-24T04:04:18.614Z"
-  },
-  {
-    "id": "perf_금호아트홀_아름다운_목요일_조진주_Violin_Solo",
-    "title": "금호아트홀 아름다운 목요일 - 조진주 Violin Solo",
-    "image": "https://ticketimage.interpark.com/Play/image/large/25/25016344_p.gif",
-    "date": "2026.12.03 ~ 2026.12.03",
-    "venue": "금호아트홀 연세",
-    "link": "https://tickets.interpark.com/goods/25016344",
-    "region": "seoul",
-    "genre": "classic",
-    "lastApiEnriched": "2026-11-24T04:04:19.546Z"
-  },
-  {
-    "id": "perf_2026_정오의_음악회_12월",
-    "title": "2026 〈정오의 음악회〉 12월",
-    "image": "https://ticketimage.interpark.com/Play/image/large/26/26010203_p.gif",
-    "date": "2026.12.03 ~ 2026.12.03",
-    "venue": "국립극장 해오름극장",
-    "link": "https://tickets.interpark.com/goods/26010203",
-    "region": "seoul",
-    "genre": "classic",
-    "lastApiEnriched": "2026-11-24T04:04:19.552Z"
-  },
-  {
-    "id": "perf_부천필하모닉오케스트라_어린이를_위한_음악놀이터",
-    "title": "부천필하모닉오케스트라 어린이를 위한 음악놀이터 Ⅱ",
-    "image": "https://ticketimage.interpark.com/Play/image/large/25/25017087_p.gif",
-    "date": "2026.12.03 ~ 2026.12.03",
-    "venue": "부천아트센터 콘서트홀",
-    "link": "https://tickets.interpark.com/goods/25017087",
-    "region": "gyeonggi",
-    "genre": "classic",
-    "lastApiEnriched": "2026-11-24T04:04:20.481Z"
-  },
-  {
-    "id": "perf_지역_아티스트와_함께하는_K_클래식_콘서트8_홍순달밴드_천안",
-    "title": "지역 아티스트와 함께하는 K-클래식 콘서트8 〈홍순달밴드〉 - 천안",
-    "image": "https://ticketimage.interpark.com/Play/image/large/26/26008957_p.gif",
-    "date": "2026.12.03 ~ 2026.12.03",
-    "venue": "천안예술의전당 소공연장",
-    "link": "https://tickets.interpark.com/goods/26008957",
-    "region": "chungnam",
-    "genre": "classic",
-    "lastApiEnriched": "2026-11-24T04:04:20.487Z"
-  },
-  {
-    "id": "perf_이은결_30주년_ONE_OF_ONE_인천",
-    "title": "이은결 30주년 〈ONE OF ONE〉- 인천",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26012101_p.gif",
-    "date": "2026.12.04 ~ 2026.12.06",
-    "venue": "인천문화예술회관 대공연장",
-    "link": "https://tickets.interpark.com/goods/26012101",
-    "region": "인천",
-    "genre": "musical",
-    "lastApiEnriched": "2026-11-24T04:04:21.416Z"
-  },
-  {
-    "id": "perf_2026_연극_친정엄마와_2박3일_하남",
-    "title": "2026 연극 〈친정엄마와 2박3일〉 - 하남",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26013813_p.gif",
-    "date": "2026.12.04 ~ 2026.12.05",
-    "venue": "하남문화예술회관 대극장(검단홀)",
-    "link": "https://tickets.interpark.com/goods/26013813",
-    "region": "기타",
-    "genre": "play",
-    "lastApiEnriched": "2026-11-24T04:04:21.420Z"
-  },
-  {
-    "id": "perf_국립발레단_호두까기인형_대구",
-    "title": "국립발레단 〈호두까기인형〉 - 대구",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26011265_p.gif",
-    "date": "2026.12.04 ~ 2026.12.05",
-    "venue": "대구문화예술회관 팔공홀 (대극장)",
-    "link": "https://tickets.interpark.com/goods/26011265",
-    "region": "대구",
-    "genre": "classic",
-    "lastApiEnriched": "2026-11-24T04:04:22.348Z"
-  },
-  {
-    "id": "perf_2026_부평아트센터_안부시리즈_호두까기_인형_인천",
-    "title": "2026 부평아트센터 안부시리즈 〈호두까기 인형〉 - 인천",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26010478_p.gif",
-    "date": "2026.12.04 ~ 2026.12.05",
-    "venue": "부평아트센터 해누리 극장",
-    "link": "https://tickets.interpark.com/goods/26010478",
-    "region": "인천",
-    "genre": "classic",
-    "lastApiEnriched": "2026-11-24T04:04:22.354Z"
-  },
-  {
-    "id": "perf_알렉상드르_캉토로프_피아노_리사이틀",
-    "title": "알렉상드르 캉토로프 피아노 리사이틀",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26012708_p.gif",
-    "date": "2026.12.04 ~ 2026.12.04",
-    "venue": "예술의전당 콘서트홀",
-    "link": "https://tickets.interpark.com/goods/26012708",
-    "region": "기타",
-    "genre": "classic",
-    "lastApiEnriched": "2026-11-24T04:04:23.282Z"
-  },
-  {
-    "id": "perf_부천시립합창단_기획연주회_재즈와_캐롤",
-    "title": "부천시립합창단 기획연주회 - 재즈와 캐롤",
-    "image": "https://ticketimage.interpark.com/Play/image/large/25/25017088_p.gif",
-    "date": "2026.12.04 ~ 2026.12.04",
-    "venue": "부천아트센터 콘서트홀",
-    "link": "https://tickets.interpark.com/goods/25017088",
-    "region": "gyeonggi",
-    "genre": "classic",
-    "lastApiEnriched": "2026-11-24T04:04:23.287Z"
-  },
-  {
-    "id": "perf_인천시립교향악단_기획연주회_실내악_콘서트_인천",
-    "title": "인천시립교향악단 기획연주회 〈실내악 콘서트 Ⅲ〉 - 인천",
-    "image": "https://ticketimage.interpark.com/Play/image/large/26/26006399_p.gif",
-    "date": "2026.12.04 ~ 2026.12.04",
-    "venue": "아트센터인천 다목적홀",
-    "link": "https://tickets.interpark.com/goods/26006399",
-    "region": "incheon",
-    "genre": "classic",
-    "lastApiEnriched": "2026-11-24T04:04:24.217Z"
-  },
-  {
-    "id": "perf_광주시립발레단_호두까기_인형_부산",
-    "title": "광주시립발레단 〈호두까기 인형〉 - 부산",
-    "image": "https://ticketimage.interpark.com/Play/image/large/26/26007880_p.gif",
-    "date": "2026.12.04 ~ 2026.12.04",
-    "venue": "부산시민회관 대극장",
-    "link": "https://tickets.interpark.com/goods/26007880",
-    "region": "busan",
-    "genre": "classic",
-    "lastApiEnriched": "2026-11-24T04:04:24.221Z"
-  },
-  {
     "id": "perf_호두까기_인형_성남",
     "title": "호두까기 인형 - 성남",
     "image": "//ticketimage.interpark.com/Play/image/large/26/26013057_p.gif",
@@ -1355,15 +1190,38 @@
     "lastApiEnriched": "2026-11-24T04:04:41.962Z"
   },
   {
-    "id": "perf_휴먼_가족_코미디극_공부의_신_12월",
-    "title": "휴먼 가족 코미디극 〈공부의 신〉 12월",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26010689_p.gif",
-    "date": "2026.12.04 ~ 2026.12.20",
-    "venue": "업스테이지(UP STAGE)",
-    "link": "https://tickets.interpark.com/goods/26010689",
+    "id": "perf_한국_벨기에_수교_125주년_기념음악회",
+    "title": "한국·벨기에 수교 125주년 기념음악회",
+    "image": "//ticketimage.interpark.com/Play/image/large/26/26014493_p.gif",
+    "date": "2026.12.08 ~ 2026.12.08",
+    "venue": "예술의전당 IBK기업은행챔버홀",
+    "link": "https://tickets.interpark.com/goods/26014493",
     "region": "기타",
-    "genre": "leisure",
-    "lastApiEnriched": "2026-11-24T04:04:25.150Z"
+    "genre": "classic",
+    "lastApiEnriched": "2026-11-24T04:04:41.971Z"
+  },
+  {
+    "id": "perf_국립합창단_한국_가곡의_모든_것",
+    "title": "국립합창단〈한국 가곡의 모든 것〉",
+    "image": "https://ticketimage.interpark.com/Play/image/large/26/26008831_p.gif",
+    "date": "2026.12.08 ~ 2026.12.08",
+    "venue": "국립극장 해오름극장",
+    "link": "https://tickets.interpark.com/goods/26008831",
+    "region": "seoul",
+    "genre": "classic",
+    "lastApiEnriched": "2026-11-24T04:04:42.897Z"
+  },
+  {
+    "id": "perf_알버트_카노_스미트_피아노_리사이틀",
+    "title": "알버트 카노 스미트 피아노 리사이틀",
+    "image": "https://ticketimage.interpark.com/Play/image/large/26/26011076_p.gif",
+    "date": "2026.12.08 ~ 2026.12.08",
+    "venue": "일신홀",
+    "link": "https://tickets.interpark.com/goods/26011076",
+    "region": "seoul",
+    "genre": "classic",
+    "backupPoster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF301003_260915_144314.gif",
+    "lastApiEnriched": "2026-11-24T04:04:42.906Z"
   },
   {
     "id": "perf_대구_가족뮤지컬_로보카폴리_브룸스타운의_에너지를_지켜라",
@@ -1430,40 +1288,6 @@
     "region": "경기",
     "genre": "leisure",
     "lastApiEnriched": "2026-11-24T04:04:38.229Z"
-  },
-  {
-    "id": "perf_한국_벨기에_수교_125주년_기념음악회",
-    "title": "한국·벨기에 수교 125주년 기념음악회",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26014493_p.gif",
-    "date": "2026.12.08 ~ 2026.12.08",
-    "venue": "예술의전당 IBK기업은행챔버홀",
-    "link": "https://tickets.interpark.com/goods/26014493",
-    "region": "기타",
-    "genre": "classic",
-    "lastApiEnriched": "2026-11-24T04:04:41.971Z"
-  },
-  {
-    "id": "perf_국립합창단_한국_가곡의_모든_것",
-    "title": "국립합창단〈한국 가곡의 모든 것〉",
-    "image": "https://ticketimage.interpark.com/Play/image/large/26/26008831_p.gif",
-    "date": "2026.12.08 ~ 2026.12.08",
-    "venue": "국립극장 해오름극장",
-    "link": "https://tickets.interpark.com/goods/26008831",
-    "region": "seoul",
-    "genre": "classic",
-    "lastApiEnriched": "2026-11-24T04:04:42.897Z"
-  },
-  {
-    "id": "perf_알버트_카노_스미트_피아노_리사이틀",
-    "title": "알버트 카노 스미트 피아노 리사이틀",
-    "image": "https://ticketimage.interpark.com/Play/image/large/26/26011076_p.gif",
-    "date": "2026.12.08 ~ 2026.12.08",
-    "venue": "일신홀",
-    "link": "https://tickets.interpark.com/goods/26011076",
-    "region": "seoul",
-    "genre": "classic",
-    "backupPoster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF301003_260915_144314.gif",
-    "lastApiEnriched": "2026-11-24T04:04:42.906Z"
   },
   {
     "id": "perf_한화생명과_함께하는_예술의전당_11시_콘서트_12월",
@@ -3118,15 +2942,15 @@
     "lastApiEnriched": "2026-11-25T02:12:06.468Z"
   },
   {
-    "id": "perf_2026_제작연극_한여름밤의_꿈_대전",
-    "title": "2026 제작연극 ［한여름밤의 꿈］-대전",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26013739_p.gif",
-    "date": "2026.12.01 ~ 2026.12.06",
-    "venue": "대전예술의전당 앙상블홀",
-    "link": "https://tickets.interpark.com/goods/26013739",
-    "region": "대전",
-    "genre": "play",
-    "lastApiEnriched": "2026-11-24T04:04:13.941Z"
+    "id": "perf_뮤지컬_미세스_다웃파이어",
+    "title": "뮤지컬 〈미세스 다웃파이어〉",
+    "image": "//ticketimage.interpark.com/Play/image/large/26/26014015_p.gif",
+    "date": "2026.12.03 ~ 2027.02.21",
+    "venue": "GS아트센터",
+    "link": "https://tickets.interpark.com/goods/26014015",
+    "region": "기타",
+    "genre": "musical",
+    "lastApiEnriched": "2026-11-24T04:04:17.682Z"
   },
   {
     "id": "perf_국립극장_마당놀이_춘풍처도_온다",
@@ -3149,17 +2973,6 @@
     "region": "기타",
     "genre": "musical",
     "lastApiEnriched": "2026-11-24T04:04:01.797Z"
-  },
-  {
-    "id": "perf_국립창극단_오이디푸스",
-    "title": "국립창극단 〈오이디푸스〉",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26010041_p.gif",
-    "date": "2026.11.26 ~ 2026.12.05",
-    "venue": "국립극장 달오름극장",
-    "link": "https://tickets.interpark.com/goods/26010041",
-    "region": "기타",
-    "genre": "musical",
-    "lastApiEnriched": "2026-11-24T04:03:53.392Z"
   },
   {
     "id": "perf_뮤지컬_레베카",
@@ -3193,17 +3006,6 @@
     "region": "기타",
     "genre": "exhibition",
     "lastApiEnriched": "2026-11-23T01:54:14.203Z"
-  },
-  {
-    "id": "perf_연극_전락",
-    "title": "연극 〈전락〉",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26013707_p.gif",
-    "date": "2026.10.25 ~ 2026.12.06",
-    "venue": "대학로 TOM(티오엠) 2관",
-    "link": "https://tickets.interpark.com/goods/26013707",
-    "region": "기타",
-    "genre": "play",
-    "lastApiEnriched": "2026-11-23T01:54:15.187Z"
   },
   {
     "id": "perf_대구동성로연극_보잉보잉_대구",
@@ -3292,17 +3094,6 @@
     "region": "jeonbuk",
     "genre": "play",
     "lastApiEnriched": "2026-11-23T01:54:22.079Z"
-  },
-  {
-    "id": "perf_쿼드_연극의_질문들_이성열_화염",
-    "title": "［쿼드, 연극의 질문들］ 이성열 〈화염〉",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26013957_p.gif",
-    "date": "2026.11.14 ~ 2026.12.06",
-    "venue": "대학로극장 쿼드",
-    "link": "https://tickets.interpark.com/goods/26013957",
-    "region": "기타",
-    "genre": "play",
-    "lastApiEnriched": "2026-11-24T04:03:44.054Z"
   },
   {
     "id": "perf_1차_얼리버드_이상한_나라의_앨리스_크리스티나_마키바",
@@ -3526,17 +3317,6 @@
     "lastApiEnriched": "2026-11-25T02:12:08.373Z"
   },
   {
-    "id": "perf_연극_클로저",
-    "title": "연극 〈클로저〉",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26010918_p.gif",
-    "date": "2026.09.15 ~ 2026.12.06",
-    "venue": "예스24스테이지 2관",
-    "link": "https://tickets.interpark.com/goods/26010918",
-    "region": "기타",
-    "genre": "play",
-    "lastApiEnriched": "2026-11-23T01:53:59.434Z"
-  },
-  {
     "id": "perf_뮤직드라마_불편한_편의점2_부산",
     "title": "뮤직드라마 〈불편한 편의점2〉 - 부산",
     "image": "//ticketimage.interpark.com/Play/image/large/26/26010588_p.gif",
@@ -3612,17 +3392,6 @@
     "region": "기타",
     "genre": "exhibition",
     "lastApiEnriched": "2026-11-26T01:48:04.921Z"
-  },
-  {
-    "id": "perf_상서_컬렉션을_읽다",
-    "title": "상서, 컬렉션을 읽다",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26013749_p.gif",
-    "date": "2026.10.07 ~ 2026.12.06",
-    "venue": "간송미술관",
-    "link": "https://tickets.interpark.com/goods/26013749",
-    "region": "기타",
-    "genre": "exhibition",
-    "lastApiEnriched": "2026-11-23T01:54:11.246Z"
   },
   {
     "id": "perf_브래드_월스_사진전",
@@ -4564,6 +4333,17 @@
     "synopsisImages": [],
     "lastEnriched": "2026-07-27T19:57:03.729Z",
     "lastApiEnriched": "2026-11-23T01:53:49.580Z"
+  },
+  {
+    "id": "perf_휴먼_가족_코미디극_공부의_신_12월",
+    "title": "휴먼 가족 코미디극 〈공부의 신〉 12월",
+    "image": "//ticketimage.interpark.com/Play/image/large/26/26010689_p.gif",
+    "date": "2026.12.04 ~ 2026.12.20",
+    "venue": "업스테이지(UP STAGE)",
+    "link": "https://tickets.interpark.com/goods/26010689",
+    "region": "기타",
+    "genre": "leisure",
+    "lastApiEnriched": "2026-11-24T04:04:25.150Z"
   },
   {
     "id": "perf_케이팝_뮤지컬_조선_마법사관_진준",
@@ -8551,6 +8331,226 @@
     "lastApiEnriched": "2026-11-25T02:12:07.422Z"
   },
   {
+    "id": "perf_국립오페라단_정기공연_오페라_돈_카를로스",
+    "title": "국립오페라단 정기공연 오페라 〈돈 카를로스〉",
+    "image": "//ticketimage.interpark.com/Play/image/large/26/26001653_p.gif",
+    "date": "2026.12.03 ~ 2026.12.06",
+    "venue": "예술의전당 오페라극장",
+    "link": "https://tickets.interpark.com/goods/26001653",
+    "region": "기타",
+    "genre": "classic",
+    "lastApiEnriched": "2026-11-24T04:04:18.617Z"
+  },
+  {
+    "id": "perf_국립심포니오케스트라_멘델스존_교향곡_3번_스코틀랜드",
+    "title": "국립심포니오케스트라 〈멘델스존, 교향곡 3번 ‘스코틀랜드’〉",
+    "image": "//ticketimage.interpark.com/Play/image/large/25/25017047_p.gif",
+    "date": "2026.12.03 ~ 2026.12.03",
+    "venue": "예술의전당 콘서트홀",
+    "link": "https://tickets.interpark.com/goods/25017047",
+    "region": "기타",
+    "genre": "classic",
+    "lastApiEnriched": "2026-11-24T04:04:18.614Z"
+  },
+  {
+    "id": "perf_금호아트홀_아름다운_목요일_조진주_Violin_Solo",
+    "title": "금호아트홀 아름다운 목요일 - 조진주 Violin Solo",
+    "image": "https://ticketimage.interpark.com/Play/image/large/25/25016344_p.gif",
+    "date": "2026.12.03 ~ 2026.12.03",
+    "venue": "금호아트홀 연세",
+    "link": "https://tickets.interpark.com/goods/25016344",
+    "region": "seoul",
+    "genre": "classic",
+    "lastApiEnriched": "2026-11-24T04:04:19.546Z"
+  },
+  {
+    "id": "perf_2026_정오의_음악회_12월",
+    "title": "2026 〈정오의 음악회〉 12월",
+    "image": "https://ticketimage.interpark.com/Play/image/large/26/26010203_p.gif",
+    "date": "2026.12.03 ~ 2026.12.03",
+    "venue": "국립극장 해오름극장",
+    "link": "https://tickets.interpark.com/goods/26010203",
+    "region": "seoul",
+    "genre": "classic",
+    "lastApiEnriched": "2026-11-24T04:04:19.552Z"
+  },
+  {
+    "id": "perf_부천필하모닉오케스트라_어린이를_위한_음악놀이터",
+    "title": "부천필하모닉오케스트라 어린이를 위한 음악놀이터 Ⅱ",
+    "image": "https://ticketimage.interpark.com/Play/image/large/25/25017087_p.gif",
+    "date": "2026.12.03 ~ 2026.12.03",
+    "venue": "부천아트센터 콘서트홀",
+    "link": "https://tickets.interpark.com/goods/25017087",
+    "region": "gyeonggi",
+    "genre": "classic",
+    "lastApiEnriched": "2026-11-24T04:04:20.481Z"
+  },
+  {
+    "id": "perf_지역_아티스트와_함께하는_K_클래식_콘서트8_홍순달밴드_천안",
+    "title": "지역 아티스트와 함께하는 K-클래식 콘서트8 〈홍순달밴드〉 - 천안",
+    "image": "https://ticketimage.interpark.com/Play/image/large/26/26008957_p.gif",
+    "date": "2026.12.03 ~ 2026.12.03",
+    "venue": "천안예술의전당 소공연장",
+    "link": "https://tickets.interpark.com/goods/26008957",
+    "region": "chungnam",
+    "genre": "classic",
+    "lastApiEnriched": "2026-11-24T04:04:20.487Z"
+  },
+  {
+    "id": "perf_이은결_30주년_ONE_OF_ONE_인천",
+    "title": "이은결 30주년 〈ONE OF ONE〉- 인천",
+    "image": "//ticketimage.interpark.com/Play/image/large/26/26012101_p.gif",
+    "date": "2026.12.04 ~ 2026.12.06",
+    "venue": "인천문화예술회관 대공연장",
+    "link": "https://tickets.interpark.com/goods/26012101",
+    "region": "인천",
+    "genre": "musical",
+    "lastApiEnriched": "2026-11-24T04:04:21.416Z"
+  },
+  {
+    "id": "perf_2026_연극_친정엄마와_2박3일_하남",
+    "title": "2026 연극 〈친정엄마와 2박3일〉 - 하남",
+    "image": "//ticketimage.interpark.com/Play/image/large/26/26013813_p.gif",
+    "date": "2026.12.04 ~ 2026.12.05",
+    "venue": "하남문화예술회관 대극장(검단홀)",
+    "link": "https://tickets.interpark.com/goods/26013813",
+    "region": "기타",
+    "genre": "play",
+    "lastApiEnriched": "2026-11-24T04:04:21.420Z"
+  },
+  {
+    "id": "perf_국립발레단_호두까기인형_대구",
+    "title": "국립발레단 〈호두까기인형〉 - 대구",
+    "image": "//ticketimage.interpark.com/Play/image/large/26/26011265_p.gif",
+    "date": "2026.12.04 ~ 2026.12.05",
+    "venue": "대구문화예술회관 팔공홀 (대극장)",
+    "link": "https://tickets.interpark.com/goods/26011265",
+    "region": "대구",
+    "genre": "classic",
+    "lastApiEnriched": "2026-11-24T04:04:22.348Z"
+  },
+  {
+    "id": "perf_2026_부평아트센터_안부시리즈_호두까기_인형_인천",
+    "title": "2026 부평아트센터 안부시리즈 〈호두까기 인형〉 - 인천",
+    "image": "//ticketimage.interpark.com/Play/image/large/26/26010478_p.gif",
+    "date": "2026.12.04 ~ 2026.12.05",
+    "venue": "부평아트센터 해누리 극장",
+    "link": "https://tickets.interpark.com/goods/26010478",
+    "region": "인천",
+    "genre": "classic",
+    "lastApiEnriched": "2026-11-24T04:04:22.354Z"
+  },
+  {
+    "id": "perf_알렉상드르_캉토로프_피아노_리사이틀",
+    "title": "알렉상드르 캉토로프 피아노 리사이틀",
+    "image": "//ticketimage.interpark.com/Play/image/large/26/26012708_p.gif",
+    "date": "2026.12.04 ~ 2026.12.04",
+    "venue": "예술의전당 콘서트홀",
+    "link": "https://tickets.interpark.com/goods/26012708",
+    "region": "기타",
+    "genre": "classic",
+    "lastApiEnriched": "2026-11-24T04:04:23.282Z"
+  },
+  {
+    "id": "perf_부천시립합창단_기획연주회_재즈와_캐롤",
+    "title": "부천시립합창단 기획연주회 - 재즈와 캐롤",
+    "image": "https://ticketimage.interpark.com/Play/image/large/25/25017088_p.gif",
+    "date": "2026.12.04 ~ 2026.12.04",
+    "venue": "부천아트센터 콘서트홀",
+    "link": "https://tickets.interpark.com/goods/25017088",
+    "region": "gyeonggi",
+    "genre": "classic",
+    "lastApiEnriched": "2026-11-24T04:04:23.287Z"
+  },
+  {
+    "id": "perf_인천시립교향악단_기획연주회_실내악_콘서트_인천",
+    "title": "인천시립교향악단 기획연주회 〈실내악 콘서트 Ⅲ〉 - 인천",
+    "image": "https://ticketimage.interpark.com/Play/image/large/26/26006399_p.gif",
+    "date": "2026.12.04 ~ 2026.12.04",
+    "venue": "아트센터인천 다목적홀",
+    "link": "https://tickets.interpark.com/goods/26006399",
+    "region": "incheon",
+    "genre": "classic",
+    "lastApiEnriched": "2026-11-24T04:04:24.217Z"
+  },
+  {
+    "id": "perf_광주시립발레단_호두까기_인형_부산",
+    "title": "광주시립발레단 〈호두까기 인형〉 - 부산",
+    "image": "https://ticketimage.interpark.com/Play/image/large/26/26007880_p.gif",
+    "date": "2026.12.04 ~ 2026.12.04",
+    "venue": "부산시민회관 대극장",
+    "link": "https://tickets.interpark.com/goods/26007880",
+    "region": "busan",
+    "genre": "classic",
+    "lastApiEnriched": "2026-11-24T04:04:24.221Z"
+  },
+  {
+    "id": "perf_2026_제작연극_한여름밤의_꿈_대전",
+    "title": "2026 제작연극 ［한여름밤의 꿈］-대전",
+    "image": "//ticketimage.interpark.com/Play/image/large/26/26013739_p.gif",
+    "date": "2026.12.01 ~ 2026.12.06",
+    "venue": "대전예술의전당 앙상블홀",
+    "link": "https://tickets.interpark.com/goods/26013739",
+    "region": "대전",
+    "genre": "play",
+    "lastApiEnriched": "2026-11-24T04:04:13.941Z"
+  },
+  {
+    "id": "perf_국립창극단_오이디푸스",
+    "title": "국립창극단 〈오이디푸스〉",
+    "image": "//ticketimage.interpark.com/Play/image/large/26/26010041_p.gif",
+    "date": "2026.11.26 ~ 2026.12.05",
+    "venue": "국립극장 달오름극장",
+    "link": "https://tickets.interpark.com/goods/26010041",
+    "region": "기타",
+    "genre": "musical",
+    "lastApiEnriched": "2026-11-24T04:03:53.392Z"
+  },
+  {
+    "id": "perf_연극_전락",
+    "title": "연극 〈전락〉",
+    "image": "//ticketimage.interpark.com/Play/image/large/26/26013707_p.gif",
+    "date": "2026.10.25 ~ 2026.12.06",
+    "venue": "대학로 TOM(티오엠) 2관",
+    "link": "https://tickets.interpark.com/goods/26013707",
+    "region": "기타",
+    "genre": "play",
+    "lastApiEnriched": "2026-11-23T01:54:15.187Z"
+  },
+  {
+    "id": "perf_쿼드_연극의_질문들_이성열_화염",
+    "title": "［쿼드, 연극의 질문들］ 이성열 〈화염〉",
+    "image": "//ticketimage.interpark.com/Play/image/large/26/26013957_p.gif",
+    "date": "2026.11.14 ~ 2026.12.06",
+    "venue": "대학로극장 쿼드",
+    "link": "https://tickets.interpark.com/goods/26013957",
+    "region": "기타",
+    "genre": "play",
+    "lastApiEnriched": "2026-11-24T04:03:44.054Z"
+  },
+  {
+    "id": "perf_연극_클로저",
+    "title": "연극 〈클로저〉",
+    "image": "//ticketimage.interpark.com/Play/image/large/26/26010918_p.gif",
+    "date": "2026.09.15 ~ 2026.12.06",
+    "venue": "예스24스테이지 2관",
+    "link": "https://tickets.interpark.com/goods/26010918",
+    "region": "기타",
+    "genre": "play",
+    "lastApiEnriched": "2026-11-23T01:53:59.434Z"
+  },
+  {
+    "id": "perf_상서_컬렉션을_읽다",
+    "title": "상서, 컬렉션을 읽다",
+    "image": "//ticketimage.interpark.com/Play/image/large/26/26013749_p.gif",
+    "date": "2026.10.07 ~ 2026.12.06",
+    "venue": "간송미술관",
+    "link": "https://tickets.interpark.com/goods/26013749",
+    "region": "기타",
+    "genre": "exhibition",
+    "lastApiEnriched": "2026-11-23T01:54:11.246Z"
+  },
+  {
     "id": "perf_2026_송년음악회_손열음_고잉홈프로젝트_하남",
     "title": "2026 송년음악회Ⅰ 〈손열음＆고잉홈프로젝트〉 - 하남",
     "image": "//ticketimage.interpark.com/Play/image/large/26/26014297_p.gif",
@@ -10004,16 +10004,6 @@
     "genre": "play"
   },
   {
-    "id": "perf_어린이오페라_피노키오_대전",
-    "title": "어린이오페라 ［피노키오］- 대전",
-    "image": "https://ticketimage.interpark.com/Play/image/large/26/26002371_p.gif",
-    "date": "2026.11.03 ~ 2026.11.06",
-    "venue": "복합문화공간 플랜에이 B홀",
-    "link": "https://tickets.interpark.com/goods/26002371",
-    "region": "daejeon",
-    "genre": "classic"
-  },
-  {
     "id": "perf_나는_아니다",
     "title": "나는 아니다",
     "image": "//ticketimage.interpark.com/Play/image/large/26/26014549_p.gif",
@@ -10105,16 +10095,6 @@
     "genre": "classic"
   },
   {
-    "id": "perf_옥탑재즈",
-    "title": "옥탑재즈 Ⅴ",
-    "image": "https://ticketimage.interpark.com/Play/image/large/26/26001164_p.gif",
-    "date": "2026.11.06 ~ 2026.11.06",
-    "venue": "아트센터인천 다목적홀",
-    "link": "https://tickets.interpark.com/goods/26001164",
-    "region": "incheon",
-    "genre": "concert"
-  },
-  {
     "id": "perf_경기시나위오케스트라_기획공연_Bravo_my_life_당신의_삶을_노래하다_용인",
     "title": "경기시나위오케스트라 기획공연 〈Bravo my life : 당신의 삶을 노래하다〉 - 용인",
     "image": "https://ticketimage.interpark.com/Play/image/large/26/26002454_p.gif",
@@ -10122,26 +10102,6 @@
     "venue": "경기국악원 국악당",
     "link": "https://tickets.interpark.com/goods/26002454",
     "region": "gyeonggi",
-    "genre": "classic"
-  },
-  {
-    "id": "perf_대전시립교향악단_마스터즈_시리즈_9_라흐마니노프_교향곡_제2번",
-    "title": "대전시립교향악단 마스터즈 시리즈 9 〈라흐마니노프 교향곡 제2번〉",
-    "image": "https://ticketimage.interpark.com/Play/image/large/26/26001608_p.gif",
-    "date": "2026.11.06 ~ 2026.11.06",
-    "venue": "대전예술의전당 아트홀",
-    "link": "https://tickets.interpark.com/goods/26001608",
-    "region": "daejeon",
-    "genre": "classic"
-  },
-  {
-    "id": "perf_낭만주의_거장_차이코프스키_부산",
-    "title": "낭만주의 거장 〈차이코프스키〉 - 부산",
-    "image": "https://ticketimage.interpark.com/Play/image/large/26/26010560_p.gif",
-    "date": "2026.11.06 ~ 2026.11.06",
-    "venue": "부산콘서트홀 콘서트홀",
-    "link": "https://tickets.interpark.com/goods/26010560",
-    "region": "busan",
     "genre": "classic"
   },
   {
