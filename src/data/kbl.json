@@ -1,19 +1,5 @@
 [
   {
-    "id": "kbl_20261207_창원_LG_vs_서울_SK",
-    "title": "창원 LG vs 서울 SK",
-    "image": "/images/kbl_poster.png",
-    "date": "2026-12-07 19:00",
-    "venue": "창원체육관",
-    "link": "https://www.kbl.or.kr/match/schedule",
-    "region": "etc",
-    "genre": "basketball",
-    "homeTeam": "창원 LG",
-    "awayTeam": "서울 SK",
-    "homeTeamLogo": "/images/logos/kbl/lg_official.svg",
-    "awayTeamLogo": "/images/logos/kbl/sk_official.svg"
-  },
-  {
     "id": "kbl_20261208_KCC_vs_상무",
     "title": "KCC vs 상무",
     "image": "/images/kbl_poster.png",
