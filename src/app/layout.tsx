@@ -34,6 +34,8 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
+  // 테스트 사이트: 실서비스(/culture)와 같은 화면이 검색에 중복 노출되지 않도록 색인 제외
+  robots: { index: false, follow: false, googleBot: { index: false, follow: false } },
   metadataBase: new URL("https://pyw31337.github.io/culture"),
   title: "Culture Flow - 전국 통합 문화 검색",
   description: "전국 모든 문화 정보를 한눈에 확인하세요.",
