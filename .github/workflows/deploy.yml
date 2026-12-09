@@ -93,7 +93,8 @@ jobs:
 
       - name: Build Website
         env:
-          NEXT_PUBLIC_BASE_PATH: /culture
+          SITE_BASE_PATH: /cultureflow-ai-test
+          NEXT_PUBLIC_BASE_PATH: /cultureflow-ai-test
           NEXT_PUBLIC_KAKAO_JS_KEY: ${{ secrets.NEXT_PUBLIC_KAKAO_JS_KEY }}
           NODE_OPTIONS: '--max-old-space-size=4096'
           DETAIL_PAGE_EXPORT_LIMIT: '400'

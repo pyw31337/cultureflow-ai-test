@@ -2,6 +2,8 @@
 import type { NextConfig } from "next";
 
 const isProd = process.env.NODE_ENV === 'production';
+// 테스트 저장소는 /cultureflow-ai-test 아래에 배포된다. 기본값은 실서비스 경로(/culture)를 유지한다.
+const SITE_BASE_PATH = process.env.SITE_BASE_PATH || '/culture';
 
 // eslint-disable-next-line @typescript-eslint/no-require-imports
 const createWithPWA = require('next-pwa');
@@ -253,7 +255,7 @@ const pwaOptions = {
 const nextConfig: NextConfig = {
   output: 'export',
   trailingSlash: true, // Required for GitHub Pages static hosting
-  basePath: isProd ? '/culture' : '',
+  basePath: isProd ? SITE_BASE_PATH : '',
   outputFileTracingRoot: process.cwd(),
   images: {
     unoptimized: true,
@@ -298,7 +300,7 @@ const nextConfig: NextConfig = {
     ],
   },
   env: {
-    NEXT_PUBLIC_BASE_PATH: isProd ? '/culture' : '',
+    NEXT_PUBLIC_BASE_PATH: isProd ? SITE_BASE_PATH : '',
   },
   turbopack: {},
 };
