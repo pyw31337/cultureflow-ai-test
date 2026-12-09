@@ -1,47 +1,5 @@
 [
   {
-    "id": "kbl_20261208_KCC_vs_상무",
-    "title": "KCC vs 상무",
-    "image": "/images/kbl_poster.png",
-    "date": "2026-12-08 13:00",
-    "venue": "경희대 선승관",
-    "link": "https://www.kbl.or.kr/match/schedule",
-    "region": "etc",
-    "genre": "basketball",
-    "homeTeam": "KCC",
-    "awayTeam": "상무",
-    "homeTeamLogo": "/images/logos/kbl/kcc_official.svg",
-    "awayTeamLogo": "/images/logos/kbl/sangmu.svg"
-  },
-  {
-    "id": "kbl_20261208_KT_vs_한국가스공사",
-    "title": "KT vs 한국가스공사",
-    "image": "/images/kbl_poster.png",
-    "date": "2026-12-08 15:00",
-    "venue": "경희대 선승관",
-    "link": "https://www.kbl.or.kr/match/schedule",
-    "region": "etc",
-    "genre": "basketball",
-    "homeTeam": "KT",
-    "awayTeam": "한국가스공사",
-    "homeTeamLogo": "/images/logos/kbl/kt_official.svg",
-    "awayTeamLogo": "/images/logos/kbl/kogas_official.svg"
-  },
-  {
-    "id": "kbl_20261208_안양_정관장_vs_울산_현대모비스",
-    "title": "안양 정관장 vs 울산 현대모비스",
-    "image": "/images/kbl_poster.png",
-    "date": "2026-12-08 19:00",
-    "venue": "안양 정관장 아레나",
-    "link": "https://www.kbl.or.kr/match/schedule",
-    "region": "gyeonggi",
-    "genre": "basketball",
-    "homeTeam": "안양 정관장",
-    "awayTeam": "울산 현대모비스",
-    "homeTeamLogo": "/images/logos/kbl/kgc_official.svg",
-    "awayTeamLogo": "/images/logos/kbl/mobis_official.svg"
-  },
-  {
     "id": "kbl_20261209_SK_vs_상무",
     "title": "SK vs 상무",
     "image": "/images/kbl_poster.png",
