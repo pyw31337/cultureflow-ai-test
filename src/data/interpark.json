@@ -2494,6 +2494,17 @@
     "lastApiEnriched": "2026-11-25T02:12:06.468Z"
   },
   {
+    "id": "perf_2027_뮤지컬_숲속_100층짜리_집",
+    "title": "2027 뮤지컬 〈숲속 100층짜리 집〉",
+    "image": "//ticketimage.interpark.com/Play/image/large/26/26013994_p.gif",
+    "date": "2027.01.06 ~ 2027.01.31",
+    "venue": "성균관대학교 새천년홀",
+    "link": "https://tickets.interpark.com/goods/26013994",
+    "region": "기타",
+    "genre": "leisure",
+    "lastApiEnriched": "2026-11-25T02:12:07.420Z"
+  },
+  {
     "id": "perf_호두까기_인형_성남",
     "title": "호두까기 인형 - 성남",
     "image": "//ticketimage.interpark.com/Play/image/large/26/26013057_p.gif",
@@ -3909,17 +3920,6 @@
     "lastApiEnriched": "2026-11-23T01:53:49.580Z"
   },
   {
-    "id": "perf_2027_뮤지컬_숲속_100층짜리_집",
-    "title": "2027 뮤지컬 〈숲속 100층짜리 집〉",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26013994_p.gif",
-    "date": "2027.01.06 ~ 2027.01.31",
-    "venue": "성균관대학교 새천년홀",
-    "link": "https://tickets.interpark.com/goods/26013994",
-    "region": "기타",
-    "genre": "leisure",
-    "lastApiEnriched": "2026-11-25T02:12:07.420Z"
-  },
-  {
     "id": "perf_휴먼_가족_코미디극_공부의_신_12월",
     "title": "휴먼 가족 코미디극 〈공부의 신〉 12월",
     "image": "//ticketimage.interpark.com/Play/image/large/26/26010689_p.gif",
@@ -4051,17 +4051,6 @@
     "region": "세종",
     "genre": "leisure",
     "lastApiEnriched": "2026-11-26T01:45:27.801Z"
-  },
-  {
-    "id": "perf_2026_방과후_공연놀이터_장르체험권",
-    "title": "2026 방과후 공연놀이터(장르체험권)",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26012170_p.gif",
-    "date": "2026.09.16 ~ 2026.12.09",
-    "venue": "노원어린이극장",
-    "link": "https://tickets.interpark.com/goods/26012170",
-    "region": "기타",
-    "genre": "leisure",
-    "lastApiEnriched": "2026-11-23T01:54:01.402Z"
   },
   {
     "id": "perf_제주_제주시티투어_버스_1회_이용권_1일_이용권",
@@ -10980,6 +10969,17 @@
     "genre": "classic"
   },
   {
+    "id": "perf_2026_방과후_공연놀이터_장르체험권",
+    "title": "2026 방과후 공연놀이터(장르체험권)",
+    "image": "//ticketimage.interpark.com/Play/image/large/26/26012170_p.gif",
+    "date": "2026.09.16 ~ 2026.12.09",
+    "venue": "노원어린이극장",
+    "link": "https://tickets.interpark.com/goods/26012170",
+    "region": "기타",
+    "genre": "leisure",
+    "lastApiEnriched": "2026-11-23T01:54:01.402Z"
+  },
+  {
     "id": "perf_대구_가족뮤지컬_로보카폴리_브룸스타운의_에너지를_지켜라",
     "title": "［대구］가족뮤지컬 〈로보카폴리 - 브룸스타운의 에너지를 지켜라!〉",
     "image": "//ticketimage.interpark.com/Play/image/large/26/26013090_p.gif",
@@ -11958,71 +11958,6 @@
       }
     ],
     "lastApiEnriched": "2026-11-24T04:03:45.923Z"
-  },
-  {
-    "id": "perf_Tiffany_Co_와_함께하는_필라델피아_오케스트라_마린_알솝_with_임윤찬",
-    "title": "Tiffany＆Co.와 함께하는 필라델피아 오케스트라 ＆ 마린 알솝 with 임윤찬",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26013979_p.gif",
-    "date": "2026.11.09 ~ 2026.11.09",
-    "venue": "롯데콘서트홀",
-    "link": "https://tickets.interpark.com/goods/26013979",
-    "region": "기타",
-    "genre": "classic",
-    "price": "R석 480,000원\nS석 380,000원\nA석 280,000원\nB석 180,000원\nC석 100,000원\n시야방해R 432,000원\n시야방해S 342,000원\n시야방해A 252,000원\n시야방해B 162,000원",
-    "priceList": [
-      {
-        "label": "R석",
-        "price": "480,000원"
-      },
-      {
-        "label": "S석",
-        "price": "380,000원"
-      },
-      {
-        "label": "A석",
-        "price": "280,000원"
-      },
-      {
-        "label": "B석",
-        "price": "180,000원"
-      },
-      {
-        "label": "C석",
-        "price": "100,000원"
-      },
-      {
-        "label": "시야방해R",
-        "price": "432,000원"
-      },
-      {
-        "label": "시야방해S",
-        "price": "342,000원"
-      },
-      {
-        "label": "시야방해A",
-        "price": "252,000원"
-      },
-      {
-        "label": "시야방해B",
-        "price": "162,000원"
-      }
-    ],
-    "age": "만 7세 이상",
-    "ageDetail": "만 7세 이상",
-    "runtime": "1시간 50분",
-    "backupPoster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF302199_261001_111509.png",
-    "synopsis": "[Program]\n\n세르게이 라흐마니노프\t\t피아노 협주곡 제3번 라단조, 작품번호30 \nSergey Rachmaninoff            Piano Concert No. 3 in D minor, Op. 30\n\nI. Allegro ma non tanto  \t\nII. Intermezzo: Adagio     \t\nIII. Finale: Alla breve\n\nIntermission\n\n사무엘 바버 \t                 교향곡 제1번, 작품번호9\nSamuel Barber            Symphony No. 1 in One Movement, Op. 9\n\n이고르 스트라빈스키 \t\t발레 <불새> 모음곡 (1919)  \t\nIgor Stravinsky          \t     “The Firebird” Suite (1919)\n\nIntroduction \t\t\t \nThe Firebird and her dance \t\t  \nThe Princesses’ Khorovod \t  \nInfernal dance of king kashchei  \t\nBerceuse (Lullaby)   \t\t\t\t \nFinale",
-    "description": "[Program]\n\n세르게이 라흐마니노프\t\t피아노 협주곡 제3번 라단조, 작품번호30 \nSergey Rachmaninoff            Piano Concert No. 3 in D minor, Op. 30\n\nI. Allegro ma non tanto  \t\nII. Intermezzo: Adagio     \t\nIII. Finale: Alla breve\n\nIntermission\n\n사무엘 바버 \t                 교향곡 제1번, 작품번호9\nSamuel Barber            Symphony No. 1 in One Movement, Op. 9\n\n이고르 스트라빈스키 \t\t발레 <불새> 모음곡 (1919)  \t\nIgor Stravinsky          \t     “The Firebird” Suite (1919)\n\nIntroduction \t\t\t \nThe Firebird and her dance \t\t  \nThe Princesses’ Khorovod \t  \nInfernal dance of king kashchei  \t\nBerceuse (Lullaby)   \t\t\t\t \nFinale",
-    "bookingLinks": [
-      {
-        "name": "놀유니버스",
-        "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26013979"
-      },
-      {
-        "name": "롯데콘서트홀",
-        "url": "https://www.lotteconcerthall.com/product/performance/261223"
-      }
-    ]
   },
   {
     "id": "perf_뮤지컬_썸데이",
