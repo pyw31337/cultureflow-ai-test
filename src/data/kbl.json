@@ -1,19 +1,5 @@
 [
   {
-    "id": "kbl_20261210_대구_한국가스공사_vs_원주_DB",
-    "title": "대구 한국가스공사 vs 원주 DB",
-    "image": "/images/kbl_poster.png",
-    "date": "2026-12-10 19:00",
-    "venue": "대구실내체육관",
-    "link": "https://www.kbl.or.kr/match/schedule",
-    "region": "etc",
-    "genre": "basketball",
-    "homeTeam": "대구 한국가스공사",
-    "awayTeam": "원주 DB",
-    "homeTeamLogo": "/images/logos/kbl/kogas_official.svg",
-    "awayTeamLogo": "/images/logos/kbl/db_official.svg"
-  },
-  {
     "id": "kbl_20261211_서울_SK_vs_부산_KCC",
     "title": "서울 SK vs 부산 KCC",
     "image": "/images/kbl_poster.png",

@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-10T07:53:49.788Z",
-  "runId": "48496090490",
-  "commit": "12ab75fa284f7faf5d9a7f1162c69f4ae14d8547",
+  "generatedAt": "2026-12-11T09:27:43.177Z",
+  "runId": "48750589819",
+  "commit": "ea5e266064760a9dd9092909a58d2a749ca9d514",
   "failures": [
     {
       "source": "kopis",
@@ -43,13 +43,13 @@
   "sourceHealth": [
     {
       "source": "kopis-performances",
-      "records": 2103,
+      "records": 2077,
       "latestDate": "2027.05.21 ~ 2027.05.30",
       "imageCoverage": 1
     },
     {
       "source": "interpark",
-      "records": 993,
+      "records": 988,
       "latestDate": "2027.05.21 ~ 2027.05.30",
       "imageCoverage": 1
     },

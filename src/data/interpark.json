@@ -808,40 +808,6 @@
     "lastEnriched": "2026-07-13T04:31:22.012Z"
   },
   {
-    "id": "perf_한국_벨기에_수교_125주년_기념음악회",
-    "title": "한국·벨기에 수교 125주년 기념음악회",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26014493_p.gif",
-    "date": "2026.12.08 ~ 2026.12.08",
-    "venue": "예술의전당 IBK기업은행챔버홀",
-    "link": "https://tickets.interpark.com/goods/26014493",
-    "region": "기타",
-    "genre": "classic",
-    "lastApiEnriched": "2026-11-24T04:04:41.971Z"
-  },
-  {
-    "id": "perf_국립합창단_한국_가곡의_모든_것",
-    "title": "국립합창단〈한국 가곡의 모든 것〉",
-    "image": "https://ticketimage.interpark.com/Play/image/large/26/26008831_p.gif",
-    "date": "2026.12.08 ~ 2026.12.08",
-    "venue": "국립극장 해오름극장",
-    "link": "https://tickets.interpark.com/goods/26008831",
-    "region": "seoul",
-    "genre": "classic",
-    "lastApiEnriched": "2026-11-24T04:04:42.897Z"
-  },
-  {
-    "id": "perf_알버트_카노_스미트_피아노_리사이틀",
-    "title": "알버트 카노 스미트 피아노 리사이틀",
-    "image": "https://ticketimage.interpark.com/Play/image/large/26/26011076_p.gif",
-    "date": "2026.12.08 ~ 2026.12.08",
-    "venue": "일신홀",
-    "link": "https://tickets.interpark.com/goods/26011076",
-    "region": "seoul",
-    "genre": "classic",
-    "backupPoster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF301003_260915_144314.gif",
-    "lastApiEnriched": "2026-11-24T04:04:42.906Z"
-  },
-  {
     "id": "perf_한화생명과_함께하는_예술의전당_11시_콘서트_12월",
     "title": "한화생명과 함께하는 예술의전당 11시 콘서트(12월)",
     "image": "//ticketimage.interpark.com/Play/image/large/26/26011674_p.gif",
@@ -2505,6 +2471,17 @@
     "lastApiEnriched": "2026-11-25T02:12:07.420Z"
   },
   {
+    "id": "perf_GUMMY_Tour_Concert_2026_27_LOVE_용인",
+    "title": "GUMMY Tour Concert 2026-27 〈LOVE〉-용인",
+    "image": "//ticketimage.interpark.com/Play/image/large/26/26013496_p.gif",
+    "date": "2027.01.09 ~ 2027.01.10",
+    "venue": "용인포은아트홀",
+    "link": "https://tickets.interpark.com/goods/26013496",
+    "region": "경기",
+    "genre": "concert",
+    "lastApiEnriched": "2026-11-25T02:12:08.373Z"
+  },
+  {
     "id": "perf_호두까기_인형_성남",
     "title": "호두까기 인형 - 성남",
     "image": "//ticketimage.interpark.com/Play/image/large/26/26013057_p.gif",
@@ -2891,17 +2868,6 @@
     "lastApiEnriched": "2026-11-25T02:12:10.284Z"
   },
   {
-    "id": "perf_GUMMY_Tour_Concert_2026_27_LOVE_용인",
-    "title": "GUMMY Tour Concert 2026-27 〈LOVE〉-용인",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26013496_p.gif",
-    "date": "2027.01.09 ~ 2027.01.10",
-    "venue": "용인포은아트홀",
-    "link": "https://tickets.interpark.com/goods/26013496",
-    "region": "경기",
-    "genre": "concert",
-    "lastApiEnriched": "2026-11-25T02:12:08.373Z"
-  },
-  {
     "id": "perf_뮤직드라마_불편한_편의점2_부산",
     "title": "뮤직드라마 〈불편한 편의점2〉 - 부산",
     "image": "//ticketimage.interpark.com/Play/image/large/26/26010588_p.gif",
@@ -3066,17 +3032,6 @@
     "synopsisImages": [],
     "lastEnriched": "2026-07-17T19:26:53.889Z",
     "lastApiEnriched": "2026-11-23T01:53:44.657Z"
-  },
-  {
-    "id": "perf_서촌풍류_2026_간송미술관_우리_옛_미술_이야기_시즌_2",
-    "title": "［서촌풍류］2026 간송미술관 ‘우리 옛 미술 이야기’_시즌 2",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26010173_p.gif",
-    "date": "2026.09.10 ~ 2026.12.10",
-    "venue": "크레디아클래식클럽 STUDIO",
-    "link": "https://tickets.interpark.com/goods/26010173",
-    "region": "기타",
-    "genre": "exhibition",
-    "lastApiEnriched": "2026-11-23T01:53:56.478Z"
   },
   {
     "id": "perf_2026_순천만국가정원_1년회원권_타지역",
@@ -3918,6 +3873,32 @@
     "synopsisImages": [],
     "lastEnriched": "2026-07-27T19:57:03.729Z",
     "lastApiEnriched": "2026-11-23T01:53:49.580Z"
+  },
+  {
+    "id": "perf_웨이브투어스_서울_단독_콘서트",
+    "title": "웨이브투어스 서울 단독 콘서트",
+    "image": "//ticketimage.interpark.com/Play/image/large/26/26012666_p.gif",
+    "date": "2026.12.18 ~ 2026.12.20",
+    "venue": "고려대학교 화정체육관",
+    "link": "https://tickets.interpark.com/goods/26012666",
+    "region": "서울",
+    "genre": "concert",
+    "price": "스탠딩석 132,000원\n지정석 143,000원",
+    "priceList": [
+      {
+        "label": "스탠딩석",
+        "price": "132,000원"
+      },
+      {
+        "label": "지정석",
+        "price": "143,000원"
+      }
+    ],
+    "age": "만 10세 이상",
+    "ageDetail": "만 10세 이상",
+    "runtime": "2시간",
+    "backupPoster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF300312_260907_151216.gif",
+    "lastApiEnriched": "2026-11-24T04:05:13.733Z"
   },
   {
     "id": "perf_휴먼_가족_코미디극_공부의_신_12월",
@@ -7656,32 +7637,6 @@
     "lastApiEnriched": "2026-11-23T01:53:48.597Z"
   },
   {
-    "id": "perf_웨이브투어스_서울_단독_콘서트",
-    "title": "웨이브투어스 서울 단독 콘서트",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26012666_p.gif",
-    "date": "2026.12.18 ~ 2026.12.20",
-    "venue": "고려대학교 화정체육관",
-    "link": "https://tickets.interpark.com/goods/26012666",
-    "region": "서울",
-    "genre": "concert",
-    "price": "스탠딩석 132,000원\n지정석 143,000원",
-    "priceList": [
-      {
-        "label": "스탠딩석",
-        "price": "132,000원"
-      },
-      {
-        "label": "지정석",
-        "price": "143,000원"
-      }
-    ],
-    "age": "만 10세 이상",
-    "ageDetail": "만 10세 이상",
-    "runtime": "2시간",
-    "backupPoster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF300312_260907_151216.gif",
-    "lastApiEnriched": "2026-11-24T04:05:13.733Z"
-  },
-  {
     "id": "perf_니콜라이_루간스키_피아노_리사이틀",
     "title": "니콜라이 루간스키 피아노 리사이틀",
     "image": "//ticketimage.interpark.com/Play/image/large/26/26012177_p.gif",
@@ -7762,6 +7717,27 @@
     "lastApiEnriched": "2026-11-26T01:45:31.879Z"
   },
   {
+    "id": "perf_시에나_스파이로_첫_내한공연",
+    "title": "시에나 스파이로 첫 내한공연",
+    "image": "//ticketimage.interpark.com/Play/image/large/26/26008451_p.gif",
+    "date": "2027.01.07 ~ 2027.01.07",
+    "venue": "명화라이브홀",
+    "link": "https://tickets.interpark.com/goods/26008451",
+    "region": "기타",
+    "genre": "concert",
+    "price": "전석 110,000원",
+    "priceList": [
+      {
+        "label": "전석",
+        "price": "110,000원"
+      }
+    ],
+    "age": "전체 관람가",
+    "ageDetail": "전체 관람가",
+    "backupPoster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF294000_260617_170101.gif",
+    "lastApiEnriched": "2026-11-25T02:12:07.422Z"
+  },
+  {
     "id": "perf_뮤지컬_겨울왕국_한국_초연_FROZEN_The_Musical",
     "title": "뮤지컬 〈겨울왕국〉 한국 초연 (FROZEN The Musical)",
     "image": "//ticketimage.interpark.com/Play/image/large/26/26007416_p.gif",
@@ -7821,27 +7797,6 @@
     "lastApiEnriched": "2026-11-23T01:53:43.672Z"
   },
   {
-    "id": "perf_시에나_스파이로_첫_내한공연",
-    "title": "시에나 스파이로 첫 내한공연",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26008451_p.gif",
-    "date": "2027.01.07 ~ 2027.01.07",
-    "venue": "명화라이브홀",
-    "link": "https://tickets.interpark.com/goods/26008451",
-    "region": "기타",
-    "genre": "concert",
-    "price": "전석 110,000원",
-    "priceList": [
-      {
-        "label": "전석",
-        "price": "110,000원"
-      }
-    ],
-    "age": "전체 관람가",
-    "ageDetail": "전체 관람가",
-    "backupPoster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF294000_260617_170101.gif",
-    "lastApiEnriched": "2026-11-25T02:12:07.422Z"
-  },
-  {
     "id": "perf_슬립노모어_서울_Sleep_No_More_Seoul",
     "title": "〈슬립노모어 서울〉 (Sleep No More Seoul)",
     "image": "//ticketimage.interpark.com/Play/image/large/25/25008376_p.gif",
@@ -7892,6 +7847,51 @@
       }
     ],
     "lastApiEnriched": "2026-11-23T01:52:27.798Z"
+  },
+  {
+    "id": "perf_한국_벨기에_수교_125주년_기념음악회",
+    "title": "한국·벨기에 수교 125주년 기념음악회",
+    "image": "//ticketimage.interpark.com/Play/image/large/26/26014493_p.gif",
+    "date": "2026.12.08 ~ 2026.12.08",
+    "venue": "예술의전당 IBK기업은행챔버홀",
+    "link": "https://tickets.interpark.com/goods/26014493",
+    "region": "기타",
+    "genre": "classic",
+    "lastApiEnriched": "2026-11-24T04:04:41.971Z"
+  },
+  {
+    "id": "perf_국립합창단_한국_가곡의_모든_것",
+    "title": "국립합창단〈한국 가곡의 모든 것〉",
+    "image": "https://ticketimage.interpark.com/Play/image/large/26/26008831_p.gif",
+    "date": "2026.12.08 ~ 2026.12.08",
+    "venue": "국립극장 해오름극장",
+    "link": "https://tickets.interpark.com/goods/26008831",
+    "region": "seoul",
+    "genre": "classic",
+    "lastApiEnriched": "2026-11-24T04:04:42.897Z"
+  },
+  {
+    "id": "perf_알버트_카노_스미트_피아노_리사이틀",
+    "title": "알버트 카노 스미트 피아노 리사이틀",
+    "image": "https://ticketimage.interpark.com/Play/image/large/26/26011076_p.gif",
+    "date": "2026.12.08 ~ 2026.12.08",
+    "venue": "일신홀",
+    "link": "https://tickets.interpark.com/goods/26011076",
+    "region": "seoul",
+    "genre": "classic",
+    "backupPoster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF301003_260915_144314.gif",
+    "lastApiEnriched": "2026-11-24T04:04:42.906Z"
+  },
+  {
+    "id": "perf_서촌풍류_2026_간송미술관_우리_옛_미술_이야기_시즌_2",
+    "title": "［서촌풍류］2026 간송미술관 ‘우리 옛 미술 이야기’_시즌 2",
+    "image": "//ticketimage.interpark.com/Play/image/large/26/26010173_p.gif",
+    "date": "2026.09.10 ~ 2026.12.10",
+    "venue": "크레디아클래식클럽 STUDIO",
+    "link": "https://tickets.interpark.com/goods/26010173",
+    "region": "기타",
+    "genre": "exhibition",
+    "lastApiEnriched": "2026-11-23T01:53:56.478Z"
   },
   {
     "id": "perf_2025_26_김창옥_토크콘서트_시즌5_수원",
@@ -9866,46 +9866,6 @@
     "genre": "play"
   },
   {
-    "id": "perf_디_오리지널_시리즈_2026_임동혁_X_오케스트라_디_오리지널_리부트_라흐마니노프",
-    "title": "디 오리지널 시리즈 2026 임동혁 X 오케스트라 디 오리지널 〈 리부트: 라흐마니노프 〉",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26012173_p.gif",
-    "date": "2026.11.10 ~ 2026.11.10",
-    "venue": "예술의전당 콘서트홀",
-    "link": "https://tickets.interpark.com/goods/26012173",
-    "region": "기타",
-    "genre": "classic"
-  },
-  {
-    "id": "perf_렉처_콘서트IV_미국_음악의_탄생_공주",
-    "title": "렉처 콘서트IV 〈미국 음악의 탄생〉 - 공주",
-    "image": "https://ticketimage.interpark.com/Play/image/large/25/25018426_p.gif",
-    "date": "2026.11.10 ~ 2026.11.10",
-    "venue": "공주문예회관 소공연장",
-    "link": "https://tickets.interpark.com/goods/25018426",
-    "region": "chungnam",
-    "genre": "concert"
-  },
-  {
-    "id": "perf_2026_아침을_여는_클래식_11월_피아니스트_안종도_대전",
-    "title": "2026 아침을 여는 클래식 11월 ［피아니스트 안종도］-대전",
-    "image": "https://ticketimage.interpark.com/Play/image/large/26/26008185_p.gif",
-    "date": "2026.11.10 ~ 2026.11.10",
-    "venue": "대전예술의전당 앙상블홀",
-    "link": "https://tickets.interpark.com/goods/26008185",
-    "region": "daejeon",
-    "genre": "classic"
-  },
-  {
-    "id": "perf_클래식_온_소프라노_강혜정_리사이틀_대구",
-    "title": "클래식 온：소프라노 강혜정 리사이틀 - 대구",
-    "image": "https://ticketimage.interpark.com/Play/image/large/26/26008675_p.gif",
-    "date": "2026.11.10 ~ 2026.11.10",
-    "venue": "대구콘서트하우스 챔버홀",
-    "link": "https://tickets.interpark.com/goods/26008675",
-    "region": "daegu",
-    "genre": "classic"
-  },
-  {
     "id": "perf_Morgenshtern_Alisher_World_Tour_Part_2_Seoul",
     "title": "Morgenshtern Alisher World Tour Part 2 Seoul",
     "image": "//ticketimage.interpark.com/Play/image/large/26/26010322_p.gif",
@@ -11684,61 +11644,6 @@
     ],
     "lastEnriched": "2026-06-26T19:58:39.940Z",
     "lastApiEnriched": "2026-11-23T01:53:35.790Z"
-  },
-  {
-    "id": "perf_Sounds_of_Autumn",
-    "title": "Sounds of Autumn",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26014144_p.gif",
-    "date": "2026.11.10 ~ 2026.11.10",
-    "venue": "롯데콘서트홀",
-    "link": "https://tickets.interpark.com/goods/26014144",
-    "region": "기타",
-    "genre": "concert",
-    "price": "R석 180,000원\nS석 160,000원\nA석 140,000원\nB석 120,000원\n시야방해 R석 126,000원\n시야방해 S석 112,000원\n시야방해 A석 98,000원\n시야방해 B석 84,000원",
-    "priceList": [
-      {
-        "label": "R석",
-        "price": "180,000원"
-      },
-      {
-        "label": "S석",
-        "price": "160,000원"
-      },
-      {
-        "label": "A석",
-        "price": "140,000원"
-      },
-      {
-        "label": "B석",
-        "price": "120,000원"
-      },
-      {
-        "label": "시야방해 R석",
-        "price": "126,000원"
-      },
-      {
-        "label": "시야방해 S석",
-        "price": "112,000원"
-      },
-      {
-        "label": "시야방해 A석",
-        "price": "98,000원"
-      },
-      {
-        "label": "시야방해 B석",
-        "price": "84,000원"
-      }
-    ],
-    "age": "만 7세 이상",
-    "ageDetail": "만 7세 이상",
-    "runtime": "1시간 30분",
-    "backupPoster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF302792_261008_112216.jpg",
-    "bookingLinks": [
-      {
-        "name": "롯데콘서트홀",
-        "url": "https://www.lotteconcerthall.com/product/performance/261225"
-      }
-    ]
   },
   {
     "id": "perf_테오도르_쿠렌치스_유토피아_오케스트라_11_17",
