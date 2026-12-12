@@ -9866,16 +9866,6 @@
     "genre": "play"
   },
   {
-    "id": "perf_Morgenshtern_Alisher_World_Tour_Part_2_Seoul",
-    "title": "Morgenshtern Alisher World Tour Part 2 Seoul",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26010322_p.gif",
-    "date": "2026.11.11 ~ 2026.11.11",
-    "venue": "명화라이브홀",
-    "link": "https://tickets.interpark.com/goods/26010322",
-    "region": "기타",
-    "genre": "concert"
-  },
-  {
     "id": "perf_2026_서울카페쇼",
     "title": "2026 서울카페쇼",
     "image": "//ticketimage.interpark.com/Play/image/large/26/26010190_p.gif",
@@ -9894,27 +9884,6 @@
     "link": "https://tickets.interpark.com/goods/26011281",
     "region": "기타",
     "genre": "exhibition"
-  },
-  {
-    "id": "perf_위대한_베토벤",
-    "title": "위대한 베토벤",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26013174_p.gif",
-    "date": "2026.11.11 ~ 2026.11.11",
-    "venue": "롯데콘서트홀",
-    "link": "https://tickets.interpark.com/goods/26013174",
-    "region": "기타",
-    "genre": "classic",
-    "backupPoster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF300885_260914_161325.gif"
-  },
-  {
-    "id": "perf_스윙_어게인_진주",
-    "title": "스윙 어게인 - 진주",
-    "image": "https://ticketimage.interpark.com/Play/image/large/26/26010106_p.gif",
-    "date": "2026.11.11 ~ 2026.11.11",
-    "venue": "경상남도문화예술회관 대공연장",
-    "link": "https://tickets.interpark.com/goods/26010106",
-    "region": "gyeongnam",
-    "genre": "classic"
   },
   {
     "id": "perf_2026_부천문화재단_기획공연_매직댄스컬_도씨네공방",

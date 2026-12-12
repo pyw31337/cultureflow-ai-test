@@ -1,37 +1,5 @@
 [
   {
-    "id": "perf_서울상상나라_통_하다",
-    "title": "[서울상상나라] 통-하다",
-    "date": "2025-11-11 ~ 2026-11-11",
-    "place": "서울상상나라 1층 상설전시실",
-    "poster": "https://culture.seoul.go.kr/cmmn/file/imageSrc.do?fileStreCours=35367259ca6485b8ea26e64a6b235a53c6bfa2ea906bc20af0cc202a23c57df6&streFileNm=982de80d37d02e105ac45bd12d929d927a360aa288841cbeee985e32b0df450c",
-    "genre": "unknown",
-    "source": "seoul-culture",
-    "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=155891&menuNo=200110&searchDist=&searchCost=&searchField=&searchAge=&sdate=2026-05-22&edate=2027-05-22&searchStr=&pageIndex=45",
-    "lastEnriched": "2026-05-21T23:09:46.774Z",
-    "runningTime": "[시간] 화-일 10:00~18:00 ※매주 월 휴관, 입장마감17시",
-    "ageRating": "누구나",
-    "targetAudience": "누구나",
-    "price": "무료",
-    "cost": "무료",
-    "contact": "02-6450-9546",
-    "website": "https://festival.seoul.go.kr/",
-    "description": "통-하다 : 마음이나 생각, 신호를 주고받으며 서로 '통하는 기쁨'을 느껴보는 전시 누군가와 서로 '통하는 기쁨'을 느껴본 적이 있나요? 우리는 매일 가족이나 친한 친구, 반려 동물이나 장난감과 함께 마음을 나누며 살아가요, 디지털 기기를 통해 멀리 있는 친구나 가상의 인물과도 이야기할 수 있지요. 소통*은 나와 상대방이 함께 나누는 상호작용이에요. 그래서 말이나 글, 그림뿐만 아니라 얼굴 표정과 몸짓, 그리고 마주보는 눈빛으로도 서로 소통할 수 있습니다. <통-하다>에서 다른 사람들과 마음을 나누고 생각을 주고받으며, 서로 '통했다!'하고 느끼는 순간을 경험해보세요. 여기에서 느낀 작은 연결의 순간들이 여러분의 일상 속에서 '통하는 기쁨'으로 오래 기억되고, 다양한 방식으로 소통하는 경험을 즐기며 성장하기를 바랍니다. 말, 표정, 몸짓, 신호를 주고받으며 서로의 마음과 생각이 닿는 순간 그 특별한 통하는 기쁨을 전시에서 만나보세요. 자료출처: 서울상상나라 홈페이지",
-    "feesAndPrograms": "통-하다 : 마음이나 생각, 신호를 주고받으며 서로 '통하는 기쁨'을 느껴보는 전시 누군가와 서로 '통하는 기쁨'을 느껴본 적이 있나요? 우리는 매일 가족이나 친한 친구, 반려 동물이나 장난감과 함께 마음을 나누며 살아가요, 디지털 기기를 통해 멀리 있는 친구나 가상의 인물과도 이야기할 수 있지요. 소통*은 나와 상대방이 함께 나누는 상호작용이에요. 그래서 말이나 글, 그림뿐만 아니라 얼굴 표정과 몸짓, 그리고 마주보는 눈빛으로도 서로 소통할 수 있습니다. <통-하다>에서 다른 사람들과 마음을 나누고 생각을 주고받으며, 서로 '통했다!'하고 느끼는 순간을 경험해보세요. 여기에서 느낀 작은 연결의 순간들이 여러분의 일상 속에서 '통하는 기쁨'으로 오래 기억되고, 다양한 방식으로 소통하는 경험을 즐기며 성장하기를 바랍니다. 말, 표정, 몸짓, 신호를 주고받으며 서로의 마음과 생각이 닿는 순간 그 특별한 통하는 기쁨을 전시에서 만나보세요. 자료출처: 서울상상나라 홈페이지",
-    "bookingNotice": "자료출처: 서울상상나라 홈페이지",
-    "priceDetail": "무료",
-    "sourceUpdatedAt": "2026.05.22 08:09",
-    "address": "서울 광진구 능동로 216",
-    "venueAddress": "서울 광진구 능동로 216",
-    "lat": 37.55055,
-    "lng": 127.077569,
-    "synopsisImages": [
-      "https://culture.seoul.go.kr/cmmn/file/imageSrc.do?fileStreCours=35367259ca6485b8ea26e64a6b235a53c6bfa2ea906bc20af0cc202a23c57df6&streFileNm=982de80d37d02e105ac45bd12d929d927a360aa288841cbeee985e32b0df450c",
-      "https://culture.seoul.go.kr/resources/culture/img/editor/culture/editor_20251112093524_39477.png"
-    ],
-    "region": "seoul"
-  },
-  {
     "id": "perf_서초문화재단_2026_공공미술_전시_Wonder_Street",
     "title": "[서초문화재단] 2026 공공미술 전시 [Wonder Street]",
     "date": "2026-04-27 ~ 2026-11-15",
