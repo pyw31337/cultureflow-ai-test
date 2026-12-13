@@ -1,47 +1,5 @@
 [
   {
-    "id": "kbl_20261212_창원_LG_vs_울산_현대모비스",
-    "title": "창원 LG vs 울산 현대모비스",
-    "image": "/images/kbl_poster.png",
-    "date": "2026-12-12 14:00",
-    "venue": "창원체육관",
-    "link": "https://www.kbl.or.kr/match/schedule",
-    "region": "etc",
-    "genre": "basketball",
-    "homeTeam": "창원 LG",
-    "awayTeam": "울산 현대모비스",
-    "homeTeamLogo": "/images/logos/kbl/lg_official.svg",
-    "awayTeamLogo": "/images/logos/kbl/mobis_official.svg"
-  },
-  {
-    "id": "kbl_20261212_안양_정관장_vs_고양_소노",
-    "title": "안양 정관장 vs 고양 소노",
-    "image": "/images/kbl_poster.png",
-    "date": "2026-12-12 14:00",
-    "venue": "안양 정관장 아레나",
-    "link": "https://www.kbl.or.kr/match/schedule",
-    "region": "gyeonggi",
-    "genre": "basketball",
-    "homeTeam": "안양 정관장",
-    "awayTeam": "고양 소노",
-    "homeTeamLogo": "/images/logos/kbl/kgc_official.svg",
-    "awayTeamLogo": "/images/logos/kbl/sono_official.svg"
-  },
-  {
-    "id": "kbl_20261212_서울_삼성_vs_원주_DB",
-    "title": "서울 삼성 vs 원주 DB",
-    "image": "/images/kbl_poster.png",
-    "date": "2026-12-12 16:30",
-    "venue": "잠실학생",
-    "link": "https://www.kbl.or.kr/match/schedule",
-    "region": "seoul",
-    "genre": "basketball",
-    "homeTeam": "서울 삼성",
-    "awayTeam": "원주 DB",
-    "homeTeamLogo": "/images/logos/kbl/samsung_official.svg",
-    "awayTeamLogo": "/images/logos/kbl/db_official.svg"
-  },
-  {
     "id": "kbl_20261213_서울_SK_vs_안양_정관장",
     "title": "서울 SK vs 안양 정관장",
     "image": "/images/kbl_poster.png",
