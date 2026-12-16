@@ -1,16 +1,10 @@
 {
-  "generatedAt": "2026-12-15T14:10:05.326Z",
-  "runId": "49554965695",
-  "commit": "07412040ef73a312b0a7991a583f2998af078242",
+  "generatedAt": "2026-12-16T08:49:24.360Z",
+  "runId": "49753226240",
+  "commit": "91fc3465cef5e7d4fb6828bdb779bd7c186489e3",
   "failures": [
     {
       "source": "kopis",
-      "kind": "scraper-failure",
-      "action": "retain-last-good-data",
-      "blocking": false
-    },
-    {
-      "source": "festival",
       "kind": "scraper-failure",
       "action": "retain-last-good-data",
       "blocking": false
@@ -49,13 +43,13 @@
   "sourceHealth": [
     {
       "source": "kopis-performances",
-      "records": 1827,
+      "records": 1698,
       "latestDate": "2027.05.21 ~ 2027.05.30",
       "imageCoverage": 1
     },
     {
       "source": "interpark",
-      "records": 942,
+      "records": 898,
       "latestDate": "2027.05.21 ~ 2027.05.30",
       "imageCoverage": 1
     },
