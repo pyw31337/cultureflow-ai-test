@@ -772,17 +772,6 @@
     "lastEnriched": "2026-07-13T04:31:22.012Z"
   },
   {
-    "id": "perf_유성호_피아노_리사이틀_코리안_영_아티스트_시리즈",
-    "title": "유성호 피아노 리사이틀 - 코리안 영 아티스트 시리즈 Ⅵ",
-    "image": "https://ticketimage.interpark.com/Play/image/large/26/26010937_p.gif",
-    "date": "2026.12.14 ~ 2026.12.14",
-    "venue": "명동대성당 내 파밀리아 채플",
-    "link": "https://tickets.interpark.com/goods/26010937",
-    "region": "seoul",
-    "genre": "classic",
-    "lastApiEnriched": "2026-11-24T04:05:04.390Z"
-  },
-  {
     "id": "perf_국립합창단_제210회_정기연주회_헨델_메시아",
     "title": "국립합창단 제210회 정기연주회 〈헨델 메시아〉",
     "image": "//ticketimage.interpark.com/Play/image/large/26/26001421_p.gif",
@@ -1976,6 +1965,17 @@
     "lastApiEnriched": "2026-11-24T04:05:13.733Z"
   },
   {
+    "id": "perf_이은결_30주년_ONE_OF_ONE_대구",
+    "title": "이은결 30주년 〈ONE OF ONE〉- 대구",
+    "image": "//ticketimage.interpark.com/Play/image/large/26/26013903_p.gif",
+    "date": "2027.01.15 ~ 2027.01.17",
+    "venue": "아양아트센터 아양홀",
+    "link": "https://tickets.interpark.com/goods/26013903",
+    "region": "대구",
+    "genre": "musical",
+    "lastApiEnriched": "2026-11-25T02:12:08.376Z"
+  },
+  {
     "id": "perf_뮤지컬_담배가게_아가씨",
     "title": "뮤지컬 〈담배가게 아가씨〉",
     "image": "//ticketimage.interpark.com/Play/image/large/26/26014045_p.gif",
@@ -2294,17 +2294,6 @@
     "region": "기타",
     "genre": "musical",
     "lastApiEnriched": "2026-11-23T01:54:10.262Z"
-  },
-  {
-    "id": "perf_이은결_30주년_ONE_OF_ONE_대구",
-    "title": "이은결 30주년 〈ONE OF ONE〉- 대구",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26013903_p.gif",
-    "date": "2027.01.15 ~ 2027.01.17",
-    "venue": "아양아트센터 아양홀",
-    "link": "https://tickets.interpark.com/goods/26013903",
-    "region": "대구",
-    "genre": "musical",
-    "lastApiEnriched": "2026-11-25T02:12:08.376Z"
   },
   {
     "id": "perf_난타_NANTA_명동공연",
@@ -2847,17 +2836,6 @@
     "region": "seoul",
     "genre": "exhibition",
     "lastApiEnriched": "2026-11-25T02:12:11.239Z"
-  },
-  {
-    "id": "perf_2026_오르간_오딧세이",
-    "title": "2026 오르간 오딧세이",
-    "image": "https://ticketimage.interpark.com/Play/image/large/25/25017269_p.gif",
-    "date": "2026.02.25 ~ 2026.12.16",
-    "venue": "롯데콘서트홀",
-    "link": "https://tickets.interpark.com/goods/25017269",
-    "region": "seoul",
-    "genre": "classic",
-    "lastApiEnriched": "2026-11-23T01:53:02.281Z"
   },
   {
     "id": "perf_2026_라움_마티네_콘서트_연간권",
@@ -7304,6 +7282,28 @@
       }
     ],
     "lastApiEnriched": "2026-11-23T01:52:27.798Z"
+  },
+  {
+    "id": "perf_유성호_피아노_리사이틀_코리안_영_아티스트_시리즈",
+    "title": "유성호 피아노 리사이틀 - 코리안 영 아티스트 시리즈 Ⅵ",
+    "image": "https://ticketimage.interpark.com/Play/image/large/26/26010937_p.gif",
+    "date": "2026.12.14 ~ 2026.12.14",
+    "venue": "명동대성당 내 파밀리아 채플",
+    "link": "https://tickets.interpark.com/goods/26010937",
+    "region": "seoul",
+    "genre": "classic",
+    "lastApiEnriched": "2026-11-24T04:05:04.390Z"
+  },
+  {
+    "id": "perf_2026_오르간_오딧세이",
+    "title": "2026 오르간 오딧세이",
+    "image": "https://ticketimage.interpark.com/Play/image/large/25/25017269_p.gif",
+    "date": "2026.02.25 ~ 2026.12.16",
+    "venue": "롯데콘서트홀",
+    "link": "https://tickets.interpark.com/goods/25017269",
+    "region": "seoul",
+    "genre": "classic",
+    "lastApiEnriched": "2026-11-23T01:53:02.281Z"
   },
   {
     "id": "perf_2025_26_김창옥_토크콘서트_시즌5_경주",

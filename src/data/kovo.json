@@ -1,37 +1,5 @@
 [
   {
-    "id": "kovo_20261217_블루팡스_vs_점보스",
-    "title": "[배구] 블루팡스 vs 점보스",
-    "image": "/images/volleyball_poster.png",
-    "date": "2026-12-17 19:00",
-    "venue": "대전충무체육관",
-    "link": "https://kovo.co.kr/games/v-leagues/schedules?season=022&gender=all&league=201&round=all",
-    "region": "daejeon",
-    "genre": "volleyball",
-    "homeTeam": "블루팡스",
-    "awayTeam": "점보스",
-    "homeTeamLogo": "https://cdn.kovo.co.kr/emblems/bluefangs.svg",
-    "awayTeamLogo": "https://cdn.kovo.co.kr/emblems/jumbos.svg",
-    "versusLink": "https://kovo.co.kr/games/v-leagues/versus?season=023&gender=1&league=201&round=2&homeTeam=1002&awayTeam=1001",
-    "highlightsLink": "https://kovo.co.kr/games/v-leagues/result/highlights?gameNo=81&season=023&league=201&gender=1"
-  },
-  {
-    "id": "kovo_20261217_SOOP_SOOPers_vs_GS칼텍스",
-    "title": "[배구] SOOP SOOPers vs GS칼텍스",
-    "image": "/images/volleyball_poster.png",
-    "date": "2026-12-17 19:00",
-    "venue": "숲 스타디움",
-    "link": "https://kovo.co.kr/games/v-leagues/schedules?season=022&gender=all&league=201&round=all",
-    "region": "etc",
-    "genre": "volleyball",
-    "homeTeam": "SOOP SOOPers",
-    "awayTeam": "GS칼텍스",
-    "homeTeamLogo": "https://cdn.kovo.co.kr/emblems/soopers.svg",
-    "awayTeamLogo": "https://cdn.kovo.co.kr/emblems/kixx.svg",
-    "versusLink": "https://kovo.co.kr/games/v-leagues/versus?season=023&gender=2&league=201&round=2&homeTeam=2008&awayTeam=2005",
-    "highlightsLink": "https://kovo.co.kr/games/v-leagues/result/highlights?gameNo=82&season=023&league=201&gender=2"
-  },
-  {
     "id": "kovo_20261218_VIXTORM_vs_우리WON",
     "title": "[배구] VIXTORM vs 우리WON",
     "image": "/images/volleyball_poster.png",

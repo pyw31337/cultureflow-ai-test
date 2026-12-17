@@ -1,19 +1,5 @@
 [
   {
-    "id": "kbl_20261217_울산_현대모비스_vs_원주_DB",
-    "title": "울산 현대모비스 vs 원주 DB",
-    "image": "/images/kbl_poster.png",
-    "date": "2026-12-17 19:00",
-    "venue": "울산동천",
-    "link": "https://www.kbl.or.kr/match/schedule",
-    "region": "etc",
-    "genre": "basketball",
-    "homeTeam": "울산 현대모비스",
-    "awayTeam": "원주 DB",
-    "homeTeamLogo": "/images/logos/kbl/mobis_official.svg",
-    "awayTeamLogo": "/images/logos/kbl/db_official.svg"
-  },
-  {
     "id": "kbl_20261218_서울_삼성_vs_고양_소노",
     "title": "서울 삼성 vs 고양 소노",
     "image": "/images/kbl_poster.png",

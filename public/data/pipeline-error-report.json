@@ -1,10 +1,16 @@
 {
-  "generatedAt": "2026-12-17T00:16:44.407Z",
-  "runId": "49936148245",
-  "commit": "424fe41418095d5b7982fe55178ec6b7e50f364e",
+  "generatedAt": "2026-12-17T22:18:04.376Z",
+  "runId": "50167070025",
+  "commit": "2accb90d5f56fd77ef183c51665ebbf274c53c62",
   "failures": [
     {
       "source": "kopis",
+      "kind": "scraper-failure",
+      "action": "retain-last-good-data",
+      "blocking": false
+    },
+    {
+      "source": "festival",
       "kind": "scraper-failure",
       "action": "retain-last-good-data",
       "blocking": false
