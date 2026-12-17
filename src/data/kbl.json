@@ -1,47 +1,5 @@
 [
   {
-    "id": "kbl_20261216_LG_vs_상무",
-    "title": "LG vs 상무",
-    "image": "/images/kbl_poster.png",
-    "date": "2026-12-16 13:00",
-    "venue": "경희대 선승관",
-    "link": "https://www.kbl.or.kr/match/schedule",
-    "region": "etc",
-    "genre": "basketball",
-    "homeTeam": "LG",
-    "awayTeam": "상무",
-    "homeTeamLogo": "/images/logos/kbl/lg_official.svg",
-    "awayTeamLogo": "/images/logos/kbl/sangmu.svg"
-  },
-  {
-    "id": "kbl_20261216_삼성_vs_한국가스공사",
-    "title": "삼성 vs 한국가스공사",
-    "image": "/images/kbl_poster.png",
-    "date": "2026-12-16 15:00",
-    "venue": "경희대 선승관",
-    "link": "https://www.kbl.or.kr/match/schedule",
-    "region": "etc",
-    "genre": "basketball",
-    "homeTeam": "삼성",
-    "awayTeam": "한국가스공사",
-    "homeTeamLogo": "/images/logos/kbl/samsung_official.svg",
-    "awayTeamLogo": "/images/logos/kbl/kogas_official.svg"
-  },
-  {
-    "id": "kbl_20261216_부산_KCC_vs_안양_정관장",
-    "title": "부산 KCC vs 안양 정관장",
-    "image": "/images/kbl_poster.png",
-    "date": "2026-12-16 19:00",
-    "venue": "부산사직",
-    "link": "https://www.kbl.or.kr/match/schedule",
-    "region": "busan",
-    "genre": "basketball",
-    "homeTeam": "부산 KCC",
-    "awayTeam": "안양 정관장",
-    "homeTeamLogo": "/images/logos/kbl/kcc_official.svg",
-    "awayTeamLogo": "/images/logos/kbl/kgc_official.svg"
-  },
-  {
     "id": "kbl_20261217_울산_현대모비스_vs_원주_DB",
     "title": "울산 현대모비스 vs 원주 DB",
     "image": "/images/kbl_poster.png",

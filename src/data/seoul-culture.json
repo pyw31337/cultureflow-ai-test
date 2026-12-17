@@ -1,34 +1,5 @@
 [
   {
-    "id": "perf_공공미술_시민아이디어_구현_서울대공원_솜사탕코끼리_시민개방",
-    "title": "공공미술 시민아이디어 구현 서울대공원 <솜사탕코끼리> 시민개방",
-    "date": "2021-11-17 ~ 2026-11-16",
-    "place": "서울대공원",
-    "poster": "https://culture.seoul.go.kr/cmmn/file/imageSrc.do?fileStreCours=35367259ca6485b8ea26e64a6b235a53a6e0967f8adac2ebb5088a2cec5a57cc&streFileNm=68f6b757eabe3e5c308583c8490117d0ad9dfc36288f971a5bacb5e178aa54a2",
-    "genre": "exhibition",
-    "source": "seoul-culture",
-    "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=136671&menuNo=200110&searchDist=&searchCost=&searchField=&searchAge=&sdate=2026-05-22&edate=2027-05-22&searchStr=&pageIndex=46",
-    "lastEnriched": "2026-05-21T23:09:48.643Z",
-    "runningTime": "[시간] 종일",
-    "ageRating": "시민",
-    "targetAudience": "시민",
-    "price": "무료",
-    "cost": "무료",
-    "website": "https://festival.seoul.go.kr/",
-    "description": "[2021 공공미술 시민아이디어 구현] 사업에 최종 선정된 서울대공원 <솜사탕코끼리>(보라리作)는 서울대공원 종합안내소 인접 측면 잔디광장에서 마주할 수 있는 코끼리 형상의 작품이다. 2021년 11월 17일 시민개방한다. <솜사탕코끼리는> 너비 22m, 폭16m, 높이5m의 작품으로 솜사탕 느낌의 파스텔 유리로 구성되었다. 낮에는 컬러접합유리에 빛이 비쳐 다채로운 색그림자가 만들어지고, 밤에는 안에서 밖으로 비추는 조명으로 빛그림자가 투영된다. 또한 코끼리 코와 귀 사이의 입구를 통해서 시민들이 직접 작품 내·외부를 돌아다니며 색과 빛그림자를 체험하고 감상할 수 있는 색다른 경험을 제공한다.",
-    "feesAndPrograms": "[2021 공공미술 시민아이디어 구현] 사업에 최종 선정된 서울대공원 <솜사탕코끼리>(보라리作)는 서울대공원 종합안내소 인접 측면 잔디광장에서 마주할 수 있는 코끼리 형상의 작품이다. 2021년 11월 17일 시민개방한다. <솜사탕코끼리는> 너비 22m, 폭16m, 높이5m의 작품으로 솜사탕 느낌의 파스텔 유리로 구성되었다. 낮에는 컬러접합유리에 빛이 비쳐 다채로운 색그림자가 만들어지고, 밤에는 안에서 밖으로 비추는 조명으로 빛그림자가 투영된다. 또한 코끼리 코와 귀 사이의 입구를 통해서 시민들이 직접 작품 내·외부를 돌아다니며 색과 빛그림자를 체험하고 감상할 수 있는 색다른 경험을 제공한다.",
-    "priceDetail": "무료",
-    "sourceUpdatedAt": "2026.05.22 08:09",
-    "address": "경기 과천시 막계동 160-2",
-    "venueAddress": "경기 과천시 막계동 160-2",
-    "lat": 37.4364305503019,
-    "lng": 127.014098361931,
-    "synopsisImages": [
-      "https://culture.seoul.go.kr/cmmn/file/imageSrc.do?fileStreCours=35367259ca6485b8ea26e64a6b235a53a6e0967f8adac2ebb5088a2cec5a57cc&streFileNm=68f6b757eabe3e5c308583c8490117d0ad9dfc36288f971a5bacb5e178aa54a2"
-    ],
-    "region": "gyeonggi"
-  },
-  {
     "id": "perf_서울시립미술관_서소문본관_가나아트컬렉션_기술의_저변_경계에_선_장면들",
     "title": "[서울시립미술관 서소문본관] 가나아트컬렉션 《기술의 저변: 경계에 선 장면들》",
     "date": "2026-04-16 ~ 2026-11-22",

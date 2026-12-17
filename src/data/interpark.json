@@ -9701,27 +9701,6 @@
     "genre": "musical"
   },
   {
-    "id": "perf_함신익과_심포니_송_마스터즈_시리즈_VII_브람스_페스티벌",
-    "title": "함신익과 심포니 송 마스터즈 시리즈 VII 〈브람스 페스티벌〉",
-    "image": "https://ticketimage.interpark.com/Play/image/large/26/26000077_p.gif",
-    "date": "2026.11.16 ~ 2026.11.16",
-    "venue": "롯데콘서트홀",
-    "link": "https://tickets.interpark.com/goods/26000077",
-    "region": "seoul",
-    "genre": "classic"
-  },
-  {
-    "id": "perf_제시_골드_JESSE_GOLD_내한공연",
-    "title": "제시 골드 (JESSE GOLD) 내한공연",
-    "image": "https://ticketimage.interpark.com/Play/image/large/26/26008295_p.gif",
-    "date": "2026.11.16 ~ 2026.11.16",
-    "venue": "롤링홀",
-    "link": "https://tickets.interpark.com/goods/26008295",
-    "region": "seoul",
-    "genre": "concert",
-    "backupPoster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF293396_260611_112055.gif"
-  },
-  {
     "id": "perf_Venna_내한공연_Venna_Live_in_Seoul",
     "title": "Venna 내한공연 ［Venna Live in Seoul］",
     "image": "//ticketimage.interpark.com/Play/image/large/26/26013922_p.gif",
