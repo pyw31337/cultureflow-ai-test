@@ -1,19 +1,5 @@
 [
   {
-    "id": "kbl_20261218_서울_삼성_vs_고양_소노",
-    "title": "서울 삼성 vs 고양 소노",
-    "image": "/images/kbl_poster.png",
-    "date": "2026-12-18 19:00",
-    "venue": "잠실학생",
-    "link": "https://www.kbl.or.kr/match/schedule",
-    "region": "seoul",
-    "genre": "basketball",
-    "homeTeam": "서울 삼성",
-    "awayTeam": "고양 소노",
-    "homeTeamLogo": "/images/logos/kbl/samsung_official.svg",
-    "awayTeamLogo": "/images/logos/kbl/sono_official.svg"
-  },
-  {
     "id": "kbl_20261219_부산_KCC_vs_울산_현대모비스",
     "title": "부산 KCC vs 울산 현대모비스",
     "image": "/images/kbl_poster.png",

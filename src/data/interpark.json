@@ -772,17 +772,6 @@
     "lastEnriched": "2026-07-13T04:31:22.012Z"
   },
   {
-    "id": "perf_국립합창단_제210회_정기연주회_헨델_메시아",
-    "title": "국립합창단 제210회 정기연주회 〈헨델 메시아〉",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26001421_p.gif",
-    "date": "2026.12.15 ~ 2026.12.15",
-    "venue": "예술의전당 콘서트홀",
-    "link": "https://tickets.interpark.com/goods/26001421",
-    "region": "기타",
-    "genre": "classic",
-    "lastApiEnriched": "2026-11-24T04:05:05.321Z"
-  },
-  {
     "id": "perf_명연주시리즈_김봄소리_BBC_필하모닉_오케스트라_대구",
     "title": "명연주시리즈：김봄소리＆ BBC 필하모닉 오케스트라 - 대구",
     "image": "//ticketimage.interpark.com/Play/image/large/26/26009444_p.gif",
@@ -1976,6 +1965,56 @@
     "lastApiEnriched": "2026-11-25T02:12:08.376Z"
   },
   {
+    "id": "perf_니콜라이_루간스키_피아노_리사이틀",
+    "title": "니콜라이 루간스키 피아노 리사이틀",
+    "image": "//ticketimage.interpark.com/Play/image/large/26/26012177_p.gif",
+    "date": "2026.12.22 ~ 2026.12.22",
+    "venue": "롯데콘서트홀",
+    "link": "https://tickets.interpark.com/goods/26012177",
+    "region": "기타",
+    "genre": "classic",
+    "price": "R석 120,000원\nS석 100,000원\nA석 80,000원\nB석 60,000원\n시야방해 R석 96,000원\n시야방해 S석 80,000원\n시야방해 A석 64,000원\n시야방해 B석 48,000원",
+    "priceList": [
+      {
+        "label": "R석",
+        "price": "120,000원"
+      },
+      {
+        "label": "S석",
+        "price": "100,000원"
+      },
+      {
+        "label": "A석",
+        "price": "80,000원"
+      },
+      {
+        "label": "B석",
+        "price": "60,000원"
+      },
+      {
+        "label": "시야방해 R석",
+        "price": "96,000원"
+      },
+      {
+        "label": "시야방해 S석",
+        "price": "80,000원"
+      },
+      {
+        "label": "시야방해 A석",
+        "price": "64,000원"
+      },
+      {
+        "label": "시야방해 B석",
+        "price": "48,000원"
+      }
+    ],
+    "age": "만 7세 이상",
+    "ageDetail": "만 7세 이상",
+    "runtime": "2시간",
+    "backupPoster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF299744_260831_142929.gif",
+    "lastApiEnriched": "2026-11-24T04:05:30.548Z"
+  },
+  {
     "id": "perf_뮤지컬_담배가게_아가씨",
     "title": "뮤지컬 〈담배가게 아가씨〉",
     "image": "//ticketimage.interpark.com/Play/image/large/26/26014045_p.gif",
@@ -2816,17 +2855,6 @@
     "lastApiEnriched": "2026-11-23T01:53:51.552Z"
   },
   {
-    "id": "perf_서촌풍류_2026_한국민화학교_민화의_힘_한류의_열풍_시즌_2",
-    "title": "［서촌풍류］2026 한국민화학교 ‘민화의 힘, 한류의 열풍’_시즌 2",
-    "image": "https://ticketimage.interpark.com/Play/image/large/26/26010174_p.gif",
-    "date": "2026.09.17 ~ 2026.12.17",
-    "venue": "크레디아클래식클럽 STUDIO",
-    "link": "https://tickets.interpark.com/goods/26010174",
-    "region": "seoul",
-    "genre": "exhibition",
-    "lastApiEnriched": "2026-11-23T01:54:02.388Z"
-  },
-  {
     "id": "perf_그랜드마스터클래스_2027",
     "title": "그랜드마스터클래스 2027",
     "image": "https://ticketimage.interpark.com/Play/image/large/26/26005837_p.gif",
@@ -2946,28 +2974,6 @@
     "region": "incheon",
     "genre": "concert",
     "lastApiEnriched": "2026-11-23T01:53:12.144Z"
-  },
-  {
-    "id": "perf_2026_성남아트센터_마티네_콘서트",
-    "title": "2026 성남아트센터 마티네 콘서트",
-    "image": "https://ticketimage.interpark.com/Play/image/large/26/26002530_p.gif",
-    "date": "2026.03.19 ~ 2026.12.17",
-    "venue": "성남아트센터 콘서트홀",
-    "link": "https://tickets.interpark.com/goods/26002530",
-    "region": "gyeonggi",
-    "genre": "classic",
-    "lastApiEnriched": "2026-11-23T01:53:12.144Z"
-  },
-  {
-    "id": "perf_안산시립국악단_기획연주회_2026_목요보노음악회",
-    "title": "안산시립국악단 기획연주회 2026 목요보노음악회",
-    "image": "https://ticketimage.interpark.com/Play/image/large/26/26006670_p.gif",
-    "date": "2026.05.21 ~ 2026.12.17",
-    "venue": "안산 소극장 보노마루",
-    "link": "https://tickets.interpark.com/goods/26006670",
-    "region": "gyeonggi",
-    "genre": "classic",
-    "lastApiEnriched": "2026-11-23T01:53:26.927Z"
   },
   {
     "id": "perf_경기_파주_헤이리_93뮤지엄_에로틱_성박물관",
@@ -3336,54 +3342,15 @@
     "lastApiEnriched": "2026-11-23T01:53:49.580Z"
   },
   {
-    "id": "perf_니콜라이_루간스키_피아노_리사이틀",
-    "title": "니콜라이 루간스키 피아노 리사이틀",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26012177_p.gif",
-    "date": "2026.12.22 ~ 2026.12.22",
-    "venue": "롯데콘서트홀",
-    "link": "https://tickets.interpark.com/goods/26012177",
+    "id": "perf_뮤지컬_최고다_호기심딱지_시즌4_우리_몸은_우리가_지킨다_청주",
+    "title": "뮤지컬 최고다 호기심딱지 시즌4 〈우리 몸은 우리가 지킨다!〉 - 청주",
+    "image": "//ticketimage.interpark.com/Play/image/large/26/26014093_p.gif",
+    "date": "2027.01.16 ~ 2027.01.17",
+    "venue": "청주예술의전당 대공연장",
+    "link": "https://tickets.interpark.com/goods/26014093",
     "region": "기타",
-    "genre": "classic",
-    "price": "R석 120,000원\nS석 100,000원\nA석 80,000원\nB석 60,000원\n시야방해 R석 96,000원\n시야방해 S석 80,000원\n시야방해 A석 64,000원\n시야방해 B석 48,000원",
-    "priceList": [
-      {
-        "label": "R석",
-        "price": "120,000원"
-      },
-      {
-        "label": "S석",
-        "price": "100,000원"
-      },
-      {
-        "label": "A석",
-        "price": "80,000원"
-      },
-      {
-        "label": "B석",
-        "price": "60,000원"
-      },
-      {
-        "label": "시야방해 R석",
-        "price": "96,000원"
-      },
-      {
-        "label": "시야방해 S석",
-        "price": "80,000원"
-      },
-      {
-        "label": "시야방해 A석",
-        "price": "64,000원"
-      },
-      {
-        "label": "시야방해 B석",
-        "price": "48,000원"
-      }
-    ],
-    "age": "만 7세 이상",
-    "ageDetail": "만 7세 이상",
-    "runtime": "2시간",
-    "backupPoster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF299744_260831_142929.gif",
-    "lastApiEnriched": "2026-11-24T04:05:30.548Z"
+    "genre": "leisure",
+    "lastApiEnriched": "2026-11-25T02:12:09.327Z"
   },
   {
     "id": "perf_뮤지컬_소맥거핀_찰칵_세계여행_서울어린이대공원",
@@ -3439,17 +3406,6 @@
     "region": "서울",
     "genre": "leisure",
     "lastApiEnriched": "2026-11-23T01:53:54.508Z"
-  },
-  {
-    "id": "perf_뮤지컬_최고다_호기심딱지_시즌4_우리_몸은_우리가_지킨다_청주",
-    "title": "뮤지컬 최고다 호기심딱지 시즌4 〈우리 몸은 우리가 지킨다!〉 - 청주",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26014093_p.gif",
-    "date": "2027.01.16 ~ 2027.01.17",
-    "venue": "청주예술의전당 대공연장",
-    "link": "https://tickets.interpark.com/goods/26014093",
-    "region": "기타",
-    "genre": "leisure",
-    "lastApiEnriched": "2026-11-25T02:12:09.327Z"
   },
   {
     "id": "perf_2026_슈퍼레이스_SEASON_PASS",
@@ -7284,6 +7240,50 @@
     "lastApiEnriched": "2026-11-23T01:52:27.798Z"
   },
   {
+    "id": "perf_국립합창단_제210회_정기연주회_헨델_메시아",
+    "title": "국립합창단 제210회 정기연주회 〈헨델 메시아〉",
+    "image": "//ticketimage.interpark.com/Play/image/large/26/26001421_p.gif",
+    "date": "2026.12.15 ~ 2026.12.15",
+    "venue": "예술의전당 콘서트홀",
+    "link": "https://tickets.interpark.com/goods/26001421",
+    "region": "기타",
+    "genre": "classic",
+    "lastApiEnriched": "2026-11-24T04:05:05.321Z"
+  },
+  {
+    "id": "perf_서촌풍류_2026_한국민화학교_민화의_힘_한류의_열풍_시즌_2",
+    "title": "［서촌풍류］2026 한국민화학교 ‘민화의 힘, 한류의 열풍’_시즌 2",
+    "image": "https://ticketimage.interpark.com/Play/image/large/26/26010174_p.gif",
+    "date": "2026.09.17 ~ 2026.12.17",
+    "venue": "크레디아클래식클럽 STUDIO",
+    "link": "https://tickets.interpark.com/goods/26010174",
+    "region": "seoul",
+    "genre": "exhibition",
+    "lastApiEnriched": "2026-11-23T01:54:02.388Z"
+  },
+  {
+    "id": "perf_2026_성남아트센터_마티네_콘서트",
+    "title": "2026 성남아트센터 마티네 콘서트",
+    "image": "https://ticketimage.interpark.com/Play/image/large/26/26002530_p.gif",
+    "date": "2026.03.19 ~ 2026.12.17",
+    "venue": "성남아트센터 콘서트홀",
+    "link": "https://tickets.interpark.com/goods/26002530",
+    "region": "gyeonggi",
+    "genre": "classic",
+    "lastApiEnriched": "2026-11-23T01:53:12.144Z"
+  },
+  {
+    "id": "perf_안산시립국악단_기획연주회_2026_목요보노음악회",
+    "title": "안산시립국악단 기획연주회 2026 목요보노음악회",
+    "image": "https://ticketimage.interpark.com/Play/image/large/26/26006670_p.gif",
+    "date": "2026.05.21 ~ 2026.12.17",
+    "venue": "안산 소극장 보노마루",
+    "link": "https://tickets.interpark.com/goods/26006670",
+    "region": "gyeonggi",
+    "genre": "classic",
+    "lastApiEnriched": "2026-11-23T01:53:26.927Z"
+  },
+  {
     "id": "perf_유성호_피아노_리사이틀_코리안_영_아티스트_시리즈",
     "title": "유성호 피아노 리사이틀 - 코리안 영 아티스트 시리즈 Ⅵ",
     "image": "https://ticketimage.interpark.com/Play/image/large/26/26010937_p.gif",
@@ -9701,36 +9701,6 @@
     "genre": "musical"
   },
   {
-    "id": "perf_Venna_내한공연_Venna_Live_in_Seoul",
-    "title": "Venna 내한공연 ［Venna Live in Seoul］",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26013922_p.gif",
-    "date": "2026.11.17 ~ 2026.11.17",
-    "venue": "KT＆G 상상마당 라이브홀",
-    "link": "https://tickets.interpark.com/goods/26013922",
-    "region": "기타",
-    "genre": "concert"
-  },
-  {
-    "id": "perf_2026_이달의_공연_사운드트립_11월_앰비규어스댄스컴퍼니",
-    "title": "2026 이달의 공연 ＇사운드트립＇_11월 앰비규어스댄스컴퍼니",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26013832_p.gif",
-    "date": "2026.11.17 ~ 2026.11.17",
-    "venue": "구로아트밸리 예술극장",
-    "link": "https://tickets.interpark.com/goods/26013832",
-    "region": "서울",
-    "genre": "classic"
-  },
-  {
-    "id": "perf_세상의_모든_플레이리스트_조성현_with_문정재_황호규_김종국",
-    "title": "세상의 모든 플레이리스트 - 조성현 with 문정재, 황호규, 김종국",
-    "image": "https://ticketimage.interpark.com/Play/image/large/26/26006316_p.gif",
-    "date": "2026.11.17 ~ 2026.11.17",
-    "venue": "카페 플레이리스트",
-    "link": "https://tickets.interpark.com/goods/26006316",
-    "region": "gangwon",
-    "genre": "classic"
-  },
-  {
     "id": "perf_2026_커피콘서트_뮤지컬_라흐마니노프_인천",
     "title": "2026 커피콘서트 Ⅸ. 뮤지컬 〈라흐마니노프〉 - 인천",
     "image": "//ticketimage.interpark.com/Play/image/large/26/26014221_p.gif",
@@ -10695,55 +10665,6 @@
     ],
     "lastEnriched": "2026-06-26T19:58:39.940Z",
     "lastApiEnriched": "2026-11-23T01:53:35.790Z"
-  },
-  {
-    "id": "perf_테오도르_쿠렌치스_유토피아_오케스트라_11_17",
-    "title": "테오도르 쿠렌치스 ＆ 유토피아 오케스트라  (11.17)",
-    "image": "https://ticketimage.interpark.com/Play/image/large/26/26011008_p.gif",
-    "date": "2026.11.17 ~ 2026.11.17",
-    "venue": "롯데콘서트홀",
-    "link": "https://tickets.interpark.com/goods/26011008",
-    "region": "seoul",
-    "genre": "classic",
-    "price": "R석 380,000원\nS석 280,000원\nA석 200,000원\nB석 140,000원\nC석 80,000원\n시야방해R 266,000원\n시야방해S 196,000원\n시야방해A 140,000원",
-    "priceList": [
-      {
-        "label": "R석",
-        "price": "380,000원"
-      },
-      {
-        "label": "S석",
-        "price": "280,000원"
-      },
-      {
-        "label": "A석",
-        "price": "200,000원"
-      },
-      {
-        "label": "B석",
-        "price": "140,000원"
-      },
-      {
-        "label": "C석",
-        "price": "80,000원"
-      },
-      {
-        "label": "시야방해R",
-        "price": "266,000원"
-      },
-      {
-        "label": "시야방해S",
-        "price": "196,000원"
-      },
-      {
-        "label": "시야방해A",
-        "price": "140,000원"
-      }
-    ],
-    "age": "만 7세 이상",
-    "ageDetail": "만 7세 이상",
-    "runtime": "2시간",
-    "backupPoster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF297330_260730_150303.jpg"
   },
   {
     "id": "perf_테오도르_쿠렌치스_유토피아_오케스트라_11_18",
