@@ -1,0 +1,7 @@
+{
+  "schema": "lds-common-rules-audit/v1",
+  "repository": "cultureflow-ai-test",
+  "lets_auth_present": true,
+  "entrypoint": "src/app/layout.tsx",
+  "sdk": "https://pyw31337.github.io/lets/sdk/lets-auth.js"
+}
