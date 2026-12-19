@@ -1,37 +1,5 @@
 [
   {
-    "id": "kovo_20261219_하이패스_vs_핑크스파이더스",
-    "title": "[배구] 하이패스 vs 핑크스파이더스",
-    "image": "/images/volleyball_poster.png",
-    "date": "2026-12-19 16:00",
-    "venue": "김천실내체육관",
-    "link": "https://kovo.co.kr/games/v-leagues/schedules?season=022&gender=all&league=201&round=all",
-    "region": "gyeongbuk",
-    "genre": "volleyball",
-    "homeTeam": "하이패스",
-    "awayTeam": "핑크스파이더스",
-    "homeTeamLogo": "https://cdn.kovo.co.kr/emblems/hipass.svg",
-    "awayTeamLogo": "https://cdn.kovo.co.kr/emblems/pinkspiders.svg",
-    "versusLink": "https://kovo.co.kr/games/v-leagues/versus?season=023&gender=2&league=201&round=3&homeTeam=2002&awayTeam=2004",
-    "highlightsLink": "https://kovo.co.kr/games/v-leagues/result/highlights?gameNo=86&season=023&league=201&gender=2"
-  },
-  {
-    "id": "kovo_20261219_스카이워커스_vs_스타즈",
-    "title": "[배구] 스카이워커스 vs 스타즈",
-    "image": "/images/volleyball_poster.png",
-    "date": "2026-12-19 14:00",
-    "venue": "천안유관순체육관",
-    "link": "https://kovo.co.kr/games/v-leagues/schedules?season=022&gender=all&league=201&round=all",
-    "region": "chungnam",
-    "genre": "volleyball",
-    "homeTeam": "스카이워커스",
-    "awayTeam": "스타즈",
-    "homeTeamLogo": "https://cdn.kovo.co.kr/emblems/skywalkers.svg",
-    "awayTeamLogo": "https://cdn.kovo.co.kr/emblems/stars.svg",
-    "versusLink": "https://kovo.co.kr/games/v-leagues/versus?season=023&gender=1&league=201&round=3&homeTeam=1005&awayTeam=1004",
-    "highlightsLink": "https://kovo.co.kr/games/v-leagues/result/highlights?gameNo=85&season=023&league=201&gender=1"
-  },
-  {
     "id": "kovo_20261220_SOOP_SOOPers_vs_레드스파크스",
     "title": "[배구] SOOP SOOPers vs 레드스파크스",
     "image": "/images/volleyball_poster.png",

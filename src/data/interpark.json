@@ -772,61 +772,6 @@
     "lastEnriched": "2026-07-13T04:31:22.012Z"
   },
   {
-    "id": "perf_명연주시리즈_김봄소리_BBC_필하모닉_오케스트라_대구",
-    "title": "명연주시리즈：김봄소리＆ BBC 필하모닉 오케스트라 - 대구",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26009444_p.gif",
-    "date": "2026.12.16 ~ 2026.12.16",
-    "venue": "대구콘서트하우스 그랜드홀",
-    "link": "https://tickets.interpark.com/goods/26009444",
-    "region": "대구",
-    "genre": "classic",
-    "lastApiEnriched": "2026-11-24T04:05:05.325Z"
-  },
-  {
-    "id": "perf_리처드_용재_오닐_선물_Bach_Society",
-    "title": "리처드 용재 오닐 〈선물 : Bach Society〉",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26014243_p.gif",
-    "date": "2026.12.16 ~ 2026.12.16",
-    "venue": "성남아트센터 콘서트홀",
-    "link": "https://tickets.interpark.com/goods/26014243",
-    "region": "경기",
-    "genre": "classic",
-    "lastApiEnriched": "2026-11-24T04:05:06.256Z"
-  },
-  {
-    "id": "perf_고잉홈프로젝트_The_Rebels",
-    "title": "고잉홈프로젝트: The Rebels",
-    "image": "https://ticketimage.interpark.com/Play/image/large/26/26007924_p.gif",
-    "date": "2026.12.16 ~ 2026.12.16",
-    "venue": "예술의전당 콘서트홀",
-    "link": "https://tickets.interpark.com/goods/26007924",
-    "region": "seoul",
-    "genre": "classic",
-    "lastApiEnriched": "2026-11-24T04:05:06.259Z"
-  },
-  {
-    "id": "perf_부천시립합창단_제180회_정기연주회_헨델_메시아",
-    "title": "부천시립합창단 제180회 정기연주회 - 헨델, 메시아",
-    "image": "https://ticketimage.interpark.com/Play/image/large/25/25017089_p.gif",
-    "date": "2026.12.16 ~ 2026.12.16",
-    "venue": "부천아트센터 콘서트홀",
-    "link": "https://tickets.interpark.com/goods/25017089",
-    "region": "gyeonggi",
-    "genre": "classic",
-    "lastApiEnriched": "2026-11-24T04:05:07.190Z"
-  },
-  {
-    "id": "perf_해설이_있는_11시_콘서트_12월_바이올리니스트_김동현_천안",
-    "title": "해설이 있는 11시 콘서트 12월 〈바이올리니스트 김동현〉 - 천안",
-    "image": "https://ticketimage.interpark.com/Play/image/large/26/26009278_p.gif",
-    "date": "2026.12.16 ~ 2026.12.16",
-    "venue": "천안예술의전당 소공연장",
-    "link": "https://tickets.interpark.com/goods/26009278",
-    "region": "chungnam",
-    "genre": "classic",
-    "lastApiEnriched": "2026-11-24T04:05:07.195Z"
-  },
-  {
     "id": "perf_더_마스터즈_이혁_피아노_리사이틀_대구",
     "title": "더 마스터즈：이혁 피아노 리사이틀 - 대구",
     "image": "//ticketimage.interpark.com/Play/image/large/26/26014113_p.gif",
@@ -2015,6 +1960,17 @@
     "lastApiEnriched": "2026-11-24T04:05:30.548Z"
   },
   {
+    "id": "perf_라흐마니노프_in_뉴욕",
+    "title": "라흐마니노프 in 뉴욕",
+    "image": "//ticketimage.interpark.com/Play/image/large/26/26012224_p.gif",
+    "date": "2027.01.17 ~ 2027.01.17",
+    "venue": "예술의전당 IBK기업은행챔버홀",
+    "link": "https://tickets.interpark.com/goods/26012224",
+    "region": "기타",
+    "genre": "classic",
+    "lastApiEnriched": "2026-11-25T02:12:09.331Z"
+  },
+  {
     "id": "perf_뮤지컬_담배가게_아가씨",
     "title": "뮤지컬 〈담배가게 아가씨〉",
     "image": "//ticketimage.interpark.com/Play/image/large/26/26014045_p.gif",
@@ -2732,28 +2688,6 @@
     "region": "기타",
     "genre": "play",
     "lastApiEnriched": "2026-11-23T01:53:17.069Z"
-  },
-  {
-    "id": "perf_라흐마니노프_in_뉴욕",
-    "title": "라흐마니노프 in 뉴욕",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26012224_p.gif",
-    "date": "2027.01.17 ~ 2027.01.17",
-    "venue": "예술의전당 IBK기업은행챔버홀",
-    "link": "https://tickets.interpark.com/goods/26012224",
-    "region": "기타",
-    "genre": "classic",
-    "lastApiEnriched": "2026-11-25T02:12:09.331Z"
-  },
-  {
-    "id": "perf_얼리버드_현대카드_컬처프로젝트31_웨인티보_전",
-    "title": "［얼리버드］ 현대카드 컬처프로젝트31 웨인티보 전",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26010009_p.gif",
-    "date": "2026.09.19 ~ 2026.12.18",
-    "venue": "동대문디자인플라자 뮤지엄",
-    "link": "https://tickets.interpark.com/goods/26010009",
-    "region": "기타",
-    "genre": "exhibition",
-    "lastApiEnriched": "2026-11-23T01:54:05.344Z"
   },
   {
     "id": "perf_맨틱_더_넥스트_섹시맨스탠딩",
@@ -7240,6 +7174,72 @@
     "lastApiEnriched": "2026-11-23T01:52:27.798Z"
   },
   {
+    "id": "perf_명연주시리즈_김봄소리_BBC_필하모닉_오케스트라_대구",
+    "title": "명연주시리즈：김봄소리＆ BBC 필하모닉 오케스트라 - 대구",
+    "image": "//ticketimage.interpark.com/Play/image/large/26/26009444_p.gif",
+    "date": "2026.12.16 ~ 2026.12.16",
+    "venue": "대구콘서트하우스 그랜드홀",
+    "link": "https://tickets.interpark.com/goods/26009444",
+    "region": "대구",
+    "genre": "classic",
+    "lastApiEnriched": "2026-11-24T04:05:05.325Z"
+  },
+  {
+    "id": "perf_리처드_용재_오닐_선물_Bach_Society",
+    "title": "리처드 용재 오닐 〈선물 : Bach Society〉",
+    "image": "//ticketimage.interpark.com/Play/image/large/26/26014243_p.gif",
+    "date": "2026.12.16 ~ 2026.12.16",
+    "venue": "성남아트센터 콘서트홀",
+    "link": "https://tickets.interpark.com/goods/26014243",
+    "region": "경기",
+    "genre": "classic",
+    "lastApiEnriched": "2026-11-24T04:05:06.256Z"
+  },
+  {
+    "id": "perf_고잉홈프로젝트_The_Rebels",
+    "title": "고잉홈프로젝트: The Rebels",
+    "image": "https://ticketimage.interpark.com/Play/image/large/26/26007924_p.gif",
+    "date": "2026.12.16 ~ 2026.12.16",
+    "venue": "예술의전당 콘서트홀",
+    "link": "https://tickets.interpark.com/goods/26007924",
+    "region": "seoul",
+    "genre": "classic",
+    "lastApiEnriched": "2026-11-24T04:05:06.259Z"
+  },
+  {
+    "id": "perf_부천시립합창단_제180회_정기연주회_헨델_메시아",
+    "title": "부천시립합창단 제180회 정기연주회 - 헨델, 메시아",
+    "image": "https://ticketimage.interpark.com/Play/image/large/25/25017089_p.gif",
+    "date": "2026.12.16 ~ 2026.12.16",
+    "venue": "부천아트센터 콘서트홀",
+    "link": "https://tickets.interpark.com/goods/25017089",
+    "region": "gyeonggi",
+    "genre": "classic",
+    "lastApiEnriched": "2026-11-24T04:05:07.190Z"
+  },
+  {
+    "id": "perf_해설이_있는_11시_콘서트_12월_바이올리니스트_김동현_천안",
+    "title": "해설이 있는 11시 콘서트 12월 〈바이올리니스트 김동현〉 - 천안",
+    "image": "https://ticketimage.interpark.com/Play/image/large/26/26009278_p.gif",
+    "date": "2026.12.16 ~ 2026.12.16",
+    "venue": "천안예술의전당 소공연장",
+    "link": "https://tickets.interpark.com/goods/26009278",
+    "region": "chungnam",
+    "genre": "classic",
+    "lastApiEnriched": "2026-11-24T04:05:07.195Z"
+  },
+  {
+    "id": "perf_얼리버드_현대카드_컬처프로젝트31_웨인티보_전",
+    "title": "［얼리버드］ 현대카드 컬처프로젝트31 웨인티보 전",
+    "image": "//ticketimage.interpark.com/Play/image/large/26/26010009_p.gif",
+    "date": "2026.09.19 ~ 2026.12.18",
+    "venue": "동대문디자인플라자 뮤지엄",
+    "link": "https://tickets.interpark.com/goods/26010009",
+    "region": "기타",
+    "genre": "exhibition",
+    "lastApiEnriched": "2026-11-23T01:54:05.344Z"
+  },
+  {
     "id": "perf_국립합창단_제210회_정기연주회_헨델_메시아",
     "title": "국립합창단 제210회 정기연주회 〈헨델 메시아〉",
     "image": "//ticketimage.interpark.com/Play/image/large/26/26001421_p.gif",
@@ -9701,26 +9701,6 @@
     "genre": "musical"
   },
   {
-    "id": "perf_2026_커피콘서트_뮤지컬_라흐마니노프_인천",
-    "title": "2026 커피콘서트 Ⅸ. 뮤지컬 〈라흐마니노프〉 - 인천",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26014221_p.gif",
-    "date": "2026.11.18 ~ 2026.11.18",
-    "venue": "인천문화예술회관 소공연장",
-    "link": "https://tickets.interpark.com/goods/26014221",
-    "region": "인천",
-    "genre": "musical"
-  },
-  {
-    "id": "perf_웨스턴심포니오케스트라_콘서트_11월_하반기_기획공연_용인",
-    "title": "웨스턴심포니오케스트라 〈콘서트 ＇11월＇〉 (하반기 기획공연) - 용인",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26013238_p.gif",
-    "date": "2026.11.18 ~ 2026.11.18",
-    "venue": "용인포은아트홀",
-    "link": "https://tickets.interpark.com/goods/26013238",
-    "region": "경기",
-    "genre": "classic"
-  },
-  {
     "id": "perf_2026_5_Seconds_Of_Summer_내한공연",
     "title": "2026 5 Seconds Of Summer 내한공연",
     "image": "//ticketimage.interpark.com/Play/image/large/26/26006756_p.gif",
@@ -10665,59 +10645,6 @@
     ],
     "lastEnriched": "2026-06-26T19:58:39.940Z",
     "lastApiEnriched": "2026-11-23T01:53:35.790Z"
-  },
-  {
-    "id": "perf_테오도르_쿠렌치스_유토피아_오케스트라_11_18",
-    "title": "테오도르 쿠렌치스 ＆ 유토피아 오케스트라 (11.18)",
-    "image": "https://ticketimage.interpark.com/Play/image/large/26/26010819_p.gif",
-    "date": "2026.11.18 ~ 2026.11.18",
-    "venue": "롯데콘서트홀",
-    "link": "https://tickets.interpark.com/goods/26010819",
-    "region": "seoul",
-    "genre": "classic",
-    "price": "R석 380,000원\nS석 280,000원\nA석 190,000원\nB석 120,000원\nC석 60,000원\n시야방해 R석 266,000원\n시야방해 S석 196,000원\n시야방해 A석 133,000원\n시야방해 B석 84,000원",
-    "priceList": [
-      {
-        "label": "R석",
-        "price": "380,000원"
-      },
-      {
-        "label": "S석",
-        "price": "280,000원"
-      },
-      {
-        "label": "A석",
-        "price": "190,000원"
-      },
-      {
-        "label": "B석",
-        "price": "120,000원"
-      },
-      {
-        "label": "C석",
-        "price": "60,000원"
-      },
-      {
-        "label": "시야방해 R석",
-        "price": "266,000원"
-      },
-      {
-        "label": "시야방해 S석",
-        "price": "196,000원"
-      },
-      {
-        "label": "시야방해 A석",
-        "price": "133,000원"
-      },
-      {
-        "label": "시야방해 B석",
-        "price": "84,000원"
-      }
-    ],
-    "age": "만 7세 이상",
-    "ageDetail": "만 7세 이상",
-    "runtime": "2시간",
-    "backupPoster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF297326_260730_145431.jpg"
   },
   {
     "id": "perf_제1회_스텝UP_페스티벌",
