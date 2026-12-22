@@ -90,8 +90,8 @@ export default function RootLayout({
       <head>
         <link rel="preconnect" href="https://wsrv.nl" crossOrigin="" />
         <link rel="dns-prefetch" href="//wsrv.nl" />
-      <link rel="stylesheet" href="https://pyw31337.github.io/lets/sdk/lds-tokens.css?v=1.0.0">
-<link rel="stylesheet" href="https://pyw31337.github.io/lets/sdk/lds-base.css?v=1.0.0">
+      <link rel="stylesheet" href="https://pyw31337.github.io/lets/sdk/lds-tokens.css?v=1.0.0" />
+<link rel="stylesheet" href="https://pyw31337.github.io/lets/sdk/lds-base.css?v=1.0.0" />
 <script defer src="https://pyw31337.github.io/lets/sdk/lets-auth.js" />
 </head>
       <body
