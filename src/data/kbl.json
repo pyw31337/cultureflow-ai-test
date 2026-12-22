@@ -1,19 +1,5 @@
 [
   {
-    "id": "kbl_20261221_부산_KCC_vs_창원_LG",
-    "title": "부산 KCC vs 창원 LG",
-    "image": "/images/kbl_poster.png",
-    "date": "2026-12-21 19:00",
-    "venue": "부산사직",
-    "link": "https://www.kbl.or.kr/match/schedule",
-    "region": "busan",
-    "genre": "basketball",
-    "homeTeam": "부산 KCC",
-    "awayTeam": "창원 LG",
-    "homeTeamLogo": "/images/logos/kbl/kcc_official.svg",
-    "awayTeamLogo": "/images/logos/kbl/lg_official.svg"
-  },
-  {
     "id": "kbl_20261222_KT_vs_SK",
     "title": "KT vs SK",
     "image": "/images/kbl_poster.png",
