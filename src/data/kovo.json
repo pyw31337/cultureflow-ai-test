@@ -1,37 +1,5 @@
 [
   {
-    "id": "kovo_20261222_점보스_vs_스카이워커스",
-    "title": "[배구] 점보스 vs 스카이워커스",
-    "image": "/images/volleyball_poster.png",
-    "date": "2026-12-22 19:00",
-    "venue": "인천계양체육관",
-    "link": "https://kovo.co.kr/games/v-leagues/schedules?season=022&gender=all&league=201&round=all",
-    "region": "incheon",
-    "genre": "volleyball",
-    "homeTeam": "점보스",
-    "awayTeam": "스카이워커스",
-    "homeTeamLogo": "https://cdn.kovo.co.kr/emblems/jumbos.svg",
-    "awayTeamLogo": "https://cdn.kovo.co.kr/emblems/skywalkers.svg",
-    "versusLink": "https://kovo.co.kr/games/v-leagues/versus?season=023&gender=1&league=201&round=3&homeTeam=1001&awayTeam=1005",
-    "highlightsLink": "https://kovo.co.kr/games/v-leagues/result/highlights?gameNo=89&season=023&league=201&gender=1"
-  },
-  {
-    "id": "kovo_20261222_GS칼텍스_vs_하이패스",
-    "title": "[배구] GS칼텍스 vs 하이패스",
-    "image": "/images/volleyball_poster.png",
-    "date": "2026-12-22 19:00",
-    "venue": "서울장충체육관",
-    "link": "https://kovo.co.kr/games/v-leagues/schedules?season=022&gender=all&league=201&round=all",
-    "region": "seoul",
-    "genre": "volleyball",
-    "homeTeam": "GS칼텍스",
-    "awayTeam": "하이패스",
-    "homeTeamLogo": "https://cdn.kovo.co.kr/emblems/kixx.svg",
-    "awayTeamLogo": "https://cdn.kovo.co.kr/emblems/hipass.svg",
-    "versusLink": "https://kovo.co.kr/games/v-leagues/versus?season=023&gender=2&league=201&round=3&homeTeam=2005&awayTeam=2002",
-    "highlightsLink": "https://kovo.co.kr/games/v-leagues/result/highlights?gameNo=90&season=023&league=201&gender=2"
-  },
-  {
     "id": "kovo_20261223_우리WON_vs_VIXTORM",
     "title": "[배구] 우리WON vs VIXTORM",
     "image": "/images/volleyball_poster.png",
