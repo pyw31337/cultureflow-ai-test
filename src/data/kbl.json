@@ -1,19 +1,5 @@
 [
   {
-    "id": "kbl_20261223_고양_소노_vs_대구_한국가스공사",
-    "title": "고양 소노 vs 대구 한국가스공사",
-    "image": "/images/kbl_poster.png",
-    "date": "2026-12-23 19:00",
-    "venue": "고양소노아레나",
-    "link": "https://www.kbl.or.kr/match/schedule",
-    "region": "gyeonggi",
-    "genre": "basketball",
-    "homeTeam": "고양 소노",
-    "awayTeam": "대구 한국가스공사",
-    "homeTeamLogo": "/images/logos/kbl/sono_official.svg",
-    "awayTeamLogo": "/images/logos/kbl/kogas_official.svg"
-  },
-  {
     "id": "kbl_20261224_부산_KCC_vs_원주_DB",
     "title": "부산 KCC vs 원주 DB",
     "image": "/images/kbl_poster.png",
