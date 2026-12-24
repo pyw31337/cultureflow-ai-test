@@ -1058,17 +1058,6 @@
     "lastApiEnriched": "2026-11-25T02:11:53.109Z"
   },
   {
-    "id": "perf_국민연극_라이어_3탄_광주",
-    "title": "국민연극 〈라이어 3탄〉 - 광주",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26008563_p.gif",
-    "date": "2026.12.22 ~ 2026.12.27",
-    "venue": "광주5.18기념문화센터 민주홀",
-    "link": "https://tickets.interpark.com/goods/26008563",
-    "region": "광주",
-    "genre": "leisure",
-    "lastApiEnriched": "2026-11-24T04:05:29.614Z"
-  },
-  {
     "id": "perf_뮤지컬_광화문연가_세종",
     "title": "뮤지컬 〈광화문연가〉 - 세종",
     "image": "//ticketimage.interpark.com/Play/image/large/26/26013577_p.gif",
@@ -1122,6 +1111,17 @@
     "region": "gyeonggi",
     "genre": "musical",
     "lastApiEnriched": "2026-11-25T02:11:58.833Z"
+  },
+  {
+    "id": "perf_국민연극_라이어_3탄_광주",
+    "title": "국민연극 〈라이어 3탄〉 - 광주",
+    "image": "//ticketimage.interpark.com/Play/image/large/26/26008563_p.gif",
+    "date": "2026.12.22 ~ 2026.12.27",
+    "venue": "광주5.18기념문화센터 민주홀",
+    "link": "https://tickets.interpark.com/goods/26008563",
+    "region": "광주",
+    "genre": "leisure",
+    "lastApiEnriched": "2026-11-24T04:05:29.614Z"
   },
   {
     "id": "perf_선물_빈예서_연말_콘서트",
@@ -1421,6 +1421,17 @@
     "lastApiEnriched": "2026-11-25T02:12:08.376Z"
   },
   {
+    "id": "perf_라흐마니노프_in_뉴욕",
+    "title": "라흐마니노프 in 뉴욕",
+    "image": "//ticketimage.interpark.com/Play/image/large/26/26012224_p.gif",
+    "date": "2027.01.17 ~ 2027.01.17",
+    "venue": "예술의전당 IBK기업은행챔버홀",
+    "link": "https://tickets.interpark.com/goods/26012224",
+    "region": "기타",
+    "genre": "classic",
+    "lastApiEnriched": "2026-11-25T02:12:09.331Z"
+  },
+  {
     "id": "perf_니콜라이_루간스키_피아노_리사이틀",
     "title": "니콜라이 루간스키 피아노 리사이틀",
     "image": "//ticketimage.interpark.com/Play/image/large/26/26012177_p.gif",
@@ -1469,17 +1480,6 @@
     "runtime": "2시간",
     "backupPoster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF299744_260831_142929.gif",
     "lastApiEnriched": "2026-11-24T04:05:30.548Z"
-  },
-  {
-    "id": "perf_라흐마니노프_in_뉴욕",
-    "title": "라흐마니노프 in 뉴욕",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26012224_p.gif",
-    "date": "2027.01.17 ~ 2027.01.17",
-    "venue": "예술의전당 IBK기업은행챔버홀",
-    "link": "https://tickets.interpark.com/goods/26012224",
-    "region": "기타",
-    "genre": "classic",
-    "lastApiEnriched": "2026-11-25T02:12:09.331Z"
   },
   {
     "id": "perf_뮤지컬_최고다_호기심딱지_시즌4_우리_몸은_우리가_지킨다_청주",

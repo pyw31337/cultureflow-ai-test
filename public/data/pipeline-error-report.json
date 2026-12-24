@@ -1,10 +1,16 @@
 {
-  "generatedAt": "2026-12-23T23:07:31.898Z",
-  "runId": "51456273571",
-  "commit": "9224e1870965b1344cad55667d1c68d36436e4c4",
+  "generatedAt": "2026-12-24T23:02:38.010Z",
+  "runId": "51679851482",
+  "commit": "aaa0cbcc906edb5026516653d444f770269fb07d",
   "failures": [
     {
       "source": "kopis",
+      "kind": "scraper-failure",
+      "action": "retain-last-good-data",
+      "blocking": false
+    },
+    {
+      "source": "festival",
       "kind": "scraper-failure",
       "action": "retain-last-good-data",
       "blocking": false
@@ -43,7 +49,7 @@
   "sourceHealth": [
     {
       "source": "kopis-performances",
-      "records": 1365,
+      "records": 1358,
       "latestDate": "2027.05.21 ~ 2027.05.30",
       "imageCoverage": 1
     },
@@ -55,9 +61,9 @@
     },
     {
       "source": "culture-portal",
-      "records": 7005,
+      "records": 7004,
       "latestDate": "99",
-      "imageCoverage": 0.0147
+      "imageCoverage": 0.0146
     },
     {
       "source": "yes24",

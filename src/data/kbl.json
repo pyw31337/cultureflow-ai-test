@@ -1,33 +1,5 @@
 [
   {
-    "id": "kbl_20261224_부산_KCC_vs_원주_DB",
-    "title": "부산 KCC vs 원주 DB",
-    "image": "/images/kbl_poster.png",
-    "date": "2026-12-24 19:00",
-    "venue": "부산사직",
-    "link": "https://www.kbl.or.kr/match/schedule",
-    "region": "busan",
-    "genre": "basketball",
-    "homeTeam": "부산 KCC",
-    "awayTeam": "원주 DB",
-    "homeTeamLogo": "/images/logos/kbl/kcc_official.svg",
-    "awayTeamLogo": "/images/logos/kbl/db_official.svg"
-  },
-  {
-    "id": "kbl_20261224_수원_KT_vs_안양_정관장",
-    "title": "수원 KT vs 안양 정관장",
-    "image": "/images/kbl_poster.png",
-    "date": "2026-12-24 19:00",
-    "venue": "수원 KT 소닉붐 아레나",
-    "link": "https://www.kbl.or.kr/match/schedule",
-    "region": "gyeonggi",
-    "genre": "basketball",
-    "homeTeam": "수원 KT",
-    "awayTeam": "안양 정관장",
-    "homeTeamLogo": "/images/logos/kbl/kt_official.svg",
-    "awayTeamLogo": "/images/logos/kbl/kgc_official.svg"
-  },
-  {
     "id": "kbl_20261225_고양_소노_vs_울산_현대모비스",
     "title": "고양 소노 vs 울산 현대모비스",
     "image": "/images/kbl_poster.png",
