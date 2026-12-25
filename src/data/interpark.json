@@ -772,50 +772,6 @@
     "lastEnriched": "2026-07-13T04:31:22.012Z"
   },
   {
-    "id": "perf_뮤지컬_오페라의_유령_40주년_스페셜_시즌_Phantom_of_The_Opera",
-    "title": "뮤지컬 〈오페라의 유령〉 40주년 스페셜 시즌 (Phantom of The Opera)",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26013995_p.gif",
-    "date": "2026.12.22 ~ 2027.02.28",
-    "venue": "블루스퀘어 우리은행홀",
-    "link": "https://tickets.interpark.com/goods/26013995",
-    "region": "기타",
-    "genre": "musical",
-    "lastApiEnriched": "2026-11-24T04:05:27.745Z"
-  },
-  {
-    "id": "perf_2026_카즈미_타테이시_트리오_내한공연_지브리_재즈를_만나다_서울",
-    "title": "2026 카즈미 타테이시 트리오 내한공연-지브리, 재즈를 만나다-(서울)",
-    "image": "https://ticketimage.interpark.com/Play/image/large/26/26010060_p.gif",
-    "date": "2026.12.22 ~ 2026.12.22",
-    "venue": "영등포아트홀",
-    "link": "https://tickets.interpark.com/goods/26010060",
-    "region": "seoul",
-    "genre": "concert",
-    "lastApiEnriched": "2026-11-24T04:05:28.680Z"
-  },
-  {
-    "id": "perf_대전시립교향악단_마스터즈_시리즈_10_송년음악회_베토벤_교향곡_제9번_합창",
-    "title": "대전시립교향악단 마스터즈 시리즈 10 송년음악회 〈베토벤 교향곡 제9번 ‘합창’〉",
-    "image": "https://ticketimage.interpark.com/Play/image/large/26/26001678_p.gif",
-    "date": "2026.12.22 ~ 2026.12.23",
-    "venue": "대전예술의전당 아트홀",
-    "link": "https://tickets.interpark.com/goods/26001678",
-    "region": "daejeon",
-    "genre": "classic",
-    "lastApiEnriched": "2026-11-24T04:05:28.680Z"
-  },
-  {
-    "id": "perf_클래식_온_소프라노_박예솔_바리톤_임봉석_듀오_리사이틀_대구",
-    "title": "클래식 온：소프라노 박예솔 ＆ 바리톤 임봉석 듀오 리사이틀 - 대구",
-    "image": "https://ticketimage.interpark.com/Play/image/large/26/26009310_p.gif",
-    "date": "2026.12.22 ~ 2026.12.22",
-    "venue": "대구콘서트하우스 챔버홀",
-    "link": "https://tickets.interpark.com/goods/26009310",
-    "region": "daegu",
-    "genre": "classic",
-    "lastApiEnriched": "2026-11-24T04:05:29.613Z"
-  },
-  {
     "id": "perf_리처드_용재_오닐_바흐_소사이어티",
     "title": "리처드 용재 오닐 〈바흐 소사이어티〉",
     "image": "//ticketimage.interpark.com/Play/image/large/26/26013386_p.gif",
@@ -1111,17 +1067,6 @@
     "region": "gyeonggi",
     "genre": "musical",
     "lastApiEnriched": "2026-11-25T02:11:58.833Z"
-  },
-  {
-    "id": "perf_국민연극_라이어_3탄_광주",
-    "title": "국민연극 〈라이어 3탄〉 - 광주",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26008563_p.gif",
-    "date": "2026.12.22 ~ 2026.12.27",
-    "venue": "광주5.18기념문화센터 민주홀",
-    "link": "https://tickets.interpark.com/goods/26008563",
-    "region": "광주",
-    "genre": "leisure",
-    "lastApiEnriched": "2026-11-24T04:05:29.614Z"
   },
   {
     "id": "perf_선물_빈예서_연말_콘서트",
@@ -1432,56 +1377,6 @@
     "lastApiEnriched": "2026-11-25T02:12:09.331Z"
   },
   {
-    "id": "perf_니콜라이_루간스키_피아노_리사이틀",
-    "title": "니콜라이 루간스키 피아노 리사이틀",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26012177_p.gif",
-    "date": "2026.12.22 ~ 2026.12.22",
-    "venue": "롯데콘서트홀",
-    "link": "https://tickets.interpark.com/goods/26012177",
-    "region": "기타",
-    "genre": "classic",
-    "price": "R석 120,000원\nS석 100,000원\nA석 80,000원\nB석 60,000원\n시야방해 R석 96,000원\n시야방해 S석 80,000원\n시야방해 A석 64,000원\n시야방해 B석 48,000원",
-    "priceList": [
-      {
-        "label": "R석",
-        "price": "120,000원"
-      },
-      {
-        "label": "S석",
-        "price": "100,000원"
-      },
-      {
-        "label": "A석",
-        "price": "80,000원"
-      },
-      {
-        "label": "B석",
-        "price": "60,000원"
-      },
-      {
-        "label": "시야방해 R석",
-        "price": "96,000원"
-      },
-      {
-        "label": "시야방해 S석",
-        "price": "80,000원"
-      },
-      {
-        "label": "시야방해 A석",
-        "price": "64,000원"
-      },
-      {
-        "label": "시야방해 B석",
-        "price": "48,000원"
-      }
-    ],
-    "age": "만 7세 이상",
-    "ageDetail": "만 7세 이상",
-    "runtime": "2시간",
-    "backupPoster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF299744_260831_142929.gif",
-    "lastApiEnriched": "2026-11-24T04:05:30.548Z"
-  },
-  {
     "id": "perf_뮤지컬_최고다_호기심딱지_시즌4_우리_몸은_우리가_지킨다_청주",
     "title": "뮤지컬 최고다 호기심딱지 시즌4 〈우리 몸은 우리가 지킨다!〉 - 청주",
     "image": "//ticketimage.interpark.com/Play/image/large/26/26014093_p.gif",
@@ -1491,6 +1386,17 @@
     "region": "기타",
     "genre": "leisure",
     "lastApiEnriched": "2026-11-25T02:12:09.327Z"
+  },
+  {
+    "id": "perf_뮤지컬_오페라의_유령_40주년_스페셜_시즌_Phantom_of_The_Opera",
+    "title": "뮤지컬 〈오페라의 유령〉 40주년 스페셜 시즌 (Phantom of The Opera)",
+    "image": "//ticketimage.interpark.com/Play/image/large/26/26013995_p.gif",
+    "date": "2026.12.22 ~ 2027.02.28",
+    "venue": "블루스퀘어 우리은행홀",
+    "link": "https://tickets.interpark.com/goods/26013995",
+    "region": "기타",
+    "genre": "musical",
+    "lastApiEnriched": "2026-11-24T04:05:27.745Z"
   },
   {
     "id": "perf_뮤지컬_캣츠_내한공연_대구_Musical_CATS",
@@ -2299,17 +2205,6 @@
     "lastApiEnriched": "2026-11-25T02:12:11.239Z"
   },
   {
-    "id": "perf_2026_라움_마티네_콘서트_연간권",
-    "title": "2026 라움 마티네 콘서트 (연간권)",
-    "image": "https://ticketimage.interpark.com/Play/image/large/25/25018218_p.gif",
-    "date": "2026.01.27 ~ 2026.12.24",
-    "venue": "라움아트센터",
-    "link": "https://tickets.interpark.com/goods/25018218",
-    "region": "seoul",
-    "genre": "classic",
-    "lastApiEnriched": "2026-11-23T01:52:55.381Z"
-  },
-  {
     "id": "perf_국악공연_진연",
     "title": "국악공연 진연(進宴)",
     "image": "https://ticketimage.interpark.com/Play/image/large/25/25007271_p.gif",
@@ -2773,6 +2668,17 @@
     "synopsisImages": [],
     "lastEnriched": "2026-07-27T19:57:03.729Z",
     "lastApiEnriched": "2026-11-23T01:53:49.580Z"
+  },
+  {
+    "id": "perf_국민연극_라이어_3탄_광주",
+    "title": "국민연극 〈라이어 3탄〉 - 광주",
+    "image": "//ticketimage.interpark.com/Play/image/large/26/26008563_p.gif",
+    "date": "2026.12.22 ~ 2026.12.27",
+    "venue": "광주5.18기념문화센터 민주홀",
+    "link": "https://tickets.interpark.com/goods/26008563",
+    "region": "광주",
+    "genre": "leisure",
+    "lastApiEnriched": "2026-11-24T04:05:29.614Z"
   },
   {
     "id": "perf_뮤지컬_소맥거핀_찰칵_세계여행_서울어린이대공원",
@@ -6651,6 +6557,50 @@
     "lastApiEnriched": "2026-11-23T01:52:27.798Z"
   },
   {
+    "id": "perf_2026_카즈미_타테이시_트리오_내한공연_지브리_재즈를_만나다_서울",
+    "title": "2026 카즈미 타테이시 트리오 내한공연-지브리, 재즈를 만나다-(서울)",
+    "image": "https://ticketimage.interpark.com/Play/image/large/26/26010060_p.gif",
+    "date": "2026.12.22 ~ 2026.12.22",
+    "venue": "영등포아트홀",
+    "link": "https://tickets.interpark.com/goods/26010060",
+    "region": "seoul",
+    "genre": "concert",
+    "lastApiEnriched": "2026-11-24T04:05:28.680Z"
+  },
+  {
+    "id": "perf_대전시립교향악단_마스터즈_시리즈_10_송년음악회_베토벤_교향곡_제9번_합창",
+    "title": "대전시립교향악단 마스터즈 시리즈 10 송년음악회 〈베토벤 교향곡 제9번 ‘합창’〉",
+    "image": "https://ticketimage.interpark.com/Play/image/large/26/26001678_p.gif",
+    "date": "2026.12.22 ~ 2026.12.23",
+    "venue": "대전예술의전당 아트홀",
+    "link": "https://tickets.interpark.com/goods/26001678",
+    "region": "daejeon",
+    "genre": "classic",
+    "lastApiEnriched": "2026-11-24T04:05:28.680Z"
+  },
+  {
+    "id": "perf_클래식_온_소프라노_박예솔_바리톤_임봉석_듀오_리사이틀_대구",
+    "title": "클래식 온：소프라노 박예솔 ＆ 바리톤 임봉석 듀오 리사이틀 - 대구",
+    "image": "https://ticketimage.interpark.com/Play/image/large/26/26009310_p.gif",
+    "date": "2026.12.22 ~ 2026.12.22",
+    "venue": "대구콘서트하우스 챔버홀",
+    "link": "https://tickets.interpark.com/goods/26009310",
+    "region": "daegu",
+    "genre": "classic",
+    "lastApiEnriched": "2026-11-24T04:05:29.613Z"
+  },
+  {
+    "id": "perf_2026_라움_마티네_콘서트_연간권",
+    "title": "2026 라움 마티네 콘서트 (연간권)",
+    "image": "https://ticketimage.interpark.com/Play/image/large/25/25018218_p.gif",
+    "date": "2026.01.27 ~ 2026.12.24",
+    "venue": "라움아트센터",
+    "link": "https://tickets.interpark.com/goods/25018218",
+    "region": "seoul",
+    "genre": "classic",
+    "lastApiEnriched": "2026-11-23T01:52:55.381Z"
+  },
+  {
     "id": "perf_2026_카즈미_타테이시_트리오_내한공연_크리스마스_재즈를_만나다_성남",
     "title": "2026 카즈미 타테이시 트리오 내한공연-크리스마스, 재즈를 만나다-(성남)",
     "image": "//ticketimage.interpark.com/Play/image/large/26/26009563_p.gif",
@@ -9144,28 +9094,6 @@
     "lastApiEnriched": "2026-11-23T01:54:05.343Z"
   },
   {
-    "id": "perf_한화클래식_2026_르_포엠_아르모니크_태양왕의_음악_거제",
-    "title": "한화클래식 2026: 르 포엠 아르모니크, 태양왕의 음악 - 거제",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26013537_p.gif",
-    "date": "2026.11.24 ~ 2026.11.24",
-    "venue": "거제문화예술회관 대극장",
-    "link": "https://tickets.interpark.com/goods/26013537",
-    "region": "기타",
-    "genre": "classic",
-    "lastApiEnriched": "2026-11-24T04:03:46.856Z"
-  },
-  {
-    "id": "perf_클래식_온_작곡가_강한뫼_작품_발표회_바람은_부는_것이_아니라_닿는_것입니다_대구",
-    "title": "클래식 온：작곡가 강한뫼 작품 발표회 - “바람은 부는 것이 아니라, 닿는 것입니다” - 대구",
-    "image": "https://ticketimage.interpark.com/Play/image/large/26/26008674_p.gif",
-    "date": "2026.11.24 ~ 2026.11.24",
-    "venue": "대구콘서트하우스 챔버홀",
-    "link": "https://tickets.interpark.com/goods/26008674",
-    "region": "daegu",
-    "genre": "classic",
-    "lastApiEnriched": "2026-11-24T04:03:47.789Z"
-  },
-  {
     "id": "perf_문화가_있는_날_8_가수_김사월_외로워_말아요_눈물을_닦아요_하남",
     "title": "문화가 있는 날 #8 〈가수 김사월, 외로워 말아요 눈물을 닦아요〉 - 하남",
     "image": "//ticketimage.interpark.com/Play/image/large/26/26013299_p.gif",
@@ -9263,17 +9191,6 @@
     "region": "busan",
     "genre": "classic",
     "lastApiEnriched": "2026-11-24T04:03:52.458Z"
-  },
-  {
-    "id": "perf_2026_AUCTION_SHOW",
-    "title": "2026 AUCTION SHOW",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26014019_p.gif",
-    "date": "2026.11.11 ~ 2026.11.24",
-    "venue": "서울옥션 강남센터",
-    "link": "https://tickets.interpark.com/goods/26014019",
-    "region": "서울",
-    "genre": "exhibition",
-    "lastApiEnriched": "2026-11-23T01:54:22.079Z"
   },
   {
     "id": "perf_2026_크리스마스_뮤지컬_루돌프의_크리스마스선물_서울_성동",
@@ -9878,6 +9795,56 @@
     ],
     "lastEnriched": "2026-06-26T19:58:39.940Z",
     "lastApiEnriched": "2026-11-23T01:53:35.790Z"
+  },
+  {
+    "id": "perf_니콜라이_루간스키_피아노_리사이틀",
+    "title": "니콜라이 루간스키 피아노 리사이틀",
+    "image": "//ticketimage.interpark.com/Play/image/large/26/26012177_p.gif",
+    "date": "2026.12.22 ~ 2026.12.22",
+    "venue": "롯데콘서트홀",
+    "link": "https://tickets.interpark.com/goods/26012177",
+    "region": "기타",
+    "genre": "classic",
+    "price": "R석 120,000원\nS석 100,000원\nA석 80,000원\nB석 60,000원\n시야방해 R석 96,000원\n시야방해 S석 80,000원\n시야방해 A석 64,000원\n시야방해 B석 48,000원",
+    "priceList": [
+      {
+        "label": "R석",
+        "price": "120,000원"
+      },
+      {
+        "label": "S석",
+        "price": "100,000원"
+      },
+      {
+        "label": "A석",
+        "price": "80,000원"
+      },
+      {
+        "label": "B석",
+        "price": "60,000원"
+      },
+      {
+        "label": "시야방해 R석",
+        "price": "96,000원"
+      },
+      {
+        "label": "시야방해 S석",
+        "price": "80,000원"
+      },
+      {
+        "label": "시야방해 A석",
+        "price": "64,000원"
+      },
+      {
+        "label": "시야방해 B석",
+        "price": "48,000원"
+      }
+    ],
+    "age": "만 7세 이상",
+    "ageDetail": "만 7세 이상",
+    "runtime": "2시간",
+    "backupPoster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF299744_260831_142929.gif",
+    "lastApiEnriched": "2026-11-24T04:05:30.548Z"
   },
   {
     "id": "perf_웨이브투어스_서울_단독_콘서트",
