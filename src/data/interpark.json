@@ -772,50 +772,6 @@
     "lastEnriched": "2026-07-13T04:31:22.012Z"
   },
   {
-    "id": "perf_리처드_용재_오닐_바흐_소사이어티",
-    "title": "리처드 용재 오닐 〈바흐 소사이어티〉",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26013386_p.gif",
-    "date": "2026.12.23 ~ 2026.12.23",
-    "venue": "예술의전당 콘서트홀",
-    "link": "https://tickets.interpark.com/goods/26013386",
-    "region": "기타",
-    "genre": "classic",
-    "lastApiEnriched": "2026-11-24T04:05:30.546Z"
-  },
-  {
-    "id": "perf_2026_로데아트센터_마티네_콘서트_시리즈_클래식_모닝_Vn_이성주",
-    "title": "2026 로데아트센터 마티네 콘서트 시리즈 〈클래식 모닝〉 Vn. 이성주",
-    "image": "https://ticketimage.interpark.com/Play/image/large/26/26008424_p.gif",
-    "date": "2026.12.23 ~ 2026.12.23",
-    "venue": "로데아트센터 콘서트홀",
-    "link": "https://tickets.interpark.com/goods/26008424",
-    "region": "seoul",
-    "genre": "classic",
-    "lastApiEnriched": "2026-11-24T04:05:31.481Z"
-  },
-  {
-    "id": "perf_부천필하모닉오케스트라_제342회_정기연주회_베토벤_합창",
-    "title": "부천필하모닉오케스트라 제342회 정기연주회 - 베토벤, 합창",
-    "image": "https://ticketimage.interpark.com/Play/image/large/25/25017090_p.gif",
-    "date": "2026.12.23 ~ 2026.12.23",
-    "venue": "부천아트센터 콘서트홀",
-    "link": "https://tickets.interpark.com/goods/25017090",
-    "region": "gyeonggi",
-    "genre": "classic",
-    "lastApiEnriched": "2026-11-24T04:05:31.483Z"
-  },
-  {
-    "id": "perf_순수한_사랑_이야기를_담은_힐링연극_아모르파티_광주",
-    "title": "순수한 사랑 이야기를 담은 힐링연극 〈아모르파티〉 - 광주",
-    "image": "https://ticketimage.interpark.com/Play/image/large/26/26008540_p.gif",
-    "date": "2026.12.23 ~ 2026.12.27",
-    "venue": "빛고을시민문화관",
-    "link": "https://tickets.interpark.com/goods/26008540",
-    "region": "gwangju",
-    "genre": "play",
-    "lastApiEnriched": "2026-11-24T04:05:32.416Z"
-  },
-  {
     "id": "perf_이은결_30주년_ONE_OF_ONE_고양",
     "title": "이은결 30주년 〈ONE OF ONE〉- 고양",
     "image": "//ticketimage.interpark.com/Play/image/large/26/26013732_p.gif",
@@ -1386,6 +1342,17 @@
     "region": "기타",
     "genre": "leisure",
     "lastApiEnriched": "2026-11-25T02:12:09.327Z"
+  },
+  {
+    "id": "perf_순수한_사랑_이야기를_담은_힐링연극_아모르파티_광주",
+    "title": "순수한 사랑 이야기를 담은 힐링연극 〈아모르파티〉 - 광주",
+    "image": "https://ticketimage.interpark.com/Play/image/large/26/26008540_p.gif",
+    "date": "2026.12.23 ~ 2026.12.27",
+    "venue": "빛고을시민문화관",
+    "link": "https://tickets.interpark.com/goods/26008540",
+    "region": "gwangju",
+    "genre": "play",
+    "lastApiEnriched": "2026-11-24T04:05:32.416Z"
   },
   {
     "id": "perf_뮤지컬_오페라의_유령_40주년_스페셜_시즌_Phantom_of_The_Opera",
@@ -2291,17 +2258,6 @@
     "region": "seoul",
     "genre": "exhibition",
     "lastApiEnriched": "2026-11-26T01:47:09.010Z"
-  },
-  {
-    "id": "perf_마술집_송도",
-    "title": "마술집 - 송도",
-    "image": "https://ticketimage.interpark.com/Play/image/large/26/26002168_p.gif",
-    "date": "2026.03.27 ~ 2026.12.25",
-    "venue": "송도 카페와안",
-    "link": "https://tickets.interpark.com/goods/26002168",
-    "region": "incheon",
-    "genre": "concert",
-    "lastApiEnriched": "2026-11-23T01:53:12.144Z"
   },
   {
     "id": "perf_경기_파주_헤이리_93뮤지엄_에로틱_성박물관",
@@ -6557,6 +6513,50 @@
     "lastApiEnriched": "2026-11-23T01:52:27.798Z"
   },
   {
+    "id": "perf_리처드_용재_오닐_바흐_소사이어티",
+    "title": "리처드 용재 오닐 〈바흐 소사이어티〉",
+    "image": "//ticketimage.interpark.com/Play/image/large/26/26013386_p.gif",
+    "date": "2026.12.23 ~ 2026.12.23",
+    "venue": "예술의전당 콘서트홀",
+    "link": "https://tickets.interpark.com/goods/26013386",
+    "region": "기타",
+    "genre": "classic",
+    "lastApiEnriched": "2026-11-24T04:05:30.546Z"
+  },
+  {
+    "id": "perf_2026_로데아트센터_마티네_콘서트_시리즈_클래식_모닝_Vn_이성주",
+    "title": "2026 로데아트센터 마티네 콘서트 시리즈 〈클래식 모닝〉 Vn. 이성주",
+    "image": "https://ticketimage.interpark.com/Play/image/large/26/26008424_p.gif",
+    "date": "2026.12.23 ~ 2026.12.23",
+    "venue": "로데아트센터 콘서트홀",
+    "link": "https://tickets.interpark.com/goods/26008424",
+    "region": "seoul",
+    "genre": "classic",
+    "lastApiEnriched": "2026-11-24T04:05:31.481Z"
+  },
+  {
+    "id": "perf_부천필하모닉오케스트라_제342회_정기연주회_베토벤_합창",
+    "title": "부천필하모닉오케스트라 제342회 정기연주회 - 베토벤, 합창",
+    "image": "https://ticketimage.interpark.com/Play/image/large/25/25017090_p.gif",
+    "date": "2026.12.23 ~ 2026.12.23",
+    "venue": "부천아트센터 콘서트홀",
+    "link": "https://tickets.interpark.com/goods/25017090",
+    "region": "gyeonggi",
+    "genre": "classic",
+    "lastApiEnriched": "2026-11-24T04:05:31.483Z"
+  },
+  {
+    "id": "perf_마술집_송도",
+    "title": "마술집 - 송도",
+    "image": "https://ticketimage.interpark.com/Play/image/large/26/26002168_p.gif",
+    "date": "2026.03.27 ~ 2026.12.25",
+    "venue": "송도 카페와안",
+    "link": "https://tickets.interpark.com/goods/26002168",
+    "region": "incheon",
+    "genre": "concert",
+    "lastApiEnriched": "2026-11-23T01:53:12.144Z"
+  },
+  {
     "id": "perf_2026_카즈미_타테이시_트리오_내한공연_지브리_재즈를_만나다_서울",
     "title": "2026 카즈미 타테이시 트리오 내한공연-지브리, 재즈를 만나다-(서울)",
     "image": "https://ticketimage.interpark.com/Play/image/large/26/26010060_p.gif",
@@ -9092,105 +9092,6 @@
     "region": "gyeonggi",
     "genre": "classic",
     "lastApiEnriched": "2026-11-23T01:54:05.343Z"
-  },
-  {
-    "id": "perf_문화가_있는_날_8_가수_김사월_외로워_말아요_눈물을_닦아요_하남",
-    "title": "문화가 있는 날 #8 〈가수 김사월, 외로워 말아요 눈물을 닦아요〉 - 하남",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26013299_p.gif",
-    "date": "2026.11.25 ~ 2026.11.25",
-    "venue": "하남문화예술회관 대극장(검단홀)",
-    "link": "https://tickets.interpark.com/goods/26013299",
-    "region": "기타",
-    "genre": "concert",
-    "lastApiEnriched": "2026-11-24T04:03:48.724Z"
-  },
-  {
-    "id": "perf_차이콥스키의_낭만",
-    "title": "차이콥스키의 낭만",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26012889_p.gif",
-    "date": "2026.11.25 ~ 2026.11.25",
-    "venue": "예술의전당 콘서트홀",
-    "link": "https://tickets.interpark.com/goods/26012889",
-    "region": "기타",
-    "genre": "classic",
-    "lastApiEnriched": "2026-11-24T04:03:49.656Z"
-  },
-  {
-    "id": "perf_용인필하모닉오케스트라_마스터피스_비제스페셜_아를르의_여인_카르멘_하반기_기획공연",
-    "title": "용인필하모닉오케스트라 〈마스터피스Ⅸ - 비제스페셜 ＇아를르의 여인＆카르멘＇〉 (하반기 기획공연)",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26013235_p.gif",
-    "date": "2026.11.25 ~ 2026.11.25",
-    "venue": "용인포은아트홀",
-    "link": "https://tickets.interpark.com/goods/26013235",
-    "region": "경기",
-    "genre": "classic",
-    "lastApiEnriched": "2026-11-24T04:03:49.657Z"
-  },
-  {
-    "id": "perf_2026_꿈의숲_마티네_콘서트_벨_에포크_아트_뮤직_시리즈4",
-    "title": "2026 꿈의숲 마티네 콘서트 〈벨 에포크 아트＆뮤직〉시리즈4",
-    "image": "https://ticketimage.interpark.com/Play/image/large/P0/P0004638_p.gif",
-    "date": "2026.11.25 ~ 2026.11.25",
-    "venue": "꿈의숲_콘서트홀",
-    "link": "https://tickets.interpark.com/goods/P0004638",
-    "region": "seoul",
-    "genre": "classic",
-    "lastApiEnriched": "2026-11-24T04:03:50.589Z"
-  },
-  {
-    "id": "perf_2026_로데아트센터_마티네_콘서트_시리즈_클래식_모닝_아샤_퀄텟_이종은",
-    "title": "2026 로데아트센터 마티네 콘서트 시리즈 〈클래식 모닝〉 아샤 퀄텟 ＆ 이종은",
-    "image": "https://ticketimage.interpark.com/Play/image/large/26/26008415_p.gif",
-    "date": "2026.11.25 ~ 2026.11.25",
-    "venue": "로데아트센터 콘서트홀",
-    "link": "https://tickets.interpark.com/goods/26008415",
-    "region": "seoul",
-    "genre": "classic",
-    "lastApiEnriched": "2026-11-24T04:03:50.590Z"
-  },
-  {
-    "id": "perf_국립국악관현악단_관현악시리즈_2026_디스커버리",
-    "title": "국립국악관현악단 관현악시리즈Ⅱ〈2026 디스커버리〉",
-    "image": "https://ticketimage.interpark.com/Play/image/large/26/26009583_p.gif",
-    "date": "2026.11.25 ~ 2026.11.25",
-    "venue": "국립극장 해오름극장",
-    "link": "https://tickets.interpark.com/goods/26009583",
-    "region": "seoul",
-    "genre": "classic",
-    "lastApiEnriched": "2026-11-24T04:03:51.524Z"
-  },
-  {
-    "id": "perf_해설이_있는_11시_콘서트_11월_호르니스트_김홍박_천안",
-    "title": "해설이 있는 11시 콘서트 11월 〈호르니스트 김홍박〉 - 천안",
-    "image": "https://ticketimage.interpark.com/Play/image/large/26/26009275_p.gif",
-    "date": "2026.11.25 ~ 2026.11.25",
-    "venue": "천안예술의전당 소공연장",
-    "link": "https://tickets.interpark.com/goods/26009275",
-    "region": "chungnam",
-    "genre": "classic",
-    "lastApiEnriched": "2026-11-24T04:03:51.524Z"
-  },
-  {
-    "id": "perf_K_브런치콘서트_우_아_한_우리의_아침을_여는_한국음악_11월",
-    "title": "K-브런치콘서트「우.아.한(우리의 아침을 여는 한국음악)」-11월",
-    "image": "https://ticketimage.interpark.com/Play/image/large/26/26000749_p.gif",
-    "date": "2026.11.25 ~ 2026.11.25",
-    "venue": "대전시립연정국악원 작은마당",
-    "link": "https://tickets.interpark.com/goods/26000749",
-    "region": "daejeon",
-    "genre": "classic",
-    "lastApiEnriched": "2026-11-24T04:03:52.459Z"
-  },
-  {
-    "id": "perf_2026_영화의전당_11월_11시_영화음악콘서트_합창으로_듣는_영화음악_부산",
-    "title": "2026 영화의전당 11월 11시 영화음악콘서트 〈합창으로 듣는 영화음악〉 - 부산",
-    "image": "https://ticketimage.interpark.com/Play/image/large/26/26003167_p.gif",
-    "date": "2026.11.25 ~ 2026.11.25",
-    "venue": "영화의전당 하늘연극장",
-    "link": "https://tickets.interpark.com/goods/26003167",
-    "region": "busan",
-    "genre": "classic",
-    "lastApiEnriched": "2026-11-24T04:03:52.458Z"
   },
   {
     "id": "perf_2026_크리스마스_뮤지컬_루돌프의_크리스마스선물_서울_성동",

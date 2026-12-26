@@ -1,28 +1,5 @@
 [
   {
-    "id": "bexco_16845",
-    "title": "2026 부산 직업·평생교육(B-LiFE) 박람회",
-    "venue": "벡스코 제2전시장 4B홀",
-    "venueKey": "벡스코 제2전시장 4B홀",
-    "address": "부산 해운대구 APEC로 55",
-    "lat": 35.1695,
-    "lng": 129.1357,
-    "region": "busan",
-    "date": "2026.11.25 ~ 2026.11.25",
-    "image": "/images/posters/bexco/bexco_16845.webp",
-    "poster": "/images/posters/bexco/bexco_16845.webp",
-    "backupPoster": "/images/posters/bexco/bexco_16845.webp",
-    "link": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=1&&event_seq=16845",
-    "genre": "exhibition",
-    "category": "전시",
-    "price": "상세페이지 참고",
-    "priceDetail": "상세페이지 참고",
-    "contact": "051-740-7300",
-    "website": "https://www.bexco.co.kr/",
-    "source": "bexco",
-    "dataCollectedAt": "2026-11-24T04:22:05.611Z"
-  },
-  {
     "id": "bexco_16842",
     "title": "2026 부산식품박람회 & 2026 부산 유기농.친환경.귀농귀촌박람회",
     "venue": "벡스코 제1전시장 1홀",
