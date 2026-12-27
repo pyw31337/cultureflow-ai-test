@@ -1,37 +1,5 @@
 [
   {
-    "id": "kovo_20261227_블루팡스_vs_우리WON",
-    "title": "[배구] 블루팡스 vs 우리WON",
-    "image": "/images/volleyball_poster.png",
-    "date": "2026-12-27 14:00",
-    "venue": "대전충무체육관",
-    "link": "https://kovo.co.kr/games/v-leagues/schedules?season=022&gender=all&league=201&round=all",
-    "region": "daejeon",
-    "genre": "volleyball",
-    "homeTeam": "블루팡스",
-    "awayTeam": "우리WON",
-    "homeTeamLogo": "https://cdn.kovo.co.kr/emblems/bluefangs.svg",
-    "awayTeamLogo": "https://cdn.kovo.co.kr/emblems/wooriwon.svg",
-    "versusLink": "https://kovo.co.kr/games/v-leagues/versus?season=023&gender=1&league=201&round=3&homeTeam=1002&awayTeam=1009",
-    "highlightsLink": "https://kovo.co.kr/games/v-leagues/result/highlights?gameNo=99&season=023&league=201&gender=1"
-  },
-  {
-    "id": "kovo_20261227_SOOP_SOOPers_vs_힐스테이트",
-    "title": "[배구] SOOP SOOPers vs 힐스테이트",
-    "image": "/images/volleyball_poster.png",
-    "date": "2026-12-27 16:00",
-    "venue": "숲 스타디움",
-    "link": "https://kovo.co.kr/games/v-leagues/schedules?season=022&gender=all&league=201&round=all",
-    "region": "etc",
-    "genre": "volleyball",
-    "homeTeam": "SOOP SOOPers",
-    "awayTeam": "힐스테이트",
-    "homeTeamLogo": "https://cdn.kovo.co.kr/emblems/soopers.svg",
-    "awayTeamLogo": "https://cdn.kovo.co.kr/emblems/hillstate.svg",
-    "versusLink": "https://kovo.co.kr/games/v-leagues/versus?season=023&gender=2&league=201&round=3&homeTeam=2008&awayTeam=2001",
-    "highlightsLink": "https://kovo.co.kr/games/v-leagues/result/highlights?gameNo=100&season=023&league=201&gender=2"
-  },
-  {
     "id": "kovo_20261229_스타즈_vs_점보스",
     "title": "[배구] 스타즈 vs 점보스",
     "image": "/images/volleyball_poster.png",

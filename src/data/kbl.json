@@ -1,47 +1,5 @@
 [
   {
-    "id": "kbl_20261227_서울_SK_vs_울산_현대모비스",
-    "title": "서울 SK vs 울산 현대모비스",
-    "image": "/images/kbl_poster.png",
-    "date": "2026-12-27 14:00",
-    "venue": "잠실학생",
-    "link": "https://www.kbl.or.kr/match/schedule",
-    "region": "seoul",
-    "genre": "basketball",
-    "homeTeam": "서울 SK",
-    "awayTeam": "울산 현대모비스",
-    "homeTeamLogo": "/images/logos/kbl/sk_official.svg",
-    "awayTeamLogo": "/images/logos/kbl/mobis_official.svg"
-  },
-  {
-    "id": "kbl_20261227_대구_한국가스공사_vs_서울_삼성",
-    "title": "대구 한국가스공사 vs 서울 삼성",
-    "image": "/images/kbl_poster.png",
-    "date": "2026-12-27 14:00",
-    "venue": "대구실내체육관",
-    "link": "https://www.kbl.or.kr/match/schedule",
-    "region": "etc",
-    "genre": "basketball",
-    "homeTeam": "대구 한국가스공사",
-    "awayTeam": "서울 삼성",
-    "homeTeamLogo": "/images/logos/kbl/kogas_official.svg",
-    "awayTeamLogo": "/images/logos/kbl/samsung_official.svg"
-  },
-  {
-    "id": "kbl_20261227_창원_LG_vs_고양_소노",
-    "title": "창원 LG vs 고양 소노",
-    "image": "/images/kbl_poster.png",
-    "date": "2026-12-27 16:30",
-    "venue": "창원체육관",
-    "link": "https://www.kbl.or.kr/match/schedule",
-    "region": "etc",
-    "genre": "basketball",
-    "homeTeam": "창원 LG",
-    "awayTeam": "고양 소노",
-    "homeTeamLogo": "/images/logos/kbl/lg_official.svg",
-    "awayTeamLogo": "/images/logos/kbl/sono_official.svg"
-  },
-  {
     "id": "kbl_20261228_원주_DB_vs_수원_KT",
     "title": "원주 DB vs 수원 KT",
     "image": "/images/kbl_poster.png",
