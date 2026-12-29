@@ -1,33 +1,5 @@
 [
   {
-    "id": "kbl_20261229_안양_정관장_vs_창원_LG",
-    "title": "안양 정관장 vs 창원 LG",
-    "image": "/images/kbl_poster.png",
-    "date": "2026-12-29 19:00",
-    "venue": "안양 정관장 아레나",
-    "link": "https://www.kbl.or.kr/match/schedule",
-    "region": "gyeonggi",
-    "genre": "basketball",
-    "homeTeam": "안양 정관장",
-    "awayTeam": "창원 LG",
-    "homeTeamLogo": "/images/logos/kbl/kgc_official.svg",
-    "awayTeamLogo": "/images/logos/kbl/lg_official.svg"
-  },
-  {
-    "id": "kbl_20261229_마카오_호우촌_vs_부산KCC",
-    "title": "마카오 호우촌 vs 부산KCC",
-    "image": "/images/kbl_poster.png",
-    "date": "2026-12-29 21:10",
-    "venue": "미정",
-    "link": "https://www.kbl.or.kr/match/schedule",
-    "region": "etc",
-    "genre": "basketball",
-    "homeTeam": "마카오 호우촌",
-    "awayTeam": "부산KCC",
-    "homeTeamLogo": "/images/logos/kbl/mhc.svg",
-    "awayTeamLogo": "/images/logos/kbl/kcc.svg"
-  },
-  {
     "id": "kbl_20261230_소노_vs_삼성",
     "title": "소노 vs 삼성",
     "image": "/images/kbl_poster.png",

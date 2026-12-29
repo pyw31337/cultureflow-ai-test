@@ -1,37 +1,5 @@
 [
   {
-    "id": "kovo_20261229_스타즈_vs_점보스",
-    "title": "[배구] 스타즈 vs 점보스",
-    "image": "/images/volleyball_poster.png",
-    "date": "2026-12-29 19:00",
-    "venue": "평택이충문화체육관",
-    "link": "https://kovo.co.kr/games/v-leagues/schedules?season=022&gender=all&league=201&round=all",
-    "region": "etc",
-    "genre": "volleyball",
-    "homeTeam": "스타즈",
-    "awayTeam": "점보스",
-    "homeTeamLogo": "https://cdn.kovo.co.kr/emblems/stars.svg",
-    "awayTeamLogo": "https://cdn.kovo.co.kr/emblems/jumbos.svg",
-    "versusLink": "https://kovo.co.kr/games/v-leagues/versus?season=023&gender=1&league=201&round=3&homeTeam=1004&awayTeam=1001",
-    "highlightsLink": "https://kovo.co.kr/games/v-leagues/result/highlights?gameNo=101&season=023&league=201&gender=1"
-  },
-  {
-    "id": "kovo_20261229_GS칼텍스_vs_핑크스파이더스",
-    "title": "[배구] GS칼텍스 vs 핑크스파이더스",
-    "image": "/images/volleyball_poster.png",
-    "date": "2026-12-29 19:00",
-    "venue": "서울장충체육관",
-    "link": "https://kovo.co.kr/games/v-leagues/schedules?season=022&gender=all&league=201&round=all",
-    "region": "seoul",
-    "genre": "volleyball",
-    "homeTeam": "GS칼텍스",
-    "awayTeam": "핑크스파이더스",
-    "homeTeamLogo": "https://cdn.kovo.co.kr/emblems/kixx.svg",
-    "awayTeamLogo": "https://cdn.kovo.co.kr/emblems/pinkspiders.svg",
-    "versusLink": "https://kovo.co.kr/games/v-leagues/versus?season=023&gender=2&league=201&round=3&homeTeam=2005&awayTeam=2004",
-    "highlightsLink": "https://kovo.co.kr/games/v-leagues/result/highlights?gameNo=102&season=023&league=201&gender=2"
-  },
-  {
     "id": "kovo_20261230_VIXTORM_vs_읏맨",
     "title": "[배구] VIXTORM vs 읏맨",
     "image": "/images/volleyball_poster.png",
