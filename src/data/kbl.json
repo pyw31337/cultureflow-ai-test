@@ -1,47 +1,5 @@
 [
   {
-    "id": "kbl_20261230_소노_vs_삼성",
-    "title": "소노 vs 삼성",
-    "image": "/images/kbl_poster.png",
-    "date": "2026-12-30 13:00",
-    "venue": "경희대 선승관",
-    "link": "https://www.kbl.or.kr/match/schedule",
-    "region": "etc",
-    "genre": "basketball",
-    "homeTeam": "소노",
-    "awayTeam": "삼성",
-    "homeTeamLogo": "/images/logos/kbl/sono_official.svg",
-    "awayTeamLogo": "/images/logos/kbl/samsung_official.svg"
-  },
-  {
-    "id": "kbl_20261230_SK_vs_DB",
-    "title": "SK vs DB",
-    "image": "/images/kbl_poster.png",
-    "date": "2026-12-30 15:00",
-    "venue": "경희대 선승관",
-    "link": "https://www.kbl.or.kr/match/schedule",
-    "region": "etc",
-    "genre": "basketball",
-    "homeTeam": "SK",
-    "awayTeam": "DB",
-    "homeTeamLogo": "/images/logos/kbl/sk_official.svg",
-    "awayTeamLogo": "/images/logos/kbl/db_official.svg"
-  },
-  {
-    "id": "kbl_20261230_울산_현대모비스_vs_대구_한국가스공사",
-    "title": "울산 현대모비스 vs 대구 한국가스공사",
-    "image": "/images/kbl_poster.png",
-    "date": "2026-12-30 19:00",
-    "venue": "울산동천",
-    "link": "https://www.kbl.or.kr/match/schedule",
-    "region": "etc",
-    "genre": "basketball",
-    "homeTeam": "울산 현대모비스",
-    "awayTeam": "대구 한국가스공사",
-    "homeTeamLogo": "/images/logos/kbl/mobis_official.svg",
-    "awayTeamLogo": "/images/logos/kbl/kogas_official.svg"
-  },
-  {
     "id": "kbl_20261231_수원_KT_vs_고양_소노",
     "title": "수원 KT vs 고양 소노",
     "image": "/images/kbl_poster.png",

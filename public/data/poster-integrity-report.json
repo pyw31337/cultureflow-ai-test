@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-29T23:44:03.363Z",
+  "checkedAt": "2026-12-30T23:51:21.707Z",
   "policy": "verified-local-poster-or-exclude",
-  "total": 5887,
-  "verified": 5121,
+  "total": 5864,
+  "verified": 5098,
   "unavailable": 766,
   "pending": 0,
   "recoveredFromAlternate": 1,
@@ -27,6 +27,18 @@
       "failure": "http-403"
     },
     {
+      "id": "class_라틴댄스_바차타_신규체험_만원이벤트_1일",
+      "title": "라틴댄스 바차타 신규체험 만원이벤트 [1일]",
+      "source": "remote",
+      "candidates": [
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/7218f42560e242f7bf9273a2601d2f63.jpeg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/bb7ef8948ebd4dc395647e7553a76fa8.jpeg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/c4fbfc2a86aa4566bc9894b613c48b86.jpeg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/f4fccc0f693d4348b52adb138bf5b15b.jpeg"
+      ],
+      "failure": "http-403, http-403, http-403"
+    },
+    {
       "id": "class_오픈이벤트_조화_테라리움만들기",
       "title": "오픈이벤트 조화 테라리움만들기",
       "source": "remote",
@@ -40,64 +52,166 @@
       "failure": "http-403, http-403, http-403"
     },
     {
-      "id": "class_라틴댄스_바차타_신규체험_만원이벤트_1일",
-      "title": "라틴댄스 바차타 신규체험 만원이벤트 [1일]",
+      "id": "class_일요일_아침_온몸으로_호흡하기",
+      "title": "일요일 아침, 온몸으로 호흡하기",
       "source": "remote",
       "candidates": [
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/7218f42560e242f7bf9273a2601d2f63.jpeg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/bb7ef8948ebd4dc395647e7553a76fa8.jpeg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/c4fbfc2a86aa4566bc9894b613c48b86.jpeg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/f4fccc0f693d4348b52adb138bf5b15b.jpeg"
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/8f098e587d384954afc0a2a91dcc944e.jpeg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/880c1d16d7c14a1484d2d3a3c17bcfd4.jpeg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/3847c3a3b13d46f388ceee04295d8905.png",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/358523ac55a243d5b5255ec0ae7bce64.png",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/f80dee03efe14a76a7decf354b28c5bf.jpeg"
       ],
       "failure": "http-403, http-403, http-403"
     },
     {
-      "id": "class_백드롭페이팅_와이어_드로잉_원데이클래스",
-      "title": "백드롭페이팅&와이어 드로잉 원데이클래스",
+      "id": "class_송우리_향수_원데이클래스",
+      "title": "송우리 향수 원데이클래스",
       "source": "remote",
       "candidates": [
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/26546a2c8b104777ab8ab0dc691f66df.jpg"
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/ee6730aac2514d5aa0a6f42f1c2cfeff.jpg"
       ],
       "failure": "http-403"
     },
     {
-      "id": "class_팝아트_페인팅_원데이_클래스",
-      "title": "팝아트 페인팅 원데이 클래스",
+      "id": "class_힙합_팝핀_크럼프_베이직부터_프리스타일까지",
+      "title": "힙합 팝핀 크럼프 베이직부터 프리스타일까지",
       "source": "remote",
       "candidates": [
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/b52b9163e6f84b7ea4d9a161241e5607.jpg"
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/f8261c9497c649cab38550b70e9b8be2.jpeg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/97297f70dfa24452a3325c23499c375e.jpeg"
+      ],
+      "failure": "http-403, http-403"
+    },
+    {
+      "id": "class_달콤한_로투스케이크만들기",
+      "title": "달콤한 로투스케이크만들기",
+      "source": "remote",
+      "candidates": [
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/8b918e56727c4118a5a5be701bcd14c7.jpeg"
       ],
       "failure": "http-403"
     },
     {
-      "id": "class_대구_취미_피아노_레슨",
-      "title": "대구 취미 피아노 레슨",
+      "id": "class_99_9_순은_silver_팔찌만들기_반지대학",
+      "title": "99.9% 순은(silver) 팔찌만들기_반지대학",
       "source": "remote",
       "candidates": [
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/2e2a136cc2504c28a0c725800a02a5cb.png",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/d0aa41dacb144fb597c1ae75ad3e0302.jpeg"
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/c13689ba63704021816460514c2e3324.jpg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/7942620fd1c341daae09879891768c6d.jpg"
       ],
       "failure": "http-403, http-403"
     },
     {
-      "id": "class_광주광역시_꽃다발_클래스",
-      "title": "광주광역시 꽃다발 클래스",
+      "id": "class_실생활에_필요한_세정제_향기소품_만들기",
+      "title": "실생활에 필요한 세정제, 향기소품 만들기",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_취향_저격_나만의_소품_만들기_레진아트",
+      "title": "취향 저격! 나만의 소품 만들기_레진아트",
       "source": "remote",
       "candidates": [
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/8865cd7c2a6d4dc4852462740626ebe9.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/6f19b1c081ee4a46acce994f30da48fe.jpeg"
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/25a19646cfe948aaa0c29913c01abda5.jpg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/b709d8bb3acc4ceca6839491df9b445c.jpg"
       ],
       "failure": "http-403, http-403"
     },
     {
-      "id": "class_한국무용_기본_60분_클래스_2개월_총_8회",
-      "title": "한국무용 기본 60분 클래스 (2개월 총 8회)",
+      "id": "class_부산_합기도_토요_취미부_1개월",
+      "title": "부산 합기도 토요 취미부 [1개월]",
       "source": "remote",
       "candidates": [
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/d0703009059844af99d437e479c44a79.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/1e0ff9ab6623427498f2e0509bcfa069.jpg"
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/7a00c9829fd54b4cbf5a73d9dedfd98e.jpeg"
+      ],
+      "failure": "http-403"
+    },
+    {
+      "id": "class_최상급_프랑스_향료로_나만의_향수_만들기_원데이클래스",
+      "title": "최상급 프랑스 향료로 나만의 향수 만들기 원데이클래스",
+      "source": "remote",
+      "candidates": [
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/fcf7f477cc1c4485adf1833c341013ee.jpg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/ef38deaadcf649baa471284b4a4cef19.jpg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/63cd772d239649649c59ffa0645dd260.jpg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/2e3f8e9b7fbc42b2a72da96dcd4e2f53.jpg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/40bda6da3d614498a6e62457e99803f2.jpg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/b12fe3869f3e47c5b0799125822e9d0d.jpg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/72ebabc6b7ea4c769485aa46147dcebb.jpg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/9ede0a55ada14e63aa2ebfba52f60f96.jpg"
+      ],
+      "failure": "http-403, http-403, http-403"
+    },
+    {
+      "id": "class_댕치킨_치킨무_원데이클래스",
+      "title": "댕치킨&치킨무 원데이클래스",
+      "source": "remote",
+      "candidates": [
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/3250e5802ca94c8caebc79806aa8f228.jpeg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/e11aefd9e6654908a6609097c43c2282.jpeg"
       ],
       "failure": "http-403, http-403"
+    },
+    {
+      "id": "class_너도나도_베이킹_A_Z_제과정규반_2개월",
+      "title": "너도나도 베이킹, A-Z 제과정규반 [2개월]",
+      "source": "remote",
+      "candidates": [
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/fb47ab6c0717435a812734d47d5b93f9.jpeg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/0b0f18fe6b834bc8b704f303da8cbb0b.jpeg"
+      ],
+      "failure": "http-403, http-403"
+    },
+    {
+      "id": "class_우쿨렐레_초급부터_중급_혹은_원데이",
+      "title": "우쿨렐레 초급부터 중급 혹은 원데이",
+      "source": "remote",
+      "candidates": [
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/af22ce0e505f4f7f82a59fde71dfc39b.jpg"
+      ],
+      "failure": "http-403"
+    },
+    {
+      "id": "class_부산_서면_전포사잇길_쌀머핀_콩가루세서미쌀머핀_단호박크림치즈쌀머핀",
+      "title": "부산/서면/전포사잇길☆쌀머핀 ♡콩가루세서미쌀머핀/단호박크림치즈쌀머핀♡",
+      "source": "remote",
+      "candidates": [
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/affac80eacdc42549329b03a07a85dd6.jpg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/13188c9cb4ed46249d168050de8f5e8b.jpg"
+      ],
+      "failure": "http-403, http-403"
+    },
+    {
+      "id": "class_째즈퓨전_무브먼트_1개월",
+      "title": "째즈퓨전 무브먼트 [1개월]",
+      "source": "remote",
+      "candidates": [
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/b0cc18cec83641f38b9c4a4832476c25.jpg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/9c96283fd9ac413ea02e1024f74afd7b.jpg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/fd1f0aee3ea14757a41c02dda6ae5dfb.jpeg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/ef1f54071aae496394e9aa8116519b3a.jpeg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/df5aa6b7f2954cb3aaa1b2f3948e0f5f.jpg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/2fc1e882bbfd408e82f7eaf4ef97685c.jpg"
+      ],
+      "failure": "http-403, http-403, http-403"
+    },
+    {
+      "id": "class_보울_면기_만들기",
+      "title": "보울/면기 만들기",
+      "source": "remote",
+      "candidates": [
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/0f08689677504a2dadec9f4852ab1412.PNG",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/69a9dfc69b2744c3a8b6bb75102a5877.PNG",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/69c3114a42b24c1da10f20724bbf93fe.jpg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/3fa3e424903f4ba69c9a2dcfb3b1d876.jpg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/b5ad61d7427a4cc192ccf299fa80679c.jpeg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/901288875cf5488484245fdf1648d866.jpeg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/67f6b5a1f6034c648dcb9b80f1607081.jpeg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/05cf849933bd4b299a34e64b57d8cfa1.jpg"
+      ],
+      "failure": "http-403, http-403, http-403"
     },
     {
       "id": "class_쌀바통_빼빼로_만들기_원데이_클래스",
@@ -116,6 +230,81 @@
       "failure": "http-403, http-403, http-403"
     },
     {
+      "id": "class_부산전포_쌀파운드2종_소보루쑥팥파운드_초코마블파운드",
+      "title": "부산전포)쌀파운드2종 (소보루쑥팥파운드,초코마블파운드)",
+      "source": "remote",
+      "candidates": [
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/a8e20221a21c471fbc004841100f32f4.jpg"
+      ],
+      "failure": "http-403"
+    },
+    {
+      "id": "class_피아노_원데이_클래스",
+      "title": "피아노 원데이 클래스",
+      "source": "remote",
+      "candidates": [
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/e8bcb91bdf8d4b1ea4a13e9d62df63b9.jpeg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/d0aa41dacb144fb597c1ae75ad3e0302.jpeg"
+      ],
+      "failure": "http-403, http-403"
+    },
+    {
+      "id": "class_나만의_작은_정원_테라리움만들기",
+      "title": "나만의 작은 정원, 테라리움만들기",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_클라리넷_원데이_클래스",
+      "title": "클라리넷 원데이 클래스",
+      "source": "remote",
+      "candidates": [
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/894e45172608478ba0e6d8abfcf614e1.jpeg"
+      ],
+      "failure": "http-403"
+    },
+    {
+      "id": "class_스마트키_케이스_원데이클래스",
+      "title": "스마트키 케이스 원데이클래스",
+      "source": "remote",
+      "candidates": [
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/9c114cb3573a4528abc90d4e7be38015.jpg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/372cf720ea55451aa12005e1834c2641.jpg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/8cb68884984045d6a22ffe14a755b3e2.JPG",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/dd3e5c0b86cb4a66be214d9c87e1211d.JPG",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/985f23f2c8f040bdbbd2bc3f1e31b66c.JPG",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/20f7225db676457eb7e7e9b9501e0141.JPG",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/e7553bb07daa4cb0a43ad7782e86bd34.jpg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/b7e37e7656d142f09f407088031afd15.JPG"
+      ],
+      "failure": "http-403, http-403, http-403"
+    },
+    {
+      "id": "museum_고학년_전용_그리스로마_신화와_세계사를_한번에_그리스로마전_11세이상",
+      "title": "고학년 전용! 그리스로마 신화와 세계사를 한번에 - 그리스로마전(11세이상)",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "museum_숲파티포레의_프라이빗_박물관_숲체험",
+      "title": "숲파티포레의 프라이빗 박물관 숲체험",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_캔버스_아크릴화_원데이클래스",
+      "title": "캔버스 아크릴화 원데이클래스",
+      "source": "remote",
+      "candidates": [
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/6c0320a0fa284ad0981c5a94be5d1cfa.jpeg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/e796658e45574aa686113a57436a5562.jpg"
+      ],
+      "failure": "http-403, http-403"
+    },
+    {
       "id": "class_캘리그라피_머그컵_원데이_클래스",
       "title": "캘리그라피 머그컵 원데이 클래스",
       "source": "remote",
@@ -130,13 +319,78 @@
       "failure": "http-403, http-403, http-403"
     },
     {
-      "id": "class_가죽공예원데이",
-      "title": "가죽공예원데이",
+      "id": "class_마크라메_네트백_이색_취미_원데이_클래스",
+      "title": "마크라메 네트백 이색 취미 원데이 클래스",
       "source": "remote",
       "candidates": [
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/63a5b0d0e42749eca4d50194dd11b6d9.jpg"
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/c53b87892ebf43bc91bf6d6512c71dfd.jpeg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/276cbf96db6d442093289ea71242dabd.jpeg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/d49dd98ee75f4d05906015f50e9bdfaf.png",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/332957ada3d3461d9afa15876d0a2894.png",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/ff618fe10aa6449dbdf2cefd0c4b5ee5.png",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/79235e60beac4623be6681fd5ce2c151.png",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/fe8754f1badb4577b679d86b5f535ce9.png",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/7a2e893e39ac4095af381d4bad8b29e7.png"
+      ],
+      "failure": "http-403, http-403, http-403"
+    },
+    {
+      "id": "class_미니_점토_도넛_키링_마그넷_책갈피_3종_만들기",
+      "title": "미니 점토 도넛+키링/마그넷/책갈피 3종 만들기",
+      "source": "remote",
+      "candidates": [
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/b2b7db1121184d38bc78ff0a50a012f9.jpg"
       ],
       "failure": "http-403"
+    },
+    {
+      "id": "class_부산_전포_맛있는_쌀로_만드는_찰꿀빵_만들기",
+      "title": "부산/전포/ 맛있는 쌀로 만드는 찰꿀빵 만들기",
+      "source": "remote",
+      "candidates": [
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/7f8f4a87dac448069afe3c7330aaab12.jpg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/13188c9cb4ed46249d168050de8f5e8b.jpg"
+      ],
+      "failure": "http-403, http-403"
+    },
+    {
+      "id": "class_앙금플라워케이크_한식디저트_원데이_초급반",
+      "title": "앙금플라워케이크[한식디저트] 원데이 초급반",
+      "source": "remote",
+      "candidates": [
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/6e15efd5796f4dc8b500ef291634f641.jpg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/dff54bd9557646d8b893f84dd2a7ec89.jpg"
+      ],
+      "failure": "http-403, http-403"
+    },
+    {
+      "id": "class_처음_시작하는_이지드럼_원데이클래스",
+      "title": "처음 시작하는 이지드럼 원데이클래스",
+      "source": "remote",
+      "candidates": [
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/f116244de2f74f138cdcf5a5c2364f92.png",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/d45549d6b6a3489f8d66301b3b024763.png"
+      ],
+      "failure": "http-403, http-403"
+    },
+    {
+      "id": "class_하바리움_볼펜_원데이클래스",
+      "title": "하바리움 볼펜 원데이클래스",
+      "source": "remote",
+      "candidates": [
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/bb65068db44a4912bb2c42b4ddbae0f1.jpg"
+      ],
+      "failure": "http-403"
+    },
+    {
+      "id": "class_워드프레스_기초부터_디자인까지_원데이클래스",
+      "title": "워드프레스 기초부터 디자인까지 - 원데이클래스",
+      "source": "remote",
+      "candidates": [
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/9e7faed0f4bf44cdbb3790ab9f1fd052.png",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/c30c4992432047e78cabf68eb4fc125e.jpeg"
+      ],
+      "failure": "http-403, http-403"
     },
     {
       "id": "class_꽃풍선_원데이클래스",
@@ -155,148 +409,223 @@
       "failure": "http-403, http-403, http-403"
     },
     {
-      "id": "class_나만의_작은_정원_테라리움만들기",
-      "title": "나만의 작은 정원, 테라리움만들기",
+      "id": "class_부산_바삭바삭_누룽지빵_클래스_완전jmt_추천",
+      "title": "부산 바삭바삭 누룽지빵 클래스 -완전jmt 추천",
+      "source": "remote",
+      "candidates": [
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/4c4983a9118d4bd798c4b7b665f574f3.jpg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/13188c9cb4ed46249d168050de8f5e8b.jpg"
+      ],
+      "failure": "http-403, http-403"
+    },
+    {
+      "id": "museum_미취학_전용_고려시대_보물찾기_역사탐험대_국립중앙박물관",
+      "title": "미취학 전용! 고려시대 보물찾기 역사탐험대 - 국립중앙박물관",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
     },
     {
-      "id": "class_하루_한_곡으로_우쿨렐레_마스터_하기_초급",
-      "title": "하루 한 곡으로 우쿨렐레 마스터 하기(초급)",
+      "id": "class_전통요가_플라잉요가_힐링요가_원데이_초급_중급_고급",
+      "title": "전통요가 플라잉요가 힐링요가 원데이 (초급/중급/고급)",
       "source": "remote",
       "candidates": [
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/a5824c6195234531ac5868bcc55d87e2.png",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/31dad0cda4a443cf94ad36628cd4e329.png"
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/db7bf8d2bd5b44ef9142938b4a31a4d9.jpg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/a19cc80ed4dd4e8a8fb8379f16b6af97.jpg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/987e31e5ea74436bb0d6ddafe4d9cc1b.jpg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/fc30cde6fb274ae592475df08de47441.jpg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/eaad13f5b30d4e818b526cbf777344ed.jpg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/59ea0fe49108447488a293a6c43bc0be.jpg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/0ee03683067645ebb2eba6825205f2ba.jpg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/f8a3dd4b5ab24ca181458fc48fd38367.jpg"
+      ],
+      "failure": "http-403, http-403, http-403"
+    },
+    {
+      "id": "class_푸어링아트_초급반",
+      "title": "푸어링아트 초급반",
+      "source": "remote",
+      "candidates": [
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/21f51b09acae46a48d3131148812d0a1.jpeg"
+      ],
+      "failure": "http-403"
+    },
+    {
+      "id": "class_그림안에_나타나는_나의_이야기_찾기_미술치료원데이",
+      "title": "그림안에 나타나는 나의 이야기 찾기(미술치료원데이)",
+      "source": "remote",
+      "candidates": [
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/48f732c63fdb44b4917a4f50941272cc.jpeg"
+      ],
+      "failure": "http-403"
+    },
+    {
+      "id": "museum_10_13세_추천_일제강점기부터_민주화운동까지_서대문형무소역사관",
+      "title": "10-13세 추천! 일제강점기부터 민주화운동까지 - 서대문형무소역사관",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_전통배냇저고리_원데이",
+      "title": "전통배냇저고리 원데이",
+      "source": "remote",
+      "candidates": [
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/f5a039e8f963434c84787bb9fe1c1659.jpeg"
+      ],
+      "failure": "http-403"
+    },
+    {
+      "id": "museum_술술_풀리는_궁궐따라_조선_탐험_경복궁_창덕궁_창경궁_덕수궁",
+      "title": "술술 풀리는 궁궐따라 조선 탐험(경복궁, 창덕궁, 창경궁, 덕수궁)",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_피아노_레슨_1개월_30분",
+      "title": "피아노 레슨[1개월 - 30분]",
+      "source": "remote",
+      "candidates": [
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/57a04cd310b74a018d3f88548c2feac4.jpg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/f45b759ea9194d09bdb4281137eeb527.jpg"
       ],
       "failure": "http-403, http-403"
     },
     {
-      "id": "class_성악_보컬_레슨_1개월_50분",
-      "title": "성악/보컬 레슨[1개월 - 50분]",
+      "id": "class_세상에_하나뿐인_나만의_머그컵_만들기_도자기",
+      "title": "세상에 하나뿐인 나만의 머그컵 만들기_도자기",
       "source": "remote",
       "candidates": [
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/5b535c05461c4e5fa8fa35ed602d4e10.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/f45b759ea9194d09bdb4281137eeb527.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/a6cc3701943c40648df00a903fbde99e.jpeg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/57a04cd310b74a018d3f88548c2feac4.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/8c3d14ae6ff44852af5d695c4e674ea0.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/fcfef431314e44249e4c166f3eb5cef0.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/dacc022c7e9340189f9c1ac8b37fcd4b.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/2eca35e6b9d24f3f9b51da7de1f8d0f4.jpg"
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/9ea5438100f541bc94bdca0e5f4394a1.jpeg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/0d42f1c4f5a24437be8a0ba8a16ce718.jpg"
       ],
-      "failure": "http-403, http-403, http-403"
+      "failure": "http-403, http-403"
     },
     {
-      "id": "class_원데이_자이로토닉",
-      "title": "원데이 자이로토닉",
+      "id": "museum_국립중앙박물관_삼국시대_초등저학년_Premium_역사탐험대_Season3",
+      "title": "국립중앙박물관 삼국시대 초등저학년 \"Premium\" 역사탐험대 Season3",
       "source": "remote",
-      "candidates": [
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/da231a85dc964a17bee4a47b36130b90.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/6937e8b8fcd34049b17f6bd7c41e5ef4.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/ad1b4c53cf574741993315da8076e0cc.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/00ba89d8e8e148caa7ccfa2fd9b795e9.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/9c097362672346e6ad154cb378023acc.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/75b6f11b7df9457abb545b2ffb40c760.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/75f5114aca33465abc2f85f9ea2f9d6a.jpg"
-      ],
-      "failure": "http-403, http-403, http-403"
+      "candidates": [],
+      "failure": "no-poster-candidate"
     },
     {
-      "id": "class_당일수령가능한_그림컵만들기",
-      "title": "당일수령가능한 그림컵만들기 !",
+      "id": "class_더위_이기는_타이요리",
+      "title": "더위 이기는 타이요리",
       "source": "remote",
       "candidates": [
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/d61ef9c572bf4e329cbfafb0bde9284c.JPG",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/041b044f3da24366b939fe8a03f140c1.JPG"
+      ],
+      "failure": "http-403"
+    },
+    {
+      "id": "class_유리컵_전사_체험",
+      "title": "유리컵 전사 체험",
+      "source": "remote",
+      "candidates": [
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/df82dc9984b145a2afa71ba04b8971e6.JPG",
         "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/8af56fdcb3a242cea52b948fece5ad62.jpg"
       ],
       "failure": "http-403, http-403"
     },
     {
-      "id": "class_요가공간_요가가_일상이_되는_시작_1회",
-      "title": "요가공간 - 요가가 일상이 되는 시작 (1회)",
-      "source": "remote",
-      "candidates": [
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/391bcad9b89f4c8081d43a5ae03c8787.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/c56a3e1e36cc4925ba5b0616ed9ab7e9.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/d3d47e619d1842598389f33d39dbb090.png",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/b19b0735c07b473fa79f510720c1ac38.png"
-      ],
-      "failure": "http-403, http-403, http-403"
-    },
-    {
-      "id": "class_생화케이크_만들기",
-      "title": "생화케이크 만들기",
-      "source": "remote",
-      "candidates": [
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/3f76de8682064a4eb8d023e35f280910.jpg"
-      ],
-      "failure": "http-403"
-    },
-    {
-      "id": "class_떡카롱_원데이클래스_초급반",
-      "title": "떡카롱 원데이클래스 초급반",
-      "source": "remote",
-      "candidates": [
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/7f30b64b016b421eb22a7d432342a1fd.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/463c76e9a45b40dc9578354fbb0e5ffd.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/42df111c9bb14ecea00ee3c8f96b6dec.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/0671b2ca33e5447fbc0fa2fa683a247a.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/c3fa514626864d26be1c3331325367eb.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/d02213bc85ba4ea0813b2b97f2495b3d.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/898693415d074a7682a325848b9500c8.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/dff54bd9557646d8b893f84dd2a7ec89.jpg"
-      ],
-      "failure": "http-403, http-403, http-403"
-    },
-    {
-      "id": "class_플라워_캔들홀더_티라이트_4구_one_day_class",
-      "title": "플라워 캔들홀더 + 티라이트 4구 one-day class",
-      "source": "remote",
-      "candidates": [
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/a2b0cc33b13f4c529ac7754c18f12d57.jpg"
-      ],
-      "failure": "http-403"
-    },
-    {
-      "id": "class_플라워_원데이_레슨_뿌띠클래스_초중고급반",
-      "title": "플라워 원데이 레슨 / 뿌띠클래스 / 초중고급반",
-      "source": "remote",
-      "candidates": [
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/c952f45d79884a07bd3d60ba8d0e775c.jpeg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/01f135d3ce42489f99b17c631f123990.jpg"
-      ],
-      "failure": "http-403, http-403"
-    },
-    {
-      "id": "class_부산_합기도_토요_취미부_1개월",
-      "title": "부산 합기도 토요 취미부 [1개월]",
-      "source": "remote",
-      "candidates": [
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/7a00c9829fd54b4cbf5a73d9dedfd98e.jpeg"
-      ],
-      "failure": "http-403"
-    },
-    {
-      "id": "class_사막_다육이_테라리움",
-      "title": "사막 다육이 테라리움",
+      "id": "museum_그리스로마_신화_국립중앙박물관_도슨트_투어",
+      "title": "그리스로마 신화 국립중앙박물관 도슨트 투어",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
     },
     {
-      "id": "class_원데이_음성_발성_검사_클래스",
-      "title": "원데이 음성(발성)검사 클래스",
+      "id": "museum_경복궁_역사탐험대_초등_Premium_Season_2_8_13세",
+      "title": "경복궁 역사탐험대 초등 \"Premium\" Season 2 (8-13세)",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_축구_위한_피트니스운동과_축구를함께_신개념축구PT",
+      "title": "축구 위한 피트니스운동과 축구를함께: 신개념축구PT",
       "source": "remote",
       "candidates": [
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/2db341795c954dcfbf3e333a73a7b4ee.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/8cebe826b8e9423981bdbc8d3736c9c9.jpg"
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/134f4d4080254b5ca8eab090f29252e2.jpg"
+      ],
+      "failure": "http-403"
+    },
+    {
+      "id": "museum_아이와_함께_궁궐투어_달빛궁궐_창경궁",
+      "title": "아이와 함께 궁궐투어 달빛궁궐 창경궁",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "museum_초등_수원화성_역사탐험대_수원화성_보고_나만의_성_설계하기_8_13세",
+      "title": "초등 수원화성 역사탐험대 - 수원화성 보고 나만의 성 설계하기 (8-13세)",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "museum_해지고_걷는_달빛_속_아이와함께_창경궁_투어",
+      "title": "해지고 걷는 달빛 속 아이와함께 창경궁 투어",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_수채화_1개월",
+      "title": "수채화 [1개월]",
+      "source": "remote",
+      "candidates": [
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/1947f140faa84b5c980a51f80e24f7e2.jpg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/fcdcccbf939d46798ebd3fdfa0fbaaba.jpeg"
       ],
       "failure": "http-403, http-403"
     },
     {
-      "id": "museum_유럽_문명의_시작_국립중앙박물관_그리스로마_도슨트_어린이_투어_역사체험",
-      "title": "유럽 문명의 시작! 국립중앙박물관 그리스로마 도슨트 어린이 투어 역사체험",
+      "id": "class_나만의_MBTI_향수_핸드크림_만들기",
+      "title": "나만의 MBTI 향수 + 핸드크림 만들기",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_호러틱한_할로윈_아트_4구_컵케이크_원데이_클래스",
+      "title": "호러틱한 할로윈 아트 4구 컵케이크 원데이 클래스",
+      "source": "remote",
+      "candidates": [
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/43ddb659e8a148038ee2c1375272e5aa.jpeg"
+      ],
+      "failure": "http-403"
+    },
+    {
+      "id": "class_일반인도_요리사가_될수있다_속성편_누구나_셰프를_할_수있습니다_1개월",
+      "title": "일반인도 요리사가 될수있다! (속성편) 누구나 셰프를 할 수있습니다! [1개월]",
+      "source": "remote",
+      "candidates": [
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/f62aa190caa44de4a2f03a8b25558a66.jpg"
+      ],
+      "failure": "http-403"
+    },
+    {
+      "id": "museum_초등_고학년_전용_조선시대_보물찾기_역사탐험대_국립중앙박물관",
+      "title": "초등 고학년 전용! 조선시대 보물찾기 역사탐험대 - 국립중앙박물관",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_감성_비누공방_CP_디자인_천연비누_원데이클래스",
+      "title": "감성 비누공방 CP 디자인 천연비누 원데이클래스",
+      "source": "remote",
+      "candidates": [
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/599a2be962b64c81b7f41ed4c6a9d014.jpg"
+      ],
+      "failure": "http-403"
+    },
+    {
+      "id": "museum_국립중앙박물관_선사시대_초등고학년_Premium_역사탐험대_Season3",
+      "title": "국립중앙박물관 선사시대 초등고학년 \"Premium\" 역사탐험대 Season3",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -311,388 +640,20 @@
       "failure": "http-403"
     },
     {
-      "id": "museum_경복궁_역사탐험대_초등_Premium_Season_2_8_13세",
-      "title": "경복궁 역사탐험대 초등 \"Premium\" Season 2 (8-13세)",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "class_떡만들기원데이",
-      "title": "떡만들기원데이",
+      "id": "class_나만의_오브제_그릇_만들기_핸드빌딩_이색_체험",
+      "title": "나만의 오브제 그릇 만들기 (핸드빌딩) 이색 체험",
       "source": "remote",
       "candidates": [
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/e3858391ab7c46bd972c58eb830e863f.jpg"
-      ],
-      "failure": "http-403"
-    },
-    {
-      "id": "class_부산전포_한입치즈케이크_완전강추_jmt",
-      "title": "부산전포)한입치즈케이크 완전강추 jmt",
-      "source": "remote",
-      "candidates": [
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/c0d88c001f274913a50d2f6ce5ace3e1.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/5c338c74363147c08023e7d27110614a.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/13188c9cb4ed46249d168050de8f5e8b.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/cb7c30049fe3457b9a45277673cb34a1.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/03fbe02724254027a9152fbeeede03e2.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/d5f68d2cc3874476af144037151e4936.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/bb8dc834fa4d460398dabddc080e73d9.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/6f01cd37a2194fa1ba614cd381f5dc93.jpg"
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/9102f5fb78ef4493b5cb17fc8d049b16.jpg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/fd83589494544d2bb2458939a92c01d6.jpg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/d5f34de174c84349bfca03ffe453043f.jpg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/70b9b6c797ba40b19c932268274fd75e.png",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/040ff94ea369494f9d689cb6e167f2a2.jpg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/808438b4a6a84a5d925011596e0759f3.jpg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/9b06202ea8f84731bae56c75b24d14e2.jpg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/9576d06de6434d2881cbc9af363ab4a0.jpg"
       ],
       "failure": "http-403, http-403, http-403"
-    },
-    {
-      "id": "class_플랩_카드지갑_원데이클래스",
-      "title": "플랩 카드지갑 원데이클래스",
-      "source": "remote",
-      "candidates": [
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/aa1baf9161b2475eb66c46b6e1ad52e8.JPG",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/e7553bb07daa4cb0a43ad7782e86bd34.jpg"
-      ],
-      "failure": "http-403, http-403"
-    },
-    {
-      "id": "class_우디쌤과_함께하는_유행댄스_릴스_틱톡_댄스배우기",
-      "title": "우디쌤과 함께하는 유행댄스(릴스.틱톡)댄스배우기",
-      "source": "remote",
-      "candidates": [
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/9beecdb29c7f4114b997ed862e691219.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/008c45b53a474faca87978cda4abeb8b.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/b0a7d32e07074f0eb6bbf726d92064b4.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/cd085af5c2ac48938c304dbbe2e29f1e.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/d82e657f459846d7aad25480cfbcabad.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/426cb297dedf4d578d0b57aa193b38a2.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/8bdfdb1dbb984b42972f8ea494039fbc.jpg"
-      ],
-      "failure": "http-403, http-403, http-403"
-    },
-    {
-      "id": "class_호러틱한_할로윈_아트_4구_컵케이크_원데이_클래스",
-      "title": "호러틱한 할로윈 아트 4구 컵케이크 원데이 클래스",
-      "source": "remote",
-      "candidates": [
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/43ddb659e8a148038ee2c1375272e5aa.jpeg"
-      ],
-      "failure": "http-403"
-    },
-    {
-      "id": "class_우쿨렐레_초급부터_중급_혹은_원데이",
-      "title": "우쿨렐레 초급부터 중급 혹은 원데이",
-      "source": "remote",
-      "candidates": [
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/af22ce0e505f4f7f82a59fde71dfc39b.jpg"
-      ],
-      "failure": "http-403"
-    },
-    {
-      "id": "class_아메리카요가_석계점_플라잉_요가_일일_체험권",
-      "title": "아메리카요가 석계점 플라잉 요가 일일 체험권",
-      "source": "remote",
-      "candidates": [
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/463b05d840ec4ea9b2ac2a7dc8a58e9a.jpg"
-      ],
-      "failure": "http-403"
-    },
-    {
-      "id": "class_보컬핏_스튜디오_발성훈련_보컬스타일",
-      "title": "보컬핏 스튜디오 (발성훈련,보컬스타일)",
-      "source": "remote",
-      "candidates": [
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/1ec8f321982d4ba49948c041e9ebecf8.jpeg"
-      ],
-      "failure": "http-403"
-    },
-    {
-      "id": "museum_그리스로마_신화_국립중앙박물관_도슨트_투어",
-      "title": "그리스로마 신화 국립중앙박물관 도슨트 투어",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "class_부산_보자기아트_원데이_클래스",
-      "title": "부산 보자기아트 원데이 클래스",
-      "source": "remote",
-      "candidates": [
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/a7d3fdd7e7324a218b314ee135dc5a90.jpg"
-      ],
-      "failure": "http-403"
-    },
-    {
-      "id": "class_불고기베이크_만들기_원데이_클래스",
-      "title": "불고기베이크 만들기 원데이 클래스",
-      "source": "remote",
-      "candidates": [
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/a737e55e03914a979c031e0ea9164fb8.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/13188c9cb4ed46249d168050de8f5e8b.jpg"
-      ],
-      "failure": "http-403, http-403"
-    },
-    {
-      "id": "class_일산_화정_소이캔들_Flower_Soy_Candle",
-      "title": "일산, 화정) 소이캔들(Flower Soy Candle)",
-      "source": "remote",
-      "candidates": [
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/2de445c1a5dd43978ef5b6e63601f8a7.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/fa8e248c98e2447eb3c822a2c08055bd.jpg"
-      ],
-      "failure": "http-403, http-403"
-    },
-    {
-      "id": "museum_아이와함께_서대문형무소_투어로_만나는_일제강점기_이야기",
-      "title": "아이와함께 - 서대문형무소 투어로 만나는 일제강점기 이야기",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "class_원데이_댄스_배우기_K_POP_스트릿댄스_춤_맛집",
-      "title": "원데이 댄스 배우기/K-POP&스트릿댄스 춤 맛집!!!",
-      "source": "remote",
-      "candidates": [
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/099ebda62a2c4bd4b17f23f98a34b545.JPG",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/df415e31e81c4c83a29f32e545d9c6fd.jpg"
-      ],
-      "failure": "http-403, http-403"
-    },
-    {
-      "id": "museum_서울역사박물관_어린이_초등_한국사_역사체험",
-      "title": "서울역사박물관 어린이 초등 한국사 역사체험",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "class_카페감성_인테리어_식물_중형화분_가드닝",
-      "title": "카페감성 인테리어 식물 중형화분 가드닝",
-      "source": "remote",
-      "candidates": [
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/c1d6d225856f4c4ba1a6c9c6454ec02e.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/8024da0ebb064a1d9883825064da6daa.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/2466afc6456348aead1a7764a9decb0b.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/a295fd2ed1274fafada86604b297f1f6.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/a220f11577744d6f8ee85617eced2b9e.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/3b25bbae42394b339ada3e9b28311e0b.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/5556f3400c8344a499fa9656ac79167d.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/735e0d27d34d41b2b1f1087a2423f935.jpg"
-      ],
-      "failure": "http-403, http-403, http-403"
-    },
-    {
-      "id": "class_성인_원형_or_캐릭터_마카롱_클래스",
-      "title": "성인 / 원형 or 캐릭터 마카롱 클래스",
-      "source": "remote",
-      "candidates": [
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/68a8346ac9cb44d785f9e057b35dc605.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/3c029d9c9e8e42d08a1636b3ff8cb0ff.jpg"
-      ],
-      "failure": "http-403, http-403"
-    },
-    {
-      "id": "museum_화폐박물관_시즌2_미취학_경제탐험대_화폐경제로_배우는_수감각",
-      "title": "화폐박물관 시즌2 미취학 경제탐험대 - 화폐경제로 배우는 수감각",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "museum_세계사시리즈_2탄_국립세계문자박물관에서_역사탐험_떠나요",
-      "title": "세계사시리즈 2탄! 국립세계문자박물관에서 역사탐험 떠나요",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "class_그림안에_나타나는_나의_이야기_찾기_미술치료원데이",
-      "title": "그림안에 나타나는 나의 이야기 찾기(미술치료원데이)",
-      "source": "remote",
-      "candidates": [
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/48f732c63fdb44b4917a4f50941272cc.jpeg"
-      ],
-      "failure": "http-403"
-    },
-    {
-      "id": "class_처음_시작하는_이지드럼_원데이클래스",
-      "title": "처음 시작하는 이지드럼 원데이클래스",
-      "source": "remote",
-      "candidates": [
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/f116244de2f74f138cdcf5a5c2364f92.png",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/d45549d6b6a3489f8d66301b3b024763.png"
-      ],
-      "failure": "http-403, http-403"
-    },
-    {
-      "id": "class_JM아카데미_골프_3개월_수강권",
-      "title": "JM아카데미 골프 3개월 수강권",
-      "source": "remote",
-      "candidates": [
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/16bafa315a404bd3909ce0cf034ce42f.jpg"
-      ],
-      "failure": "http-403"
-    },
-    {
-      "id": "class_드럼_및_타악기_원데이",
-      "title": "드럼 및 타악기 원데이",
-      "source": "remote",
-      "candidates": [
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/7af4681433cf4afa92c783b2fc6d53b4.jpg"
-      ],
-      "failure": "http-403"
-    },
-    {
-      "id": "museum_경복궁_역사체험_가족여행_도슨트_투어",
-      "title": "경복궁 역사체험 가족여행 도슨트 투어",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "class_99_9_순은_silver_팔찌만들기_반지대학",
-      "title": "99.9% 순은(silver) 팔찌만들기_반지대학",
-      "source": "remote",
-      "candidates": [
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/c13689ba63704021816460514c2e3324.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/7942620fd1c341daae09879891768c6d.jpg"
-      ],
-      "failure": "http-403, http-403"
-    },
-    {
-      "id": "museum_가족과_함께_최고의_박물관_역사_도슨트",
-      "title": "가족과 함께! 최고의 박물관 역사 도슨트",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "class_부산성인피아노_부산피아노_사상피아노_주례피아노_사상음악학원_주례음악학원_1개월",
-      "title": "부산성인피아노/부산피아노/사상피아노/주례피아노/사상음악학원/주례음악학원 [1개월]",
-      "source": "remote",
-      "candidates": [
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/f45db64e3f1f4b13b8ab4f982ed87b60.jpeg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/88b3a629551f49e281a0090577a574db.jpeg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/6e425b156a9240d3ab7138298805bfa9.jpeg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/7eb936a14332422f8d7b12051455c0bf.jpeg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/7e14e58a6c6e4634a307a7ed38863d01.jpeg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/4b25caf6af0041a7b16d683ec7145b4a.jpeg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/0c14420ead19417fb2807e8256771728.jpeg"
-      ],
-      "failure": "http-403, http-403, http-403"
-    },
-    {
-      "id": "class_인천_보컬_1_1_원데이클래스_선학역",
-      "title": "인천 보컬 1:1 원데이클래스 (선학역)",
-      "source": "remote",
-      "candidates": [
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/239698ffaf24412584e2fc8a3a7bd9d0.jpg"
-      ],
-      "failure": "http-403"
-    },
-    {
-      "id": "museum_국립중앙박물관_초등_한국사_4회_특강_역사_도슨트_체험_짱짱하게",
-      "title": "국립중앙박물관 초등 한국사 4회 특강 역사 도슨트 체험 짱짱하게!!",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "class_디즈니_인형케이크",
-      "title": "디즈니 인형케이크",
-      "source": "remote",
-      "candidates": [
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/7cdd10150d23446aa9ba581f7dfbdf16.jpg"
-      ],
-      "failure": "http-403"
-    },
-    {
-      "id": "class_감성_비누공방_CP_디자인_천연비누_원데이클래스",
-      "title": "감성 비누공방 CP 디자인 천연비누 원데이클래스",
-      "source": "remote",
-      "candidates": [
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/599a2be962b64c81b7f41ed4c6a9d014.jpg"
-      ],
-      "failure": "http-403"
-    },
-    {
-      "id": "class_앙금플라워케이크정규반모집_1개월",
-      "title": "앙금플라워케이크정규반모집 [1개월]",
-      "source": "remote",
-      "candidates": [
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/bb8f18b2f5cf4d6e9f11ce89787dc9bc.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/88a57826f26249a9a3d5934ec9f16d91.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/0cf06480e7fe40b99c4f48b3fae2ff74.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/a46bee4bf66545ecac1bbb90b1c77987.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/7620d1249a6842db940935abeee43caa.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/d9500a15400148d7abea29628aa22abb.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/6eef252e2016453fb2eeb8574c477c63.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/56fb84bf8b6e442ea3d440902d624ef0.jpg"
-      ],
-      "failure": "http-403, http-403, http-403"
-    },
-    {
-      "id": "class_힙합_팝핀_크럼프_베이직부터_프리스타일까지",
-      "title": "힙합 팝핀 크럼프 베이직부터 프리스타일까지",
-      "source": "remote",
-      "candidates": [
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/f8261c9497c649cab38550b70e9b8be2.jpeg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/97297f70dfa24452a3325c23499c375e.jpeg"
-      ],
-      "failure": "http-403, http-403"
-    },
-    {
-      "id": "museum_국립중앙박물관_초등저학년_4회_완성_보물찾기_역사탐험대_선사_조선",
-      "title": "국립중앙박물관 초등저학년 4회 완성 보물찾기 역사탐험대 (선사~조선)",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "class_워드프레스_3시간_속성_마스터하기_원데이클래스",
-      "title": "워드프레스 3시간 속성 마스터하기 - 원데이클래스",
-      "source": "remote",
-      "candidates": [
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/9bda86e68889476aba996dfb5e33ded8.jpg"
-      ],
-      "failure": "http-403"
-    },
-    {
-      "id": "museum_핵심을_콕콕_집어주는_전쟁기념관_6_25_전쟁",
-      "title": "핵심을 콕콕 집어주는 전쟁기념관 6.25 전쟁",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "class_보이즈인더후드_스케이트보드_파크",
-      "title": "보이즈인더후드 스케이트보드 파크",
-      "source": "remote",
-      "candidates": [
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/817f26cc56b44b6590e4d20051d5eb09.jpg"
-      ],
-      "failure": "http-403"
-    },
-    {
-      "id": "class_소보루_크림_치즈브라우니_쌀빵_만들기_베이킹_원데이_클래스",
-      "title": "소보루 크림 치즈브라우니 쌀빵 만들기 베이킹 원데이 클래스",
-      "source": "remote",
-      "candidates": [
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/e3aefa8566984316a8daea8860edfa4a.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/03bf383d57a4479b8723f8c7625956ca.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/3547605f76e4437383ebf3a28abe7d44.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/bd1babc4b1004d9cbbcfac28c43b64bb.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/ee37a6572e0a460c914ad9818ad5b4c6.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/4270b1a4da834064936f9982f3116432.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/13188c9cb4ed46249d168050de8f5e8b.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/efc2d40060f4448a9148adfe77ce58d3.jpg"
-      ],
-      "failure": "http-403, http-403, http-403"
-    },
-    {
-      "id": "museum_예비초_우리_역사_맛보기_2회_완성_국립중앙박물관",
-      "title": "예비초 우리 역사 맛보기 2회 완성 - 국립중앙박물관",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
     },
     {
       "id": "class_케이팝댄스부터_스트릿댄스까지_댄스의_모든_것",
@@ -705,155 +666,116 @@
       "failure": "http-403, http-403"
     },
     {
-      "id": "museum_국립중앙박물관_그리스로마전_어린이_체험학습_역사_도슨트",
-      "title": "국립중앙박물관 그리스로마전 어린이 체험학습 역사 도슨트",
+      "id": "museum_핵심을_콕콕_집어주는_전쟁기념관_6_25_전쟁",
+      "title": "핵심을 콕콕 집어주는 전쟁기념관 6.25 전쟁",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
     },
     {
-      "id": "class_축가_취미반_전문가반_보컬개인레슨",
-      "title": "축가.취미반,전문가반 보컬개인레슨",
+      "id": "class_30초_쌀파운드_원데이_베이킹_클래스",
+      "title": "30초 쌀파운드 원데이 베이킹 클래스",
       "source": "remote",
       "candidates": [
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/c999acbd2a72456291abee761ba757d0.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/819aa4e9994d41d19ab6a952e18d9d08.jpg"
-      ],
-      "failure": "http-403, http-403"
-    },
-    {
-      "id": "museum_공쌤과_국립경주박물관_분황사_나들이_갈_사람_손",
-      "title": "공쌤과 국립경주박물관, 분황사 나들이 갈 사람 손!",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "class_꽃으로_만드는_쁘띠플라워조각케익",
-      "title": "꽃으로 만드는 쁘띠플라워조각케익",
-      "source": "remote",
-      "candidates": [
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/a01c15d4c9a544df95de3cf12d2b27b0.jpg"
-      ],
-      "failure": "http-403"
-    },
-    {
-      "id": "class_나만의_향_만들기_MY_ONLY_FRAGRANCE",
-      "title": "나만의 향 만들기(MY ONLY FRAGRANCE)",
-      "source": "remote",
-      "candidates": [
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/3426733866d945d2b92373e04bda66fb.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/f09e3a3112bd4269ad1fc985d1f8fb8d.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/75acd5258358415bb68cfb313e9e4652.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/3d41aee9719a443fbfeff3f360076145.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/9c11158ca7094191aaa82886bd740bfd.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/e68ee64ac8ba4eafb665a83c6d375f1c.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/7c5c12e9368e44f991ce24884f70bb0e.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/d1dfe71b37c44aa0bff4f79168b63715.jpg"
-      ],
-      "failure": "http-403, http-403, http-403"
-    },
-    {
-      "id": "class_원데이클래스_캔들만들기",
-      "title": "원데이클래스 캔들만들기",
-      "source": "remote",
-      "candidates": [
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/fc56288d4acc4ec8ad5759ea40f13604.jpg"
-      ],
-      "failure": "http-403"
-    },
-    {
-      "id": "class_물레_원데이클래스_빙글빙글_돌아가는_물레_체험",
-      "title": "물레 원데이클래스 / 빙글빙글 돌아가는 물레 체험",
-      "source": "remote",
-      "candidates": [
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/9e1d4866c91f438283ca2ecf40818494.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/c238de2f826c430fbf64bbdecbd99904.jpg"
-      ],
-      "failure": "http-403, http-403"
-    },
-    {
-      "id": "class_부산_해동검도_수련",
-      "title": "부산 해동검도 수련",
-      "source": "remote",
-      "candidates": [
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/f422f8bc071441dea2db8cd9232f7b85.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/4e9f8c16478444e689bca37bf5f42c7a.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/2acc991874c144daa1229fe2729296d1.gif"
-      ],
-      "failure": "http-403, http-403, http-403"
-    },
-    {
-      "id": "museum_그리스로마_신화와_별자리를_한번에_알아보는_시간_8_10세",
-      "title": "그리스로마 신화와 별자리를 한번에 알아보는 시간! - (8 -10세)",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "class_송우리_향수_원데이클래스",
-      "title": "송우리 향수 원데이클래스",
-      "source": "remote",
-      "candidates": [
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/ee6730aac2514d5aa0a6f42f1c2cfeff.jpg"
-      ],
-      "failure": "http-403"
-    },
-    {
-      "id": "class_앙금플라워_떡케이크_만들기_원데이_클래스",
-      "title": "앙금플라워 떡케이크 만들기 원데이 클래스",
-      "source": "remote",
-      "candidates": [
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/0c9164c5addd418993652d6d1d333342.jpg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/c659fd390690468f9bbeccff92fe7428.jpg",
         "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/13188c9cb4ed46249d168050de8f5e8b.jpg"
       ],
       "failure": "http-403, http-403"
     },
     {
-      "id": "museum_6_8세_추천_대한독립만세_우리도_함께_외쳐봐요_서대문형무소역사관",
-      "title": "6-8세 추천! 대한독립만세! 우리도 함께 외쳐봐요! - 서대문형무소역사관",
+      "id": "museum_국립중앙박물관_그리스로마_초등_세계사_특강",
+      "title": "국립중앙박물관 그리스로마 초등 세계사 특강",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
     },
     {
-      "id": "class_머그컵_11온스_만들기",
-      "title": "머그컵 (11온스) 만들기",
-      "source": "remote",
-      "candidates": [
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/96cd15f440374037b8541766cc17d6fb.PNG",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/89aa76654c4047cb8f2cd0d693a5d633.PNG",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/5f02219b111c4d8c80c6b2f9d9c1468d.PNG",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/3fa3e424903f4ba69c9a2dcfb3b1d876.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/b5ad61d7427a4cc192ccf299fa80679c.jpeg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/901288875cf5488484245fdf1648d866.jpeg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/67f6b5a1f6034c648dcb9b80f1607081.jpeg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/05cf849933bd4b299a34e64b57d8cfa1.jpg"
-      ],
-      "failure": "http-403, http-403, http-403"
-    },
-    {
-      "id": "class_퐁당_쌀빵_2종_만들기_베이킹_원데이_클래스",
-      "title": "퐁당 쌀빵 2종 만들기 베이킹 원데이 클래스",
-      "source": "remote",
-      "candidates": [
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/392012d129af486189033cc23251e265.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/9c45211f89214acaac717406ea96e1b4.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/26b4caf09eda4ffe8ce5a8122480c5ac.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/b5f829d879444cb4af40fc03b1299682.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/2e3e1f61e9794bf285a80d617d672f02.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/13188c9cb4ed46249d168050de8f5e8b.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/eb4391d5921940bd8b89eaefbf6e4418.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/33930c14972343fb81a3dc0d017702fb.jpg"
-      ],
-      "failure": "http-403, http-403, http-403"
-    },
-    {
-      "id": "museum_역사랑_친구_되는_경복궁_미션_투어",
-      "title": "역사랑 친구 되는 경복궁 미션 투어",
+      "id": "museum_국립민속박물관_세계유산_초등고학년_역사탐험대_세계에서_인정받은_민속_문화",
+      "title": "국립민속박물관 세계유산 초등고학년 역사탐험대! 세계에서 인정받은 민속 문화",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_미니도넛_원데이클래스",
+      "title": "미니도넛 원데이클래스",
+      "source": "remote",
+      "candidates": [
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/cac31e7478174b13af92b8b524c74e17.jpeg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/0e51e68b69a64a5b9d9b26487c0b7ccd.jpeg"
+      ],
+      "failure": "http-403, http-403"
+    },
+    {
+      "id": "class_아크릴화_1개월_총4회",
+      "title": "아크릴화[1개월/총4회]",
+      "source": "remote",
+      "candidates": [
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/a1fed1e2fdff4ef095d7fd65c53763ec.jpg"
+      ],
+      "failure": "http-403"
+    },
+    {
+      "id": "class_해금_배우기_1개월",
+      "title": "해금 배우기 [1개월]",
+      "source": "remote",
+      "candidates": [
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/b14d8418ac3d4cf7b2cab62dab0e95d1.jpeg"
+      ],
+      "failure": "http-403"
+    },
+    {
+      "id": "class_미니미_귀여운_선인장캔들만들기_2ea_원데이_클래스",
+      "title": "미니미 귀여운 선인장캔들만들기 2ea 원데이 클래스",
+      "source": "remote",
+      "candidates": [
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/624f1d62292a4904b85f0547c275e2c3.JPG",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/0e8ba69587da4039bd7c842a1641830c.JPG"
+      ],
+      "failure": "http-403, http-403"
+    },
+    {
+      "id": "museum_궁궐_도슨트_역사_투어_가족과_함께_창경궁",
+      "title": "궁궐 도슨트 역사 투어, 가족과 함께 창경궁!",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "museum_2026년_1학년을_위한_쉬운_한국사_국립중앙박물관_역사_도슨트_투어",
+      "title": "2026년 1학년을 위한 쉬운 한국사, 국립중앙박물관 역사 도슨트 투어",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_강릉에서_4시간만에_뚝_딱_레진공예자격증_원데이클래스",
+      "title": "강릉에서 4시간만에 뚝!딱! 레진공예자격증 원데이클래스",
+      "source": "remote",
+      "candidates": [
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/e3b83b66dc3244bf87b2ab97807e8b82.jpg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/d5d19eeeb4044ee086ffd84927a4be2e.jpg"
+      ],
+      "failure": "http-403, http-403"
+    },
+    {
+      "id": "class_앙금플라워쿠키_쁘띠너트_타르트_2종_만들기_원데이_클래스",
+      "title": "앙금플라워쿠키+쁘띠너트 타르트 2종 만들기 원데이 클래스",
+      "source": "remote",
+      "candidates": [
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/7af8e7b1db204bc4bfa5ce009921b010.jpg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/13188c9cb4ed46249d168050de8f5e8b.jpg"
+      ],
+      "failure": "http-403, http-403"
+    },
+    {
+      "id": "class_퍼포먼스_미술",
+      "title": "퍼포먼스 미술",
+      "source": "remote",
+      "candidates": [
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/c8a4b3793bc4476b9cb88b67809eaa0f.jpg"
+      ],
+      "failure": "http-403"
     },
     {
       "id": "perf_서도호_서울_국립현대미술관_서울관_20260828",
@@ -865,44 +787,59 @@
       "failure": "Input buffer contains unsupported image format"
     },
     {
-      "id": "class_우리만의_팔찌_만들기_원데이_커플_우정_클래스",
-      "title": "우리만의 팔찌 만들기 (원데이 커플/우정 클래스)",
+      "id": "museum_가족과_함께_최고의_박물관_역사_도슨트",
+      "title": "가족과 함께! 최고의 박물관 역사 도슨트",
       "source": "remote",
-      "candidates": [
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/eda1182a57ce45438f192a35c5a89a97.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/5c04e7014f184d92ac9ec85fc62a76a8.jpg"
-      ],
-      "failure": "http-403, http-403"
+      "candidates": [],
+      "failure": "no-poster-candidate"
     },
     {
-      "id": "class_원데이_반려동물_목걸이_펫_클래스",
-      "title": "원데이 반려동물 목걸이 펫 클래스",
+      "id": "class_커플_데이트로_강추_상상_쿠키클레이_만들기",
+      "title": "커플 데이트로 강추! 상상 쿠키클레이 만들기",
       "source": "remote",
       "candidates": [
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/d457db8108404aedb1312a1ccbb90a80.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/cea9da80f9014e4a9834c1c33ca0611b.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/35806b0c6c824d9a9db9f416042b1e00.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/5c04e7014f184d92ac9ec85fc62a76a8.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/be85934af35d402cb9f7cd0f820bc109.jpeg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/823c575196c44e1aab252599d01d7577.png",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/a1531e132de049128d7ee7a7222af294.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/eda1182a57ce45438f192a35c5a89a97.jpg"
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/649c76338de1402d8030c022f0a76a8b.jpg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/78f72047f3d348a58c581ffbf7667871.jpg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/9f1a3ce673844ee1af15460233836592.jpg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/3ee347c9aff64f3a8cd1b1a6490c8095.jpg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/0ca0ea1eacf349d4a66b3f140bf26e8d.jpg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/f99012bafb0c48a1a27c7b6e528a5ab8.jpg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/9d2fd145c02040919933fe1b715e82ec.jpg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/bfae716a20aa4884bfee393961953216.jpg"
       ],
       "failure": "http-403, http-403, http-403"
     },
     {
-      "id": "class_내가_만드는_두송이_꽃풍선_클래스_이색_취미",
-      "title": "내가 만드는 두송이 꽃풍선 클래스 이색 취미",
+      "id": "class_기타_개인레슨_1개월",
+      "title": "기타 개인레슨!! [1개월]",
       "source": "remote",
       "candidates": [
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/03a61be6a2b84b719148d06f81ef1eba.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/6ac47313348749c1a298b74771d9827a.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/a1f8b252e2c14085bca8e614de7a9e4d.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/b4c6d9e137dd45059026cef254bfc880.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/2d3812514b3d4940be35920aa1b26489.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/5cf511b35f944959a9e2be45bafc9156.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/c84141200f504bd684bf37ff4120d2ed.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/7dd277eda0fd48a68e589c8c4fc20933.jpg"
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/bb8909c2f3034c42acb11e1604bac400.jpg"
+      ],
+      "failure": "http-403"
+    },
+    {
+      "id": "class_강아지_넥스카프_만들기_원데이클래스_이색_클래스",
+      "title": "강아지 넥스카프 만들기 원데이클래스 이색 클래스",
+      "source": "remote",
+      "candidates": [
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/ab8a1811079e430cbdc2c3ac517e69cd.jpg"
+      ],
+      "failure": "http-403"
+    },
+    {
+      "id": "class_떡_빵_원데이_초급반",
+      "title": "떡&빵 원데이 초급반",
+      "source": "remote",
+      "candidates": [
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/08c1d71d9ace4b7a902f9818cd7524af.jpg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/a51b2617707e48488b8817a80e4fec13.jpg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/333c675f9f7f41fbb9c360194e24e984.jpg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/6bfedc2b0bb043e5b60f9f194ada7524.jpg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/639e8baafb354c8085038ea941f5f8e3.jpg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/0885c3fcec79459f9d032ca65fe72cf0.jpg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/f8dc98e6ca844f2a8bd5442564a5b59e.jpg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/a8790605d9e34178925e658be737c7c2.jpg"
       ],
       "failure": "http-403, http-403, http-403"
     },
@@ -914,30 +851,34 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "museum_항공과학탐험대_초등_국립항공박물관에서_항공기의_원리를_탐험해요",
-      "title": "항공과학탐험대 초등! 국립항공박물관에서 항공기의 원리를 탐험해요!",
+      "id": "class_통기타_우쿨렐레_초보_대환영_재밋게_배워보아요",
+      "title": "통기타&우쿨렐레 초보 대환영 재밋게 배워보아요",
+      "source": "remote",
+      "candidates": [
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/c3b6e84544ab43a09b4b1cb9811bc48b.jpeg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/5b3951c39f8548c482e658b929071fdf.jpeg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/65d8b2664e7d47d6aeeb77853bd256de.jpeg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/e2f28dae1b744b78857761d1b8eee933.jpeg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/bd872b709456487a979ea1dc723aec16.jpeg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/7f58573fbced473aaffe69044becbbe2.jpeg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/748b930762f9481c83e90cbf62d47626.jpeg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/cf031a834b4543678a4054321005c6ef.jpeg"
+      ],
+      "failure": "http-403, http-403, http-403"
+    },
+    {
+      "id": "museum_6_8세_추천_엄마_국회의원이_뭐에요_국회박물관",
+      "title": "6-8세 추천! 엄마, 국회의원이 뭐에요? - 국회박물관",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
     },
     {
-      "id": "class_1_1_필라테스_12회_이용권",
-      "title": "1:1 필라테스 12회 이용권",
+      "id": "museum_국립중앙박물관_삼국시대_초등고학년_Premium_역사탐험대_Season3",
+      "title": "국립중앙박물관 삼국시대 초등고학년 \"Premium\" 역사탐험대 Season3",
       "source": "remote",
-      "candidates": [
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/4ab48608cc8044a5bb69d73f381617e6.jpg"
-      ],
-      "failure": "http-403"
-    },
-    {
-      "id": "class_추상화_원데이_클래스",
-      "title": "추상화 원데이 클래스",
-      "source": "remote",
-      "candidates": [
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/b3dfc541709d4692a08d43851d371695.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/d74b46dce5274fddb5c34c54c5549614.jpg"
-      ],
-      "failure": "http-403, http-403"
+      "candidates": [],
+      "failure": "no-poster-candidate"
     },
     {
       "id": "perf_SeMA_공용공간_프로젝트_영원히_교차하는_춤_서울_서울시립미술관_20250813",
@@ -949,8 +890,33 @@
       "failure": "Input buffer contains unsupported image format"
     },
     {
-      "id": "museum_국립항공박물관_도슨트_투어",
-      "title": "국립항공박물관 도슨트 투어",
+      "id": "class_부산_쌀코코넛칩쿠키_2종_80개",
+      "title": "부산 쌀코코넛칩쿠키 2종-80개",
+      "source": "remote",
+      "candidates": [
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/93804b042e21477aab0742ddb5962fbf.jpg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/4bc82b1c9e154efb80741985424624c5.jpg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/56a007ccecb0408cb571ed9ae6ecae5c.jpg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/13188c9cb4ed46249d168050de8f5e8b.jpg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/d6c3c4042ed24f18938f850ec80caa88.jpg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/03fbe02724254027a9152fbeeede03e2.jpg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/d5f68d2cc3874476af144037151e4936.jpg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/bb8dc834fa4d460398dabddc080e73d9.jpg"
+      ],
+      "failure": "http-403, http-403, http-403"
+    },
+    {
+      "id": "class_캐릭터_페인팅_원데이_클래스",
+      "title": "캐릭터 페인팅 원데이 클래스",
+      "source": "remote",
+      "candidates": [
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/cfb296ca73b2401db1b13c1763d6dda3.JPG"
+      ],
+      "failure": "http-403"
+    },
+    {
+      "id": "museum_허준박물관_의학탐험대_미취학_전용_밥이_왜_보약이_되는지_알아보러가요",
+      "title": "허준박물관 의학탐험대 미취학 전용! 밥이 왜 보약이 되는지 알아보러가요!",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -963,43 +929,62 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "museum_허준박물관_의학탐험대_미취학_전용_밥이_왜_보약이_되는지_알아보러가요",
-      "title": "허준박물관 의학탐험대 미취학 전용! 밥이 왜 보약이 되는지 알아보러가요!",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "museum_경복궁으로_떠나는_조선_한국사_초등_역사체험",
-      "title": "경복궁으로 떠나는 조선 한국사 초등 역사체험",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "class_강아지_넥스카프_만들기_원데이클래스_이색_클래스",
-      "title": "강아지 넥스카프 만들기 원데이클래스 이색 클래스",
+      "id": "class_성인_케이크_클래스",
+      "title": "성인 / 케이크 클래스",
       "source": "remote",
       "candidates": [
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/ab8a1811079e430cbdc2c3ac517e69cd.jpg"
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/6ca36503d53843d0b9052bc6d180755b.jpg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/3c029d9c9e8e42d08a1636b3ff8cb0ff.jpg"
+      ],
+      "failure": "http-403, http-403"
+    },
+    {
+      "id": "class_핸드빌딩_원데이클래스_조물조물_나만의_캐릭터_접시를_만들어요",
+      "title": "핸드빌딩 원데이클래스 / 조물조물 나만의 캐릭터 접시를 만들어요",
+      "source": "remote",
+      "candidates": [
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/9de2ca59bad74da1a65bbb29bf96d31f.jpg"
       ],
       "failure": "http-403"
     },
     {
-      "id": "class_계절꽃을_활용한_꽃꽂이_수업",
-      "title": "계절꽃을 활용한 꽃꽂이 수업",
+      "id": "class_핸드빌드_클래스_120분_도예가_되는_날",
+      "title": "핸드빌드 클래스 _ 120분 도예가 되는 날",
       "source": "remote",
       "candidates": [
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/3e8a44df9b9e4f568bef244945bf59b7.jpg"
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/b463577df2d84c818f4eb53197cac2e2.jpg"
       ],
       "failure": "http-403"
     },
     {
-      "id": "museum_초등_고학년_전용_대한민국_근현대사_보물찾기_역사탐험대_대한민국역사박물관",
-      "title": "초등 고학년 전용! 대한민국 근현대사 보물찾기 역사탐험대 -대한민국역사박물관",
+      "id": "class_양산_피아노_레슨_1개월",
+      "title": "양산 피아노 레슨 [1개월]",
       "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
+      "candidates": [
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/cf55a7bbb16e4d4981e624091b77427c.jpg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/16a7325f3e4a4581a91cf8b35416a333.jpg"
+      ],
+      "failure": "http-403, http-403"
+    },
+    {
+      "id": "class_광주광역시_자이언트플라워_원데이클래스",
+      "title": "광주광역시 자이언트플라워 원데이클래스",
+      "source": "remote",
+      "candidates": [
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/07451603e5d942b3bc077e30e7bc0bfa.jpg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/af44b2dde8dc4d26947e0b35f03a028c.jpg"
+      ],
+      "failure": "http-403, http-403"
+    },
+    {
+      "id": "class_온라인_오프라인_마음공부_명상_스터디_모임",
+      "title": "온라인/오프라인 마음공부 명상 스터디 모임",
+      "source": "remote",
+      "candidates": [
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/3e033991a3b148b895baf909248bc224.png",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/36a61bf01c8d4623b6798e92d5b01c84.png"
+      ],
+      "failure": "http-403, http-403"
     }
   ],
   "pendingSamples": []
