@@ -1,33 +1,5 @@
 [
   {
-    "id": "kbl_20261231_수원_KT_vs_고양_소노",
-    "title": "수원 KT vs 고양 소노",
-    "image": "/images/kbl_poster.png",
-    "date": "2026-12-31 19:00",
-    "venue": "수원 KT 소닉붐 아레나",
-    "link": "https://www.kbl.or.kr/match/schedule",
-    "region": "gyeonggi",
-    "genre": "basketball",
-    "homeTeam": "수원 KT",
-    "awayTeam": "고양 소노",
-    "homeTeamLogo": "/images/logos/kbl/kt_official.svg",
-    "awayTeamLogo": "/images/logos/kbl/sono_official.svg"
-  },
-  {
-    "id": "kbl_20261231_안양_정관장_vs_서울_삼성",
-    "title": "안양 정관장 vs 서울 삼성",
-    "image": "/images/kbl_poster.png",
-    "date": "2026-12-31 21:30",
-    "venue": "안양 정관장 아레나",
-    "link": "https://www.kbl.or.kr/match/schedule",
-    "region": "gyeonggi",
-    "genre": "basketball",
-    "homeTeam": "안양 정관장",
-    "awayTeam": "서울 삼성",
-    "homeTeamLogo": "/images/logos/kbl/kgc_official.svg",
-    "awayTeamLogo": "/images/logos/kbl/samsung_official.svg"
-  },
-  {
     "id": "kbl_20270101_원주_DB_vs_창원_LG",
     "title": "원주 DB vs 창원 LG",
     "image": "/images/kbl_poster.png",
