@@ -13885,60 +13885,6 @@
     "district": "종로구"
   },
   {
-    "id": "kopis_PF299597",
-    "title": "김은희 첼로 리사이틀 [부천]",
-    "image": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF299597_260828_113532.jpg",
-    "backupPoster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF299597_260828_113532.jpg",
-    "date": "2026.12.01 ~ 2026.12.01",
-    "venue": "부천아트센터",
-    "venueId": "FC003150",
-    "link": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF299597",
-    "genre": "서양음악(클래식)",
-    "price": "전석무료",
-    "time": "화요일(19:30)",
-    "region": "경기도",
-    "source": "kopis",
-    "isFestival": false,
-    "cast": [
-      "김은희",
-      "유현성"
-    ],
-    "runtime": "1시간 15분",
-    "age": "만 7세 이상",
-    "production": "",
-    "host": "",
-    "organizer": "",
-    "planner": "",
-    "producer": "",
-    "sponsor": "",
-    "priceList": [
-      {
-        "label": "전석",
-        "price": "무료"
-      }
-    ],
-    "ageDetail": "만 7세 이상",
-    "openRun": false,
-    "performanceState": "공연예정",
-    "lastModifiedAt": "2026-08-28 15:00:00.187093",
-    "dataCollectedAt": "2026-08-30T21:06:12.425Z",
-    "venuePhone": "00-1533-0202",
-    "venueHomepage": "https://www.bac.or.kr/home/ko/main",
-    "venueFacilityType": "공공(기타)",
-    "venueSeatScale": "1749",
-    "venueTheaterCount": "2",
-    "parking": "N",
-    "restrooms": "장애인 화장실, 수유실",
-    "facilities": "공공(기타)",
-    "synopsisImages": [
-      "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF299597_202608281135323860.jpg"
-    ],
-    "address": "경기 부천시 원미구 소향로 165",
-    "lat": 37.50217388495991,
-    "lng": 126.76654249519434,
-    "district": "부천시"
-  },
-  {
     "id": "kopis_PF299583",
     "title": "산타가 된 후크선장 [부산 동래]",
     "image": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF299583_260828_105956.png",
@@ -16576,77 +16522,6 @@
       {
         "name": "놀유니버스",
         "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26013907"
-      }
-    ]
-  },
-  {
-    "id": "kopis_PF302680",
-    "title": "인공몽 [과천]",
-    "image": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF302680_261007_120255.gif",
-    "backupPoster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF302680_261007_120255.gif",
-    "date": "2026.12.01 ~ 2026.12.01",
-    "venue": "과천시민회관",
-    "venueId": "FC000808",
-    "link": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF302680",
-    "genre": "서양음악(클래식)",
-    "price": "전석 20,000원",
-    "time": "화요일(19:30)",
-    "region": "경기도",
-    "source": "kopis",
-    "isFestival": false,
-    "cast": [
-      "최우석",
-      "신미림",
-      "장효정"
-    ],
-    "crew": [
-      "최우석",
-      "신미림"
-    ],
-    "runtime": "1시간 10분",
-    "age": "만 7세 이상",
-    "production": "리드예술기획",
-    "host": "리드예술기획",
-    "organizer": "",
-    "planner": "리드예술기획",
-    "producer": "",
-    "sponsor": "",
-    "priceList": [
-      {
-        "label": "전석",
-        "price": "20,000원"
-      }
-    ],
-    "ageDetail": "만 7세 이상",
-    "openRun": false,
-    "performanceState": "공연예정",
-    "lastModifiedAt": "2026-10-07 15:00:00.086823",
-    "dataCollectedAt": "2026-10-08T03:29:05.002Z",
-    "venuePhone": "02-504-7300",
-    "venueHomepage": "http://www.gccs.or.kr/dev_home/facilities/status.php",
-    "venueFacilityType": "공공(문예회관)",
-    "venueSeatScale": "1309",
-    "venueTheaterCount": "2",
-    "venueAmenities": [
-      "식당",
-      "카페",
-      "장애인 주차",
-      "장애인 경사로"
-    ],
-    "parking": "Y",
-    "restrooms": "장애인 화장실, 수유실",
-    "facilities": "공공(문예회관) · 식당, 카페, 장애인 주차, 장애인 경사로",
-    "address": "경기 과천시 통영로 5",
-    "lat": 37.4280255872183,
-    "lng": 126.989221587124,
-    "district": "과천시",
-    "synopsisImages": [
-      "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF302680_202610071202559460.jpg"
-    ],
-    "bookingLinks": [
-      {
-        "name": "놀유니버스",
-        "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014184"
       }
     ]
   },
@@ -23342,77 +23217,6 @@
       {
         "name": "놀유니버스",
         "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26013927"
-      }
-    ]
-  },
-  {
-    "id": "kopis_PF302069",
-    "title": "작곡가 정덕기의 예술가곡 발표회: 아버지, 어머니가 서 계시네",
-    "image": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF302069_260930_105346.png",
-    "backupPoster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF302069_260930_105346.png",
-    "date": "2026.12.01 ~ 2026.12.01",
-    "venue": "세종문화회관",
-    "venueId": "FC000020",
-    "link": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF302069",
-    "genre": "서양음악(클래식)",
-    "price": "전석 30,000원",
-    "time": "화요일(19:30)",
-    "region": "서울특별시",
-    "source": "kopis",
-    "isFestival": false,
-    "cast": [
-      "김형순",
-      "박미화",
-      "정아영",
-      "엄세준",
-      "김보람",
-      "김성국",
-      "김소강"
-    ],
-    "runtime": "2시간",
-    "age": "만 5세 이상",
-    "production": "인터뮤직(intermusic)",
-    "host": "인터뮤직(intermusic)",
-    "organizer": "인터뮤직(intermusic)",
-    "planner": "",
-    "producer": "",
-    "sponsor": "",
-    "priceList": [
-      {
-        "label": "전석",
-        "price": "30,000원"
-      }
-    ],
-    "ageDetail": "만 5세 이상",
-    "openRun": false,
-    "performanceState": "공연예정",
-    "lastModifiedAt": "2026-09-30 15:00:00.099302",
-    "dataCollectedAt": "2026-10-11T21:45:21.481Z",
-    "venuePhone": "02-399-1000",
-    "venueHomepage": "http://www.sejongpac.or.kr/",
-    "venueFacilityType": "공공(문예회관)",
-    "venueSeatScale": "5372",
-    "venueTheaterCount": "8",
-    "venueAmenities": [
-      "장애인 주차",
-      "장애인 화장실"
-    ],
-    "parking": "Y",
-    "restrooms": "장애인 화장실, 수유실",
-    "facilities": "공공(문예회관) · 장애인 주차, 장애인 화장실",
-    "address": "서울 종로구 세종대로 175",
-    "lat": 37.5720692375751,
-    "lng": 126.975748352154,
-    "district": "종로구",
-    "synopsisImages": [
-      "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF302069_202609301053463372.png",
-      "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF302069_202609301053463311.png",
-      "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF302069_202609301053463200.png"
-    ],
-    "bookingLinks": [
-      {
-        "name": "세종문화회관",
-        "url": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=37686&menuNo=200320"
       }
     ]
   },
@@ -31938,39 +31742,6 @@
     "facilities": "시설 특성: 공공(문예회관) · 휠체어 경사로 설치 · 편의시설: 식당, 카페, 놀이방"
   },
   {
-    "id": "kopis_PF303047",
-    "title": "하남문화재단 송년음악회 Ⅰ. 손열음 & 고잉홈프로젝트",
-    "image": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303047_261012_172131.gif",
-    "backupPoster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303047_261012_172131.gif",
-    "date": "2026.12.01 ~ 2026.12.01",
-    "venue": "하남문화예술회관",
-    "link": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF303047",
-    "genre": "서양음악(클래식)",
-    "price": "정보없음",
-    "region": "경기도",
-    "source": "kopis",
-    "isFestival": false,
-    "performanceState": "공연예정",
-    "dataCollectedAt": "2026-10-26T22:31:29.059Z",
-    "address": "경기도 하남시 신평로 125 (덕풍동)",
-    "lat": 37.544736,
-    "lng": 127.20683669999994,
-    "district": "하남시",
-    "venuePhone": "031-790-7979",
-    "venueHomepage": "http://www.hnart.or.kr:8080/content.do?id=29&menu=8&code=1",
-    "venueFacilityType": "공공(문예회관)",
-    "venueSeatScale": "1291",
-    "venueTheaterCount": "3",
-    "venueAmenities": [
-      "장애인 주차",
-      "장애인 화장실",
-      "장애인 경사로"
-    ],
-    "parking": "주차장: Y / 장애인 주차구역 제공",
-    "restrooms": "장애인 화장실 완비",
-    "facilities": "시설 특성: 공공(문예회관) · 휠체어 경사로 설치"
-  },
-  {
     "id": "kopis_PF303046",
     "title": "스트릿 월드 파이터: 디렉터스 워 ON THE STAGE Tour [대전]",
     "image": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303046_261012_171759.gif",
@@ -32299,45 +32070,6 @@
     "parking": "주차장: Y / 장애인 주차구역 제공",
     "restrooms": "",
     "facilities": "시설 특성: 공공(기타) · 휠체어 경사로 설치"
-  },
-  {
-    "id": "kopis_PF303000",
-    "title": "이수빈 하프 리사이틀",
-    "image": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303000_261012_155011.gif",
-    "backupPoster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303000_261012_155011.gif",
-    "date": "2026.12.01 ~ 2026.12.01",
-    "venue": "예술의전당 [서울]",
-    "link": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF303000",
-    "genre": "서양음악(클래식)",
-    "price": "정보없음",
-    "region": "서울특별시",
-    "source": "kopis",
-    "isFestival": false,
-    "performanceState": "공연예정",
-    "dataCollectedAt": "2026-10-26T22:31:29.077Z",
-    "address": "서울특별시 서초구 남부순환로 2406 (서초동)",
-    "lat": 37.4786896,
-    "lng": 127.01182410000001,
-    "district": "서초구",
-    "venuePhone": "02-580-1300",
-    "venueHomepage": "http://www.sac.or.kr",
-    "venueFacilityType": "국립",
-    "venueSeatScale": "164344",
-    "venueTheaterCount": "11",
-    "venueAmenities": [
-      "식당",
-      "카페",
-      "편의점",
-      "놀이방",
-      "수유실",
-      "장애인 주차",
-      "장애인 화장실",
-      "장애인 경사로",
-      "엘리베이터"
-    ],
-    "parking": "주차장: Y / 장애인 주차구역 제공",
-    "restrooms": "장애인 화장실 완비, 수유실 보유",
-    "facilities": "시설 특성: 국립 · 휠체어 경사로 설치 · 장애인 엘리베이터 운행 · 편의시설: 식당, 카페, 편의점, 놀이방"
   },
   {
     "id": "kopis_PF302999",
@@ -39443,40 +39175,6 @@
     "facilities": "시설 특성: 국립 · 휠체어 경사로 설치 · 장애인 엘리베이터 운행 · 편의시설: 편의점"
   },
   {
-    "id": "kopis_PF295927",
-    "title": "국립심포니콘서트오케스트라, 베토벤 교향곡 9번: 합창 [서울]",
-    "image": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF295927_260715_161051.gif",
-    "backupPoster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF295927_260715_161051.gif",
-    "date": "2026.12.01 ~ 2026.12.01",
-    "venue": "국립극장",
-    "link": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF295927",
-    "genre": "서양음악(클래식)",
-    "price": "정보없음",
-    "region": "서울특별시",
-    "source": "kopis",
-    "isFestival": false,
-    "performanceState": "공연예정",
-    "dataCollectedAt": "2026-09-09T08:09:31.495Z",
-    "address": "서울특별시 중구 장충단로 59 (장충동2가)",
-    "lat": 37.5523153,
-    "lng": 126.99963600000001,
-    "district": "중구",
-    "venuePhone": "02-2280-4114",
-    "venueHomepage": "http://www.ntok.go.kr",
-    "venueFacilityType": "국립",
-    "venueSeatScale": "2432",
-    "venueTheaterCount": "7",
-    "venueAmenities": [
-      "편의점",
-      "장애인 화장실",
-      "장애인 경사로",
-      "엘리베이터"
-    ],
-    "parking": "주차장: Y",
-    "restrooms": "장애인 화장실 완비",
-    "facilities": "시설 특성: 국립 · 휠체어 경사로 설치 · 장애인 엘리베이터 운행 · 편의시설: 편의점"
-  },
-  {
     "id": "kopis_PF295905",
     "title": "국립국악관현악단, 정오의 음악회 (12월)",
     "image": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF295905_260828_173534.gif",
@@ -40728,38 +40426,6 @@
     "parking": "주차장: Y",
     "restrooms": "",
     "facilities": "시설 특성: 민간(대학로)"
-  },
-  {
-    "id": "kopis_PF295864",
-    "title": "해설이 있는 음악회, 서클스 (시즌권) [울산]",
-    "image": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF295864_260713_112324.jpg",
-    "backupPoster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF295864_260713_112324.jpg",
-    "date": "2026.08.11 ~ 2026.12.01",
-    "venue": "서울주문화센터",
-    "link": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF295864",
-    "genre": "서양음악(클래식)",
-    "price": "정보없음",
-    "region": "울산광역시",
-    "source": "kopis",
-    "isFestival": false,
-    "performanceState": "공연중",
-    "dataCollectedAt": "2026-10-08T03:28:33.171Z",
-    "address": "울산광역시 울주군 언양읍 언양로 40-7",
-    "lat": 35.5612048,
-    "lng": 129.1313812,
-    "district": "",
-    "venuePhone": "052-204-0318",
-    "venueHomepage": "https://wucc.or.kr/",
-    "venueFacilityType": "공공(문예회관)",
-    "venueSeatScale": "346",
-    "venueTheaterCount": "2",
-    "venueAmenities": [
-      "카페",
-      "장애인 주차"
-    ],
-    "parking": "주차장: Y / 장애인 주차구역 제공",
-    "restrooms": "",
-    "facilities": "시설 특성: 공공(문예회관) · 편의시설: 카페"
   },
   {
     "id": "kopis_PF294733",
